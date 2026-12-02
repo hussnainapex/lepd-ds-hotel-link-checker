@@ -1,0 +1,7 @@
+timestamp_utc,staff_role,link,verdict,reasons,risk_level,check_a,check_b
+2026-12-02 11:00:11,front desk,https://booking-guestreview.com/login,CHECK FIRST,"It uses the name ""booking"", but it is not the official Booking.com address. | Extra words are joined with a dash to look official.",high caution,CHECK FIRST,
+2026-12-02 11:00:11,front desk,https://admin.bookinq.com/extranet,PHISHING,"""bookinq"" is a near copy of ""booking"" (a letter or dash changed); it is not Booking.com.",high caution,PHISHING,
+2026-12-02 11:00:11,front desk,https://booking.com.secure-verify.net/partner,PHISHING,"The real address ""booking.com"" is placed in front of a different website (secure-verify.net). | Extra words are joined with a dash to look official.",high caution,PHISHING,
+2026-12-02 11:00:11,front desk,https://harbour-linen.com.au/invoice/7731,PHISHING,"""harbour-linen"" is a near copy of ""harbourlinen"" (a letter or dash changed); it is not Harbour Linen (example supplier). | Extra words are joined with a dash to look official.",high caution,PHISHING,
+2026-12-02 11:00:11,front desk,https://expedia-payouts.info/account,CHECK FIRST,"It uses the name ""expedia"", but it is not the official Expedia address. | Extra words are joined with a dash to look official.",high caution,CHECK FIRST,
+2026-12-02 11:00:11,front desk,http://185.23.44.10/booking/login,PHISHING,The link opens a number address (IP address) instead of a website name.,high caution,PHISHING,
