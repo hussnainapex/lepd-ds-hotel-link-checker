@@ -1,0 +1,16 @@
+# Week 5 false-alarm stress test (risk R5): ordinary English words and names that sit close to a trusted brand name.
+# Only the TEXT of the address is tested (Check A never contacts a website); whether each domain is registered was not checked.
+# None is a copy of a brand, so the wanted answer is NOT ON LIST or at most CHECK FIRST, never PHISHING.
+pagoda.com
+expedite.com
+expedition.com
+booklet.com
+cooking.com
+looking.com
+bookshop.org
+airline.com
+airbus.com
+agenda.com
+tripod.com
+sitemap.com
+harbour.com.au

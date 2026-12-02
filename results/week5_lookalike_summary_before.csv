@@ -1,0 +1,4 @@
+set,cases,correct,correct_%,verdict PHISHING,verdict CHECK FIRST,verdict NOT ON LIST
+attack,585,579,98.97,442.0,137.0,6
+normal,110,109,99.09,0.0,1.0,109
+near-brand word,13,8,61.54,5.0,0.0,8
