@@ -1,0 +1,15 @@
+{
+  "_comment": "Hotel trusted list for Check A. The manager edits this file; the app shows the list read-only in the sidebar. Domain -> display name.",
+  "booking.com": "Booking.com",
+  "expedia.com": "Expedia",
+  "expedia.com.au": "Expedia Australia",
+  "expediapartnercentral.com": "Expedia Partner Central",
+  "airbnb.com": "Airbnb",
+  "airbnb.com.au": "Airbnb Australia",
+  "agoda.com": "Agoda",
+  "tripadvisor.com": "Tripadvisor",
+  "tripadvisor.com.au": "Tripadvisor Australia",
+  "siteminder.com": "SiteMinder",
+  "harbourlinen.com.au": "Harbour Linen (example supplier)",
+  "hotelname.com.au": "Our own hotel website (example)"
+}
