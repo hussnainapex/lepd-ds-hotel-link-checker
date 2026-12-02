@@ -1,0 +1,38 @@
+# environments and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.streamlit/secrets.toml
+
+# data is public but large and licensed separately: never commit it (see data/README.md)
+data/raw/*
+!data/raw/.gitkeep
+
+# trained model files are rebuilt by scripts/train.py
+models/*
+!models/.gitkeep
+
+# real incident logs may contain links staff received; only the sample log is committed
+logs/*
+!logs/.gitkeep
+!logs/sample_report_log.csv
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# test-set records used by the demo are rebuilt by scripts/train.py from the dataset
+results/demo_test_records.csv
+
+# reports, project logs, minutes and evidence packs are submitted on the LMS, not kept in Git
+*.docx
+*.doc
+*.pdf
+*.pptx
+*.xlsx
+~$*
+submissions/
