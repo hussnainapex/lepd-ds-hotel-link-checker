@@ -1,0 +1,12 @@
+check,value
+rows,11055.0
+columns,31.0
+missing_values,0.0
+phishing_rows (Result=-1),4898.0
+legitimate_rows (Result=1),6157.0
+exact_duplicate_rows,5206.0
+unique_rows,5849.0
+unique_feature_patterns,5785.0
+"conflicting_patterns (same features, both labels)",64.0
+"clean_rows (unique, no conflicts)",5721.0
+"test_rows_with_twin_in_train_% (mean of 10 splits, all rows)",65.62
