@@ -1,0 +1,17 @@
+Week 5 baseline: test coverage of the Week 3 code (commit a8dbe32), run 03 Dec 2026
+
+_______________ coverage: platform win32, python 3.14.6-final-0 _______________
+
+Name                     Stmts   Miss  Cover
+--------------------------------------------
+app\streamlit_app.py        79     16    80%
+src\lepd\__init__.py         1      0   100%
+src\lepd\data.py            37      8    78%
+src\lepd\features.py        15      1    93%
+src\lepd\guard.py           59     26    56%
+src\lepd\lookalike.py       90      4    96%
+src\lepd\report_log.py      25      0   100%
+src\lepd\verdict.py         33      0   100%
+--------------------------------------------
+TOTAL                      339     55    84%
+44 passed in 12.90s

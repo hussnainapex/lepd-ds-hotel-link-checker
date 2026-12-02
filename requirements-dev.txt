@@ -1,0 +1,6 @@
+# Week 5 test and security tools (not needed to run the app). Install: python -m pip install -r requirements-dev.txt
+-r requirements.txt
+bandit==1.9.4
+pip-audit==2.10.1
+psutil==7.2.2
+pytest-cov==7.1.0

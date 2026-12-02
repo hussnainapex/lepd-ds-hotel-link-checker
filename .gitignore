@@ -36,3 +36,7 @@ results/demo_test_records.csv
 *.xlsx
 ~$*
 submissions/
+
+# test coverage output
+.coverage
+htmlcov/

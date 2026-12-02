@@ -1,0 +1,62 @@
+Run started:2026-12-02 21:44:48.440385+00:00
+
+Test results:
+>> Issue: [B105:hardcoded_password_string] Possible hardcoded password: 'The word 'https' is written inside the website name to look secure.'
+   Severity: Low   Confidence: Medium
+   CWE: CWE-259 (https://cwe.mitre.org/data/definitions/259.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b105_hardcoded_password_string.html
+   Location: src\lepd\features.py:27:4
+26	    "port": "The website uses an unusual network port.",
+27	    "HTTPS_token": "The word 'https' is written inside the website name to look secure.",
+28	    "Request_URL": "Most pictures and files on the page come from other websites.",
+29	    "URL_of_Anchor": "Most links on the page lead to other websites or to nowhere.",
+30	    "Links_in_tags": "The page's scripts and style files come from other websites.",
+31	    "SFH": "The login or payment form sends your details to a blank or different address.",
+32	    "Submitting_to_email": "The form sends what you type straight to an email address.",
+33	    "Abnormal_URL": "The website name does not match its official registration record.",
+34	    "Redirect": "The page sends you through several other pages before it opens.",
+35	    "on_mouseover": "The page changes the address shown at the bottom of the browser.",
+36	    "RightClick": "The page blocks right-click, so you cannot inspect it.",
+37	    "popUpWidnow": "The page opens a pop-up window asking for your details.",
+38	    "Iframe": "The page hides another page inside an invisible frame.",
+39	    "age_of_domain": "The website is less than six months old.",
+40	    "DNSRecord": "The website has no proper internet address record.",
+41	    "web_traffic": "Very few people visit this website.",
+42	    "Page_Rank": "The website has a very low ranking on the internet.",
+43	    "Google_Index": "The page is not listed by Google.",
+44	    "Links_pointing_to_page": "Almost no other websites link to this page.",
+45	    "Statistical_report": "The address appears in public lists of known phishing sites.",
+46	}
+47	
+48	
+49	def warning_signs(record: dict) -> list[str]:
+50	    """Return the plain-English reasons for every sign in a record that points to phishing or is suspicious.
+51	    Strong signs (-1) come first, then suspicious ones (0); Redirect is suspicious when it is 1."""
+52	    strong, weak = [], []
+53	    for f in FEATURES:
+54	        v = int(record[f])
+55	        if f == "Redirect":
+56	            if v == 1:
+57	                weak.append(PLAIN[f])
+58	        elif v == -1:
+59	            strong.append(PLAIN[f])
+
+--------------------------------------------------
+
+Code scanned:
+	Total lines of code: 644
+	Total lines skipped (#nosec): 0
+	Total potential issues skipped due to specifically being disabled (e.g., #nosec BXXX): 0
+
+Run metrics:
+	Total issues (by severity):
+		Undefined: 0
+		Low: 1
+		Medium: 0
+		High: 0
+	Total issues (by confidence):
+		Undefined: 0
+		Low: 0
+		Medium: 1
+		High: 0
+Files skipped (0):
