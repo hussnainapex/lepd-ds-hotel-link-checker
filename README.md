@@ -10,14 +10,17 @@ A staff member pastes a suspicious link, or checks a website record, and gets **
 | Check A: lookalike link check | Compares the link with the hotel's trusted list (near copies, brand in front of another site, IP address, punycode) | `src/lepd/lookalike.py` |
 | Check B: PhishNet-Guard | PhishNet 1.0 stack (Jain et al., 2026) + class-conditional conformal layer: SAFE / CHECK FIRST / PHISHING at risk level α | `src/lepd/guard.py` |
 | Verdict engine | Strongest warning wins; plain-English reasons; ACSC-based safe actions | `src/lepd/verdict.py`, `src/lepd/features.py` |
-| Report to IT log | CSV log of reported cases (no personal data) | `src/lepd/report_log.py` |
+| Report to IT log | CSV log of reported cases (no personal data fields; links may contain tokens, see docs/04) | `src/lepd/report_log.py` |
 | Staff screen | Streamlit app | `app/streamlit_app.py` |
 
-## Quick start (Windows, Python 3.14)
+## Quick start (Windows 10, PowerShell, Python 3.14)
 
-```bash
-python -m venv .venv
-.venv\Scripts\activate
+```powershell
+git clone https://github.com/hussnainapex/lepd-ds-hotel-link-checker.git
+cd lepd-ds-hotel-link-checker
+py -3.14 -m venv .venv
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass   # only if Activate.ps1 is blocked
+.venv\Scripts\Activate.ps1                                   # in cmd.exe: .venv\Scripts\activate.bat
 python -m pip install -r requirements.txt
 # put "Training Dataset.arff" in data/raw (see data/README.md), then:
 python scripts/profile_data.py      # Week 1: data checksum and quality profile
@@ -53,7 +56,7 @@ tests/          pytest unit tests
 ## References
 
 * Jain, A. et al. (2026) 'PhishNet 1.0: optuna-optimized stacking ensemble with Boruta-based feature selection for phishing URL detection', *Scientific Reports*, 16, 1480. https://doi.org/10.1038/s41598-025-31447-7
-* Mohammad, R.M., Thabtah, F. and McCluskey, L. (2015) *Phishing Websites* [dataset]. UCI Machine Learning Repository. https://archive.ics.uci.edu/dataset/327/phishing+websites
+* Mohammad, R. and McCluskey, L. (2012) *Phishing Websites* [dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C51W2X
 * Vovk, V., Gammerman, A. and Shafer, G. (2005) *Algorithmic learning in a random world*. New York: Springer.
 * Microsoft Threat Intelligence (2025) 'Phishing campaign impersonates Booking.com, delivers a suite of credential-stealing malware', Microsoft Security Blog, March 2025.
 * Australian Cyber Security Centre, guidance on recognising and reporting phishing, https://www.cyber.gov.au
