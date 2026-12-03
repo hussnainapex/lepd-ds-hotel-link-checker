@@ -1,7 +1,12 @@
 {
-  "_comment": "App settings. risk_level maps to the conformal alpha used by Check B (PhishNet-Guard).",
-  "risk_levels": {"low caution": 0.05, "medium caution": 0.02, "high caution": 0.01},
+  "_comment": "App settings, edited by the manager (not on the staff screen). risk_level maps to the conformal alpha used by Check B (PhishNet-Guard); report_log_retention_days is the retention rule for the Report to IT log.",
+  "risk_levels": {
+    "low caution": 0.05,
+    "medium caution": 0.02,
+    "high caution": 0.01
+  },
   "default_risk_level": "high caution",
   "report_log_path": "logs/report_log.csv",
-  "max_link_length": 2048
+  "max_link_length": 2048,
+  "report_log_retention_days": 90
 }
