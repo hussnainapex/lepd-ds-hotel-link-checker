@@ -1,0 +1,29 @@
+test_rows                        1145
+phishing_in_test                 591
+phishnet_accuracy_%              95.459
+phishnet_missed_phishing         34
+phishnet_false_alarms            18
+phishnet_missed_rate_%           5.753
+a0.01_missed_phishing            5
+a0.01_missed_rate_%              0.846
+a0.01_false_alarms               1
+a0.01_check_first_%              24.803
+a0.01_accuracy_on_decided_%      99.303
+a0.02_missed_phishing            10
+a0.02_missed_rate_%              1.692
+a0.02_false_alarms               4
+a0.02_check_first_%              9.782
+a0.02_accuracy_on_decided_%      98.645
+a0.05_missed_phishing            26
+a0.05_missed_rate_%              4.399
+a0.05_false_alarms               10
+a0.05_check_first_%              2.969
+a0.05_accuracy_on_decided_%      96.760
+data                             clean
+seed                             0
+fit_rows                         3432
+calibration_rows                 1144
+train_seconds                    3.100
+model_file_MB                    0.130
+saved models\phishnet_guard.joblib (SHA-256 a491de020ab48c66...), results/demo_test_records.csv, results/week5_train_seed0.csv
+features used: 30
