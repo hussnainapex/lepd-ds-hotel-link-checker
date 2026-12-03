@@ -1,0 +1,6 @@
+signs_changed,phishnet_missed_rate_% (mean),phishnet_missed_rate_% (max),phishnet_accuracy_% (mean),phishnet_accuracy_% (max),a0.01_missed_rate_% (mean),a0.01_missed_rate_% (max),a0.01_check_first_% (mean),a0.01_check_first_% (max),a0.02_missed_rate_% (mean),a0.02_missed_rate_% (max),a0.02_check_first_% (mean),a0.02_check_first_% (max)
+0,4.91,6.77,95.76,96.51,0.71,1.01,18.64,24.8,1.76,2.71,8.21,9.78
+1,7.88,10.15,92.84,93.62,1.32,2.03,22.99,28.65,2.71,4.57,10.88,12.93
+2,10.39,13.2,90.03,91.53,2.03,2.88,27.02,33.36,4.97,7.44,12.8,16.77
+3,14.08,19.46,87.04,88.47,3.08,3.72,30.38,37.2,6.94,10.32,15.34,20.52
+5,19.46,23.69,81.87,83.49,4.97,6.43,36.03,44.54,9.95,13.88,17.83,21.4
