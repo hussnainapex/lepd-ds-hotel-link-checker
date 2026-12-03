@@ -24,7 +24,7 @@ PLAIN = {
     "Domain_registeration_length": "The website name is registered for a short time only.",
     "Favicon": "The small site icon is loaded from a different website.",
     "port": "The website uses an unusual network port.",
-    "HTTPS_token": "The word 'https' is written inside the website name to look secure.",
+    "HTTPS_token": "The word 'https' is written inside the website name to look secure.",  # nosec B105: plain-English text, not a password (bandit false positive, Week 5)
     "Request_URL": "Most pictures and files on the page come from other websites.",
     "URL_of_Anchor": "Most links on the page lead to other websites or to nowhere.",
     "Links_in_tags": "The page's scripts and style files come from other websites.",
