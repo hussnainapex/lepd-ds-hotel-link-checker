@@ -1,0 +1,7 @@
+model,view,precision_%,recall_%,f1_%
+Naive Bayes,paper reported,99.42,27.85,43.52
+Naive Bayes,"ours, all rows, phishing as positive",52.97,99.85,69.21
+Naive Bayes,"ours, all rows, legitimate as positive",99.59,29.41,45.4
+PhishNet 1.0 (Optuna stacking),paper reported,96.83,96.5,96.66
+PhishNet 1.0 (Optuna stacking),"ours, all rows, phishing as positive",96.81,95.78,96.29
+PhishNet 1.0 (Optuna stacking),"ours, all rows, legitimate as positive",96.67,97.48,97.07

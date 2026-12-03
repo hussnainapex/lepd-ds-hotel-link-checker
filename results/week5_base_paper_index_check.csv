@@ -1,0 +1,2 @@
+check,accuracy_%,majority_class_%
+"row number only (UCI order), decision tree depth 8, 10 splits",55.49,55.68

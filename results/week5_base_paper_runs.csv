@@ -1,0 +1,181 @@
+data,seed,model,accuracy_%,precision_%,recall_%,f1_%,missed_phishing_%,seconds,accuracy_% (legitimate as positive),precision_% (legitimate as positive),recall_% (legitimate as positive),f1_% (legitimate as positive)
+all rows,0,Gradient boosting,95.161,95.516,93.469,94.482,6.531,4.525,,,,
+all rows,0,Decision tree,96.11,96.178,95.0,95.585,5.0,0.187,,,,
+all rows,0,K-nearest neighbours,94.256,93.654,93.367,93.51,6.633,0.72,,,,
+all rows,0,Support vector machine,92.899,93.545,90.204,91.844,9.796,3.444,,,,
+all rows,0,Logistic regression,92.899,92.82,91.02,91.911,8.98,0.372,,,,
+all rows,0,Naive Bayes,60.606,52.954,99.694,69.168,0.306,0.057,60.606,99.18,29.488,45.46
+all rows,0,Soft voting (GB+KNN+DT),96.744,96.804,95.816,96.308,4.184,3.154,,,,
+all rows,0,Stacking + LR,96.608,96.601,95.714,96.156,4.286,12.967,,,,
+all rows,0,PhishNet 1.0 (Optuna stacking),96.608,96.601,95.714,96.156,4.286,20.487,96.608,96.613,97.319,96.965
+all rows,1,Gradient boosting,94.618,93.617,94.286,93.95,5.714,2.908,,,,
+all rows,1,Decision tree,96.201,95.253,96.224,95.736,3.776,0.151,,,,
+all rows,1,K-nearest neighbours,94.934,93.227,95.51,94.355,4.49,0.297,,,,
+all rows,1,Support vector machine,92.899,92.909,90.918,91.903,9.082,5.432,,,,
+all rows,1,Logistic regression,92.899,92.466,91.429,91.945,8.571,0.163,,,,
+all rows,1,Naive Bayes,60.289,52.745,100.0,69.063,0.0,0.115,60.289,100.0,28.676,44.571
+all rows,1,Soft voting (GB+KNN+DT),97.286,96.748,97.143,96.945,2.857,7.577,,,,
+all rows,1,Stacking + LR,97.241,96.555,97.245,96.899,2.755,28.289,,,,
+all rows,1,PhishNet 1.0 (Optuna stacking),97.377,96.755,97.347,97.05,2.653,19.187,97.377,97.878,97.4,97.638
+all rows,2,Gradient boosting,95.251,94.872,94.388,94.629,5.612,2.66,,,,
+all rows,2,Decision tree,96.789,97.001,95.714,96.353,4.286,0.134,,,,
+all rows,2,K-nearest neighbours,94.166,93.198,93.673,93.435,6.327,0.324,,,,
+all rows,2,Support vector machine,92.854,93.172,90.51,91.822,9.49,3.867,,,,
+all rows,2,Logistic regression,92.944,92.562,91.429,91.992,8.571,0.156,,,,
+all rows,2,Naive Bayes,59.928,52.524,99.796,68.825,0.204,0.057,59.928,99.427,28.188,43.924
+all rows,2,Soft voting (GB+KNN+DT),96.97,96.821,96.327,96.573,3.673,3.07,,,,
+all rows,2,Stacking + LR,97.151,97.219,96.327,96.771,3.673,17.495,,,,
+all rows,2,PhishNet 1.0 (Optuna stacking),96.97,96.725,96.429,96.576,3.571,21.968,96.97,97.164,97.4,97.282
+all rows,3,Gradient boosting,94.708,94.901,93.061,93.972,6.939,2.768,,,,
+all rows,3,Decision tree,96.201,97.059,94.286,95.652,5.714,0.17,,,,
+all rows,3,K-nearest neighbours,94.934,95.588,92.857,94.203,7.143,0.294,,,,
+all rows,3,Support vector machine,92.311,93.177,89.184,91.137,10.816,4.807,,,,
+all rows,3,Logistic regression,92.583,92.857,90.204,91.511,9.796,0.147,,,,
+all rows,3,Naive Bayes,61.33,53.413,99.796,69.584,0.204,0.061,61.33,99.474,30.707,46.927
+all rows,3,Soft voting (GB+KNN+DT),96.744,96.901,95.714,96.304,4.286,2.959,,,,
+all rows,3,Stacking + LR,96.563,96.598,95.612,96.103,4.388,18.325,,,,
+all rows,3,PhishNet 1.0 (Optuna stacking),96.517,96.594,95.51,96.049,4.49,19.006,96.517,96.457,97.319,96.886
+all rows,4,Gradient boosting,93.985,93.705,92.653,93.176,7.347,3.139,,,,
+all rows,4,Decision tree,95.522,95.459,94.388,94.92,5.612,0.091,,,,
+all rows,4,K-nearest neighbours,93.985,93.258,93.163,93.211,6.837,0.263,,,,
+all rows,4,Support vector machine,91.904,91.85,89.694,90.759,10.306,3.203,,,,
+all rows,4,Logistic regression,91.316,90.535,89.796,90.164,10.204,0.124,,,,
+all rows,4,Naive Bayes,61.556,53.56,99.796,69.708,0.204,0.068,61.556,99.481,31.113,47.401
+all rows,4,Soft voting (GB+KNN+DT),96.291,96.577,95.0,95.782,5.0,2.416,,,,
+all rows,4,Stacking + LR,96.11,96.178,95.0,95.585,5.0,12.681,,,,
+all rows,4,PhishNet 1.0 (Optuna stacking),96.246,96.381,95.102,95.737,4.898,11.875,96.246,96.141,97.157,96.646
+all rows,5,Gradient boosting,94.663,93.801,94.184,93.992,5.816,1.394,,,,
+all rows,5,Decision tree,96.291,96.674,94.898,95.778,5.102,0.057,,,,
+all rows,5,K-nearest neighbours,93.894,92.72,93.571,93.144,6.429,0.188,,,,
+all rows,5,Support vector machine,92.583,91.889,91.327,91.607,8.673,4.841,,,,
+all rows,5,Logistic regression,92.447,91.102,91.939,91.519,8.061,0.18,,,,
+all rows,5,Naive Bayes,61.194,53.319,100.0,69.553,0.0,0.08,61.194,100.0,30.301,46.509
+all rows,5,Soft voting (GB+KNN+DT),96.336,96.197,95.51,95.853,4.49,2.429,,,,
+all rows,5,Stacking + LR,96.427,96.3,95.612,95.955,4.388,9.51,,,,
+all rows,5,PhishNet 1.0 (Optuna stacking),96.653,96.701,95.714,96.205,4.286,8.361,96.653,96.616,97.4,97.006
+all rows,6,Gradient boosting,95.025,94.661,94.082,94.371,5.918,1.174,,,,
+all rows,6,Decision tree,95.839,96.835,93.673,95.228,6.327,0.042,,,,
+all rows,6,K-nearest neighbours,93.849,92.54,93.673,93.103,6.327,0.123,,,,
+all rows,6,Support vector machine,92.944,93.096,90.816,91.942,9.184,1.539,,,,
+all rows,6,Logistic regression,92.763,92.181,91.429,91.803,8.571,0.075,,,,
+all rows,6,Naive Bayes,60.199,52.697,99.694,68.948,0.306,0.042,60.199,99.16,28.757,44.584
+all rows,6,Soft voting (GB+KNN+DT),96.336,96.388,95.306,95.844,4.694,1.305,,,,
+all rows,6,Stacking + LR,96.291,96.289,95.306,95.795,4.694,8.467,,,,
+all rows,6,PhishNet 1.0 (Optuna stacking),96.382,96.584,95.204,95.889,4.796,11.03,96.382,96.225,97.319,96.769
+all rows,7,Gradient boosting,95.387,95.165,94.388,94.775,5.612,1.516,,,,
+all rows,7,Decision tree,97.015,96.92,96.327,96.622,3.673,0.071,,,,
+all rows,7,K-nearest neighbours,94.663,93.36,94.694,94.022,5.306,0.221,,,,
+all rows,7,Support vector machine,93.487,93.816,91.327,92.554,8.673,2.038,,,,
+all rows,7,Logistic regression,93.623,93.026,92.551,92.788,7.449,0.104,,,,
+all rows,7,Naive Bayes,60.877,53.12,99.898,69.359,0.102,0.045,60.877,99.728,29.813,45.904
+all rows,7,Soft voting (GB+KNN+DT),97.06,96.731,96.633,96.682,3.367,2.047,,,,
+all rows,7,Stacking + LR,96.924,96.341,96.735,96.538,3.265,8.73,,,,
+all rows,7,PhishNet 1.0 (Optuna stacking),97.015,96.633,96.633,96.633,3.367,9.257,97.015,97.319,97.319,97.319
+all rows,8,Gradient boosting,94.211,94.099,92.755,93.422,7.245,1.751,,,,
+all rows,8,Decision tree,95.929,97.14,93.571,95.322,6.429,0.077,,,,
+all rows,8,K-nearest neighbours,94.437,94.13,93.265,93.696,6.735,0.187,,,,
+all rows,8,Support vector machine,92.537,93.397,89.49,91.402,10.51,3.201,,,,
+all rows,8,Logistic regression,92.311,92.812,89.592,91.173,10.408,0.114,,,,
+all rows,8,Naive Bayes,60.335,52.776,99.898,69.065,0.102,0.061,60.335,99.719,28.838,44.739
+all rows,8,Soft voting (GB+KNN+DT),96.608,97.985,94.286,96.1,5.714,2.99,,,,
+all rows,8,Stacking + LR,96.653,97.987,94.388,96.154,5.612,13.828,,,,
+all rows,8,PhishNet 1.0 (Optuna stacking),96.653,97.987,94.388,96.154,5.612,15.444,96.653,95.659,98.457,97.038
+all rows,9,Gradient boosting,94.934,93.927,94.694,94.309,5.306,2.387,,,,
+all rows,9,Decision tree,96.472,97.077,94.898,95.975,5.102,0.096,,,,
+all rows,9,K-nearest neighbours,94.573,93.699,94.082,93.89,5.918,0.204,,,,
+all rows,9,Support vector machine,92.673,93.053,90.204,91.606,9.796,4.511,,,,
+all rows,9,Logistic regression,92.628,92.244,91.02,91.628,8.98,0.188,,,,
+all rows,9,Naive Bayes,59.973,52.55,99.898,68.871,0.102,0.152,59.973,99.713,28.188,43.952
+all rows,9,Soft voting (GB+KNN+DT),96.97,96.917,96.224,96.569,3.776,4.382,,,,
+all rows,9,Stacking + LR,96.698,96.995,95.51,96.247,4.49,13.798,,,,
+all rows,9,PhishNet 1.0 (Optuna stacking),96.834,97.101,95.714,96.403,4.286,13.583,96.834,96.627,97.725,97.173
+clean rows,0,Gradient boosting,95.197,97.35,93.232,95.246,6.768,1.198,,,,
+clean rows,0,Decision tree,93.188,94.609,92.047,93.31,7.953,0.065,,,,
+clean rows,0,K-nearest neighbours,93.712,93.761,94.078,93.919,5.922,0.093,,,,
+clean rows,0,Support vector machine,92.576,94.7,90.694,92.653,9.306,0.641,,,,
+clean rows,0,Logistic regression,92.576,94.386,91.032,92.679,8.968,0.09,,,,
+clean rows,0,Naive Bayes,66.55,60.7,99.831,75.496,0.169,0.046,66.55,99.422,31.047,47.318
+clean rows,0,Soft voting (GB+KNN+DT),95.022,96.678,93.57,95.099,6.43,1.248,,,,
+clean rows,0,Stacking + LR,95.721,97.711,93.909,95.772,6.091,6.365,,,,
+clean rows,0,PhishNet 1.0 (Optuna stacking),95.284,96.859,93.909,95.361,6.091,5.309,95.284,93.706,96.751,95.204
+clean rows,1,Gradient boosting,95.895,96.259,95.77,96.014,4.23,1.286,,,,
+clean rows,1,Decision tree,94.672,93.729,96.108,94.904,3.892,0.057,,,,
+clean rows,1,K-nearest neighbours,93.537,93.012,94.585,93.792,5.415,0.128,,,,
+clean rows,1,Support vector machine,94.061,95.321,93.063,94.178,6.937,0.58,,,,
+clean rows,1,Logistic regression,93.712,94.359,93.401,93.878,6.599,0.063,,,,
+clean rows,1,Naive Bayes,65.764,60.122,100.0,75.095,0.0,0.03,65.764,100.0,29.242,45.251
+clean rows,1,Soft voting (GB+KNN+DT),96.157,95.507,97.124,96.309,2.876,1.502,,,,
+clean rows,1,Stacking + LR,96.332,96.134,96.785,96.459,3.215,5.715,,,,
+clean rows,1,PhishNet 1.0 (Optuna stacking),96.245,95.515,97.293,96.396,2.707,5.002,96.245,97.053,95.126,96.08
+clean rows,2,Gradient boosting,95.459,97.869,93.232,95.494,6.768,1.187,,,,
+clean rows,2,Decision tree,93.45,95.423,91.709,93.529,8.291,0.069,,,,
+clean rows,2,K-nearest neighbours,93.624,95.122,92.386,93.734,7.614,0.086,,,,
+clean rows,2,Support vector machine,92.664,96.344,89.171,92.619,10.829,0.745,,,,
+clean rows,2,Logistic regression,92.751,96.014,89.679,92.738,10.321,0.073,,,,
+clean rows,2,Naive Bayes,67.336,61.244,100.0,75.964,0.0,0.043,67.336,100.0,32.491,49.046
+clean rows,2,Soft voting (GB+KNN+DT),95.197,96.367,94.247,95.295,5.753,1.01,,,,
+clean rows,2,Stacking + LR,95.633,97.373,94.078,95.697,5.922,5.428,,,,
+clean rows,2,PhishNet 1.0 (Optuna stacking),95.284,96.696,94.078,95.369,5.922,5.443,95.284,93.86,96.57,95.196
+clean rows,3,Gradient boosting,94.847,95.548,94.416,94.979,5.584,0.873,,,,
+clean rows,3,Decision tree,94.323,95.034,93.909,94.468,6.091,0.043,,,,
+clean rows,3,K-nearest neighbours,94.061,93.95,94.585,94.266,5.415,0.062,,,,
+clean rows,3,Support vector machine,92.926,94.118,92.047,93.071,7.953,0.349,,,,
+clean rows,3,Logistic regression,93.275,94.007,92.893,93.447,7.107,0.061,,,,
+clean rows,3,Naive Bayes,65.59,60.0,100.0,75.0,0.0,0.03,65.59,100.0,28.881,44.818
+clean rows,3,Soft voting (GB+KNN+DT),95.109,95.726,94.755,95.238,5.245,0.888,,,,
+clean rows,3,Stacking + LR,95.721,96.088,95.601,95.844,4.399,4.999,,,,
+clean rows,3,PhishNet 1.0 (Optuna stacking),95.459,96.386,94.755,95.563,5.245,6.232,95.459,94.504,96.209,95.349
+clean rows,4,Gradient boosting,95.459,96.386,94.755,95.563,5.245,1.212,,,,
+clean rows,4,Decision tree,93.712,94.058,93.739,93.898,6.261,0.06,,,,
+clean rows,4,K-nearest neighbours,92.576,92.593,93.063,92.827,6.937,0.108,,,,
+clean rows,4,Support vector machine,94.061,95.637,92.724,94.158,7.276,0.59,,,,
+clean rows,4,Logistic regression,94.061,95.478,92.893,94.168,7.107,0.091,,,,
+clean rows,4,Naive Bayes,66.812,60.865,100.0,75.672,0.0,0.061,66.812,100.0,31.408,47.802
+clean rows,4,Soft voting (GB+KNN+DT),95.546,95.918,95.431,95.674,4.569,1.166,,,,
+clean rows,4,Stacking + LR,96.157,96.913,95.601,96.252,4.399,6.161,,,,
+clean rows,4,PhishNet 1.0 (Optuna stacking),96.07,96.907,95.431,96.164,4.569,5.765,96.07,95.204,96.751,95.971
+clean rows,5,Gradient boosting,95.197,96.69,93.909,95.279,6.091,0.994,,,,
+clean rows,5,Decision tree,93.013,95.062,91.201,93.092,8.799,0.061,,,,
+clean rows,5,K-nearest neighbours,92.664,93.632,92.047,92.833,7.953,0.106,,,,
+clean rows,5,Support vector machine,92.926,95.699,90.355,92.95,9.645,0.623,,,,
+clean rows,5,Logistic regression,92.664,95.027,90.525,92.721,9.475,0.074,,,,
+clean rows,5,Naive Bayes,67.686,61.498,100.0,76.16,0.0,0.061,67.686,100.0,33.213,49.864
+clean rows,5,Soft voting (GB+KNN+DT),95.197,96.367,94.247,95.295,5.753,1.097,,,,
+clean rows,5,Stacking + LR,95.721,96.724,94.924,95.816,5.076,5.201,,,,
+clean rows,5,PhishNet 1.0 (Optuna stacking),95.721,97.049,94.585,95.801,5.415,5.818,95.721,94.376,96.931,95.637
+clean rows,6,Gradient boosting,94.061,93.95,94.585,94.266,5.415,1.023,,,,
+clean rows,6,Decision tree,93.537,93.3,94.247,93.771,5.753,0.067,,,,
+clean rows,6,K-nearest neighbours,92.664,91.901,94.078,92.977,5.922,0.12,,,,
+clean rows,6,Support vector machine,91.179,92.535,90.186,91.345,9.814,0.568,,,,
+clean rows,6,Logistic regression,91.528,91.723,91.878,91.801,8.122,0.066,,,,
+clean rows,6,Naive Bayes,65.415,59.878,100.0,74.905,0.0,0.204,65.415,100.0,28.52,44.382
+clean rows,6,Soft voting (GB+KNN+DT),95.197,95.424,95.262,95.343,4.738,1.72,,,,
+clean rows,6,Stacking + LR,95.022,94.799,95.601,95.198,4.399,5.234,,,,
+clean rows,6,PhishNet 1.0 (Optuna stacking),95.459,95.601,95.601,95.601,4.399,4.359,95.459,95.307,95.307,95.307
+clean rows,7,Gradient boosting,96.245,97.241,95.431,96.328,4.569,0.983,,,,
+clean rows,7,Decision tree,95.633,95.462,96.108,95.784,3.892,0.036,,,,
+clean rows,7,K-nearest neighbours,94.323,94.576,94.416,94.496,5.584,0.072,,,,
+clean rows,7,Support vector machine,94.672,96.491,93.063,94.746,6.937,0.392,,,,
+clean rows,7,Logistic regression,94.41,95.986,93.063,94.502,6.937,0.044,,,,
+clean rows,7,Naive Bayes,67.773,61.562,100.0,76.209,0.0,0.023,67.773,100.0,33.394,50.068
+clean rows,7,Soft voting (GB+KNN+DT),96.419,96.928,96.108,96.517,3.892,0.71,,,,
+clean rows,7,Stacking + LR,96.769,97.595,96.108,96.846,3.892,4.926,,,,
+clean rows,7,PhishNet 1.0 (Optuna stacking),96.594,97.26,96.108,96.681,3.892,7.172,96.594,95.9,97.112,96.502
+clean rows,8,Gradient boosting,94.585,95.369,94.078,94.719,5.922,1.476,,,,
+clean rows,8,Decision tree,93.974,94.237,94.078,94.157,5.922,0.081,,,,
+clean rows,8,K-nearest neighbours,92.489,91.461,94.247,92.833,5.753,0.123,,,,
+clean rows,8,Support vector machine,92.14,93.87,90.694,92.255,9.306,0.544,,,,
+clean rows,8,Logistic regression,92.314,92.699,92.386,92.542,7.614,0.057,,,,
+clean rows,8,Naive Bayes,65.852,60.183,100.0,75.143,0.0,0.029,65.852,100.0,29.422,45.467
+clean rows,8,Soft voting (GB+KNN+DT),95.371,96.062,94.924,95.489,5.076,1.968,,,,
+clean rows,8,Stacking + LR,95.633,96.082,95.431,95.756,4.569,8.007,,,,
+clean rows,8,PhishNet 1.0 (Optuna stacking),95.459,96.068,95.093,95.578,4.907,6.273,95.459,94.821,95.848,95.332
+clean rows,9,Gradient boosting,94.148,95.645,92.893,94.249,7.107,1.044,,,,
+clean rows,9,Decision tree,93.362,93.423,93.739,93.581,6.261,0.066,,,,
+clean rows,9,K-nearest neighbours,93.013,92.512,94.078,93.289,5.922,0.102,,,,
+clean rows,9,Support vector machine,92.926,94.425,91.709,93.047,8.291,0.442,,,,
+clean rows,9,Logistic regression,93.1,94.444,92.047,93.231,7.953,0.071,,,,
+clean rows,9,Naive Bayes,64.803,59.457,100.0,74.574,0.0,0.054,64.803,100.0,27.256,42.837
+clean rows,9,Soft voting (GB+KNN+DT),95.109,95.11,95.431,95.27,4.569,1.083,,,,
+clean rows,9,Stacking + LR,95.633,95.77,95.77,95.77,4.23,4.885,,,,
+clean rows,9,PhishNet 1.0 (Optuna stacking),95.197,95.118,95.601,95.359,4.399,5.036,95.197,95.281,94.765,95.023
