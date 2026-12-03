@@ -11,7 +11,7 @@ A staff member pastes a suspicious link, or checks a website record, and gets **
 | Check B: PhishNet-Guard | PhishNet 1.0 stack (Jain et al., 2026) + class-conditional conformal layer: SAFE / CHECK FIRST / PHISHING at risk level α | `src/lepd/guard.py` |
 | Verdict engine | Strongest warning wins; plain-English reasons; ACSC-based safe actions | `src/lepd/verdict.py`, `src/lepd/features.py` |
 | Report to IT log | CSV log of reported cases (no personal data fields; links may contain tokens, see docs/04) | `src/lepd/report_log.py` |
-| Staff screen | Streamlit app | `app/streamlit_app.py` |
+| Test harness | Streamlit screen, kept only for testing (no interface or dashboard is part of the assessed output) | `app/streamlit_app.py` |
 
 ## Quick start (Windows 10, PowerShell, Python 3.14)
 
@@ -28,7 +28,26 @@ python scripts/run_scenarios.py     # Week 3: 8 hotel scenarios through Check A
 python scripts/train.py             # Week 3: train PhishNet-Guard, save models/phishnet_guard.joblib
 python scripts/evaluate.py          # Week 3: 10 random splits, all rows and clean rows
 python -m pytest -q                 # unit tests
-streamlit run app/streamlit_app.py  # staff screen
+streamlit run app/streamlit_app.py  # test harness only
+```
+
+## Week 5: base paper comparison, testing and hardening
+
+Supervisor direction (3 Dec 2026): no interface or dashboard. The project shows its results next to the base paper
+(PhishNet 1.0, Jain et al., 2026), the technical strategy used to improve it, and the practical implications.
+See `docs/07_base_paper_comparison.md`.
+
+```powershell
+python -m pip install -r requirements-dev.txt
+python scripts/base_paper_comparison.py     # PhishNet 1.0 rebuilt in the paper's setting, grouped CV, clean rows, path to the Guard
+python scripts/base_paper_comparison.py --quick   # one split, nothing saved (about 1 minute, for a live demo)
+python scripts/lookalike_eval.py after      # Check A: 585 generated lookalikes, 110 normal sites, 13 near-brand words
+python scripts/evaluate.py week5            # Check B over 10 splits after the refinement
+python scripts/robustness_test.py           # Check B with 1 to 5 noisy signs per website
+python scripts/measure_speed.py week5       # speed, cold start and memory (P7)
+python -m pytest --cov=src/lepd --cov=app   # all tests with coverage
+python -m bandit -r src app scripts         # static security scan
+python -m pip_audit -r requirements.txt     # known vulnerabilities in the pinned packages
 ```
 
 ## Repository layout
@@ -37,9 +56,9 @@ streamlit run app/streamlit_app.py  # staff screen
 app/            Streamlit staff screen
 config/         trusted_list.json (edited by the manager), settings.json (risk levels, log path)
 data/           README with the download link; raw data is not committed
-docs/           requirements and scope, architecture, environment, logging strategy, risk register, data card, meeting minutes
+docs/           requirements and scope, architecture, environment, logging strategy, risk register, data card, base paper comparison, meeting minutes
 results/        CSV evidence produced by the scripts (checksums, profiles, scenario and evaluation results)
-scripts/        profile_data.py, run_scenarios.py, train.py, evaluate.py
+scripts/        profile_data.py, run_scenarios.py, train.py, evaluate.py, base_paper_comparison.py, lookalike_eval.py, robustness_test.py, measure_speed.py
 src/lepd/       the package
 tests/          pytest unit tests
 ```

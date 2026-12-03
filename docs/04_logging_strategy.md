@@ -22,15 +22,18 @@ Week 1 findings: 11,055 rows, 31 columns, no missing values; 4,898 phishing and 
 | reasons | the reasons shown | Audit of what staff were told |
 | risk_level | high caution | Setting in force |
 | check_a / check_b | result of each check | Shows which check raised the warning |
+| prev_hash / row_hash | 64 hex characters | Week 5 hash chain: an edited, deleted or moved row is detected |
 
 ## What is never stored
 
 Passwords, card numbers, guest names, email bodies or the staff member's name. The link may itself contain
-tracking tokens; the manager should clear the log after review (retention rule to be added in Week 6).
+tracking tokens; the manager should clear the log after review. Week 5 retention rule: rows older than 90 days
+(`report_log_retention_days` in `config/settings.json`) are removed when the Report log tab is opened.
 
 ## Security and governance considerations
 
 * The app never opens the reported link, so checking a link cannot infect the PC.
 * Logs stay on the hotel PC; they are excluded from Git.
-* Week 6 plan: tamper-evidence for the log (hash chain), input length limits enforced everywhere, settings
-  editable by the manager only.
+* Week 5 (done): tamper-evidence for the log (hash chain, checked on the Report log tab); the chain has no secret
+  key, so the manager notes the last row hash at each review; input length limits in the input box, the log and
+  Check A; the caution level is set in `config/settings.json` by the manager and cannot be changed on the staff screen.
