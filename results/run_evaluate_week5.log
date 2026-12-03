@@ -1,0 +1,65 @@
+all rows   seed 0: PhishNet missed  41, Guard(1%) missed  16, check-first 8.3%
+all rows   seed 1: PhishNet missed  34, Guard(1%) missed   5, check-first 8.4%
+all rows   seed 2: PhishNet missed  50, Guard(1%) missed  12, check-first 10.8%
+all rows   seed 3: PhishNet missed  51, Guard(1%) missed   6, check-first 13.5%
+all rows   seed 4: PhishNet missed  54, Guard(1%) missed  12, check-first 10.0%
+all rows   seed 5: PhishNet missed  47, Guard(1%) missed   7, check-first 10.6%
+all rows   seed 6: PhishNet missed  50, Guard(1%) missed  10, check-first 12.7%
+all rows   seed 7: PhishNet missed  40, Guard(1%) missed   6, check-first 12.4%
+all rows   seed 8: PhishNet missed  58, Guard(1%) missed  12, check-first 9.4%
+all rows   seed 9: PhishNet missed  47, Guard(1%) missed   9, check-first 12.8%
+clean rows seed 0: PhishNet missed  34, Guard(1%) missed   5, check-first 24.8%
+clean rows seed 1: PhishNet missed  18, Guard(1%) missed   4, check-first 20.1%
+clean rows seed 2: PhishNet missed  40, Guard(1%) missed   4, check-first 15.3%
+clean rows seed 3: PhishNet missed  30, Guard(1%) missed   6, check-first 19.0%
+clean rows seed 4: PhishNet missed  23, Guard(1%) missed   2, check-first 14.0%
+clean rows seed 5: PhishNet missed  39, Guard(1%) missed   2, check-first 16.8%
+clean rows seed 6: PhishNet missed  21, Guard(1%) missed   5, check-first 13.1%
+clean rows seed 7: PhishNet missed  26, Guard(1%) missed  10, check-first 10.3%
+clean rows seed 8: PhishNet missed  31, Guard(1%) missed   2, check-first 18.3%
+clean rows seed 9: PhishNet missed  30, Guard(1%) missed   0, check-first 22.2%
+data                                all rows  clean rows
+test_rows (mean)                     2211.00     1145.00
+test_rows (max)                      2211.00     1145.00
+phishing_in_test (mean)               980.00      591.00
+phishing_in_test (max)                980.00      591.00
+phishnet_accuracy_% (mean)             96.46       95.56
+phishnet_accuracy_% (max)              97.20       96.51
+phishnet_missed_phishing (mean)        47.20       29.20
+phishnet_missed_phishing (max)         58.00       40.00
+phishnet_false_alarms (mean)           31.00       21.60
+phishnet_false_alarms (max)            40.00       33.00
+phishnet_missed_rate_% (mean)           4.82        4.94
+phishnet_missed_rate_% (max)            5.92        6.77
+a0.01_missed_phishing (mean)            9.50        4.00
+a0.01_missed_phishing (max)            16.00       10.00
+a0.01_missed_rate_% (mean)              0.97        0.68
+a0.01_missed_rate_% (max)               1.63        1.69
+a0.01_false_alarms (mean)              10.70        4.80
+a0.01_false_alarms (max)               15.00       13.00
+a0.01_check_first_% (mean)             10.90       17.39
+a0.01_check_first_% (max)              13.52       24.80
+a0.01_accuracy_on_decided_% (mean)     98.98       99.08
+a0.01_accuracy_on_decided_% (max)      99.48       99.56
+a0.02_missed_phishing (mean)           18.90        9.70
+a0.02_missed_phishing (max)            26.00       16.00
+a0.02_missed_rate_% (mean)              1.93        1.64
+a0.02_missed_rate_% (max)               2.65        2.71
+a0.02_false_alarms (mean)              22.40       12.20
+a0.02_false_alarms (max)               30.00       24.00
+a0.02_check_first_% (mean)              5.27        8.09
+a0.02_check_first_% (max)               7.64       11.18
+a0.02_accuracy_on_decided_% (mean)     98.03       97.93
+a0.02_accuracy_on_decided_% (max)      98.89       98.74
+a0.05_missed_phishing (mean)           30.80       24.10
+a0.05_missed_phishing (max)            45.00       36.00
+a0.05_missed_rate_% (mean)              3.14        4.08
+a0.05_missed_rate_% (max)               4.59        6.09
+a0.05_false_alarms (mean)              31.60       17.90
+a0.05_false_alarms (max)               42.00       27.00
+a0.05_check_first_% (mean)              1.91        1.89
+a0.05_check_first_% (max)               3.71        2.97
+a0.05_accuracy_on_decided_% (mean)     97.13       96.26
+a0.05_accuracy_on_decided_% (max)      98.07       97.34
+done in 2.2 min; saved results/week5_guard_10splits.csv and results/week5_guard_summary.csv
+exit 0
