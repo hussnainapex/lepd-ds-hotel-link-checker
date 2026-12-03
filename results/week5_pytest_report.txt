@@ -1,0 +1,96 @@
+============================= test session starts =============================
+platform win32 -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0 -- .venv\Scripts\python.exe
+rootdir: lepd-ds-hotel-link-checker
+plugins: anyio-4.16.0, platformdirs-4.14.9, cov-7.1.0
+collecting ... collected 72 items
+
+tests/test_app.py::test_link_tab_shows_verdict_reasons_and_actions[https://admin.bookinq.com/extranet-PHISHING] PASSED [  1%]
+tests/test_app.py::test_link_tab_shows_verdict_reasons_and_actions[https://admin.booking.com/hotel/hoteladmin/-SAFE] PASSED [  2%]
+tests/test_app.py::test_link_tab_shows_verdict_reasons_and_actions[https://booking-guestreview.com/login-CHECK FIRST] PASSED [  4%]
+tests/test_app.py::test_link_tab_shows_verdict_reasons_and_actions[https://www.google.com-CHECK FIRST] PASSED [  5%]
+tests/test_app.py::test_record_tab_gives_a_verdict_with_the_checked_model PASSED [  6%]
+tests/test_app.py::test_caution_level_is_not_editable_by_staff PASSED    [  8%]
+tests/test_base_paper.py::test_paper_features_are_the_24_named_boruta_signs PASSED [  9%]
+tests/test_base_paper.py::test_final_model_uses_the_paper_optuna_parameters PASSED [ 11%]
+tests/test_base_paper.py::test_over_sampling_comes_after_scaling_and_only_in_training PASSED [ 12%]
+tests/test_base_paper.py::test_missed_phishing_is_one_minus_recall PASSED [ 13%]
+tests/test_data.py::test_profile_matches_week1_evidence PASSED           [ 15%]
+tests/test_data.py::test_clean_has_no_duplicates_or_conflicts PASSED     [ 16%]
+tests/test_guard_and_log.py::test_conformal_quantile_uses_n_plus_one_rule PASSED [ 18%]
+tests/test_guard_and_log.py::test_three_way_verdicts PASSED              [ 19%]
+tests/test_guard_and_log.py::test_report_log_round_trip PASSED           [ 20%]
+tests/test_guard_and_log.py::test_report_log_blocks_spreadsheet_formulas PASSED [ 22%]
+tests/test_guard_and_log.py::test_evaluate_counts_missed_phishing_and_check_first PASSED [ 23%]
+tests/test_integrity.py::test_model_loads_only_with_matching_hash PASSED [ 25%]
+tests/test_lookalike.py::test_hotel_scenarios[S1-Guest "complaint" email that claims to be from Booking.com-https://booking-guestreview.com/login-CHECK FIRST] PASSED [ 26%]
+tests/test_lookalike.py::test_hotel_scenarios[S2-Extranet reminder with one letter changed-https://admin.bookinq.com/extranet-PHISHING] PASSED [ 27%]
+tests/test_lookalike.py::test_hotel_scenarios[S3-Real brand placed in front of another domain-https://booking.com.secure-verify.net/partner-PHISHING] PASSED [ 29%]
+tests/test_lookalike.py::test_hotel_scenarios[S4-Supplier invoice link from a near copy of the linen supplier-https://harbour-linen.com.au/invoice/7731-PHISHING] PASSED [ 30%]
+tests/test_lookalike.py::test_hotel_scenarios[S5-Expedia payout notice on another domain-https://expedia-payouts.info/account-CHECK FIRST] PASSED [ 31%]
+tests/test_lookalike.py::test_hotel_scenarios[S6-Booking request that opens a number address-http://185.23.44.10/booking/login-PHISHING] PASSED [ 33%]
+tests/test_lookalike.py::test_hotel_scenarios[S7-Genuine Booking.com extranet link-https://admin.booking.com/hotel/hoteladmin/-TRUSTED] PASSED [ 34%]
+tests/test_lookalike.py::test_hotel_scenarios[S8-Genuine Expedia Partner Central link-https://www.expediapartnercentral.com/-TRUSTED] PASSED [ 36%]
+tests/test_lookalike.py::test_two_level_domains PASSED                   [ 37%]
+tests/test_lookalike.py::test_official_subdomains_are_trusted[https://secure.booking.com/myreservations.html] PASSED [ 38%]
+tests/test_lookalike.py::test_official_subdomains_are_trusted[airbnb.com.au] PASSED [ 40%]
+tests/test_lookalike.py::test_official_subdomains_are_trusted[https://www.tripadvisor.com.au/Hotel_Review] PASSED [ 41%]
+tests/test_lookalike.py::test_ip_address_is_phishing PASSED              [ 43%]
+tests/test_lookalike.py::test_punycode_is_phishing PASSED                [ 44%]
+tests/test_lookalike.py::test_invalid_input_is_not_trusted[] PASSED      [ 45%]
+tests/test_lookalike.py::test_invalid_input_is_not_trusted[not a link] PASSED [ 47%]
+tests/test_lookalike.py::test_invalid_input_is_not_trusted[http://] PASSED [ 48%]
+tests/test_lookalike.py::test_invalid_input_is_not_trusted[   ] PASSED   [ 50%]
+tests/test_lookalike.py::test_unknown_site_goes_to_check_b PASSED        [ 51%]
+tests/test_lookalike.py::test_trusted_list_can_be_edited PASSED          [ 52%]
+tests/test_lookalike.py::test_browser_tricks[https://booking.com@evil.com-PHISHING] PASSED [ 54%]
+tests/test_lookalike.py::test_browser_tricks[https://evil.com\\@booking.com-NOT ON LIST] PASSED [ 55%]
+tests/test_lookalike.py::test_browser_tricks[https://b\u043e\u043eking.com-PHISHING] PASSED [ 56%]
+tests/test_lookalike.py::test_browser_tricks[mailto:reservations@booking.com-CHECK FIRST] PASSED [ 58%]
+tests/test_lookalike.py::test_browser_tricks[HTTPS://ADMIN.BOOKING.COM./x-TRUSTED] PASSED [ 59%]
+tests/test_lookalike.py::test_same_name_other_ending_is_check_first PASSED [ 61%]
+tests/test_lookalike.py::test_every_number_address_form_is_phishing[http://3405803801/login] PASSED [ 62%]
+tests/test_lookalike.py::test_every_number_address_form_is_phishing[http://0xcb.0x0.0x71.0x19/] PASSED [ 63%]
+tests/test_lookalike.py::test_every_number_address_form_is_phishing[http://0313.0.0161.031/] PASSED [ 65%]
+tests/test_lookalike.py::test_every_number_address_form_is_phishing[http://[2001:db8::25]/login] PASSED [ 66%]
+tests/test_lookalike.py::test_every_number_address_form_is_phishing[http://203.0.113.25:8080/x] PASSED [ 68%]
+tests/test_lookalike.py::test_swapped_or_dropped_letters_are_phishing[https://agdoa.com] PASSED [ 69%]
+tests/test_lookalike.py::test_swapped_or_dropped_letters_are_phishing[https://gaoda.com] PASSED [ 70%]
+tests/test_lookalike.py::test_swapped_or_dropped_letters_are_phishing[https://airnb.com] PASSED [ 72%]
+tests/test_lookalike.py::test_swapped_or_dropped_letters_are_phishing[https://bookign.com] PASSED [ 73%]
+tests/test_lookalike.py::test_ordinary_words_near_a_brand_are_never_phishing[https://pagoda.com] PASSED [ 75%]
+tests/test_lookalike.py::test_ordinary_words_near_a_brand_are_never_phishing[https://cooking.com] PASSED [ 76%]
+tests/test_lookalike.py::test_ordinary_words_near_a_brand_are_never_phishing[https://expedite.com] PASSED [ 77%]
+tests/test_lookalike.py::test_ordinary_words_near_a_brand_are_never_phishing[https://airbus.com] PASSED [ 79%]
+tests/test_lookalike.py::test_more_two_level_endings PASSED              [ 80%]
+tests/test_report_log_week5.py::test_log_chain_verifies PASSED           [ 81%]
+tests/test_report_log_week5.py::test_edited_row_is_detected PASSED       [ 83%]
+tests/test_report_log_week5.py::test_deleted_row_is_detected PASSED      [ 84%]
+tests/test_report_log_week5.py::test_retention_removes_old_rows_and_chain_still_verifies PASSED [ 86%]
+tests/test_verdict.py::test_strongest_warning_wins PASSED                [ 87%]
+tests/test_verdict.py::test_trusted_link_and_safe_record_is_safe PASSED  [ 88%]
+tests/test_verdict.py::test_check_b_can_overrule_trusted_link PASSED     [ 90%]
+tests/test_verdict.py::test_at_most_three_reasons_and_always_an_action PASSED [ 91%]
+tests/test_verdict.py::test_every_feature_has_plain_reason PASSED        [ 93%]
+tests/test_verdict.py::test_unknown_link_alone_is_never_safe PASSED      [ 94%]
+tests/test_verdict.py::test_unknown_link_with_safe_record_is_safe PASSED [ 95%]
+tests/test_verdict.py::test_nothing_to_check_raises PASSED               [ 97%]
+tests/test_verdict.py::test_warning_is_not_mixed_with_official_address_reason PASSED [ 98%]
+tests/test_verdict.py::test_safe_record_reason_is_not_shown_with_a_phishing_link PASSED [100%]
+
+=============================== tests coverage ================================
+_______________ coverage: platform win32, python 3.14.6-final-0 _______________
+
+Name                     Stmts   Miss  Cover   Missing
+------------------------------------------------------
+app\streamlit_app.py        99      9    91%   32, 35-36, 42, 67, 69-71, 102
+src\lepd\__init__.py         1      0   100%
+src\lepd\data.py            37      8    78%   16-20, 26, 31, 35
+src\lepd\features.py        15      1    93%   61
+src\lepd\guard.py           62      0   100%
+src\lepd\integrity.py       20      0   100%
+src\lepd\lookalike.py      112      4    96%   91-92, 100-101
+src\lepd\report_log.py      63      3    95%   56, 82, 84
+src\lepd\verdict.py         33      0   100%
+------------------------------------------------------
+TOTAL                      442     25    94%
+======================= 72 passed in 166.14s (0:02:46) ========================
