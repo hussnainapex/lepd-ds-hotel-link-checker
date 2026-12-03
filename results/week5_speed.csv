@@ -1,0 +1,6 @@
+operation,runs,mean_ms,target,unit,model_file_MB,machine
+link check + verdict (Check A),1600,1.37,< 1000 ms,ms,0.13,"Windows 10, Python 3.14.6"
+"model load (app start, once)",1,687.45,-,ms,0.13,"Windows 10, Python 3.14.6"
+website record check + verdict (Check B),100,11.14,< 1000 ms,ms,0.13,"Windows 10, Python 3.14.6"
+"cold start in a new process (imports + checked model load + first verdict), max of 5",5,4295.1,-,ms,0.13,"Windows 10, Python 3.14.6"
+peak memory of that process in MB (max of 5),5,199.25,-,MB,0.13,"Windows 10, Python 3.14.6"
