@@ -59,3 +59,24 @@ def test_same_name_other_ending_is_check_first():
     r = check("https://booking.net/login", TRUSTED)
     assert r.verdict == "CHECK FIRST" and "official ending" in r.reasons[0]
     assert check("https://www.expedia.com.au/", TRUSTED).verdict == "TRUSTED"
+
+
+# ---------------- Week 5: hardening after the false-alarm and attack test (scripts/lookalike_eval.py)
+@pytest.mark.parametrize("link", ["http://3405803801/login", "http://0xcb.0x0.0x71.0x19/", "http://0313.0.0161.031/",
+                                  "http://[2001:db8::25]/login", "http://203.0.113.25:8080/x"])
+def test_every_number_address_form_is_phishing(link):
+    assert check(link, TRUSTED).verdict == "PHISHING"
+
+
+@pytest.mark.parametrize("link", ["https://agdoa.com", "https://gaoda.com", "https://airnb.com", "https://bookign.com"])
+def test_swapped_or_dropped_letters_are_phishing(link):
+    assert check(link, TRUSTED).verdict == "PHISHING"
+
+
+@pytest.mark.parametrize("link", ["https://pagoda.com", "https://cooking.com", "https://expedite.com", "https://airbus.com"])
+def test_ordinary_words_near_a_brand_are_never_phishing(link):
+    assert check(link, TRUSTED).verdict in ("CHECK FIRST", "NOT ON LIST")
+
+
+def test_more_two_level_endings():
+    assert registrable("pay.supplier.com.sg") == ("supplier.com.sg", ["pay"])

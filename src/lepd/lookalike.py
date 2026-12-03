@@ -9,9 +9,14 @@ from urllib.parse import urlsplit
 ROOT = Path(__file__).resolve().parents[2]
 TRUSTED_FILE = ROOT / "config" / "trusted_list.json"
 
-TWO_LEVEL = {"com.au", "net.au", "org.au", "edu.au", "gov.au", "co.uk", "org.uk", "ac.uk", "co.nz"}
-HOMOGLYPH = [("rn", "m"), ("vv", "w"), ("0", "o"), ("1", "l"), ("q", "g"), ("5", "s")]
-IP_HOST = re.compile(r"\d{1,3}(\.\d{1,3}){3}")
+# Two-level endings (Week 5: extended from the Australian, UK and NZ set to common Asia-Pacific endings).
+# A full public suffix list is not bundled, so other two-level endings are read as two-part names (risk R5).
+TWO_LEVEL = {"com.au", "net.au", "org.au", "edu.au", "gov.au", "asn.au", "id.au",
+             "co.uk", "org.uk", "ac.uk", "gov.uk", "co.nz", "org.nz", "govt.nz",
+             "com.sg", "com.my", "co.id", "co.in", "co.jp", "com.hk", "com.cn", "co.za", "com.br"}
+HOMOGLYPH = [("rn", "m"), ("vv", "w"), ("0", "o"), ("1", "l"), ("q", "g"), ("5", "s"), ("4", "a"), ("3", "e")]
+# Number addresses in every form a browser accepts (Week 5): dotted decimal, one big number, hex or octal parts, IPv6.
+IP_HOST = re.compile(r"(\d{1,3}(\.\d{1,3}){3}|\d{4,10}|0x[0-9a-f]+(\.(0x[0-9a-f]+|\d+)){0,3}|0[0-7]+(\.\d+){1,3}|[0-9a-f:]*:[0-9a-f:.]*)")
 VALID_HOST = re.compile(r"[a-z0-9-]+(\.[a-z0-9-]+)+")
 
 
@@ -36,14 +41,38 @@ def registrable(host: str):
 
 
 def lev(a: str, b: str) -> int:
-    """Levenshtein edit distance."""
-    prev = list(range(len(b) + 1))
-    for i, ca in enumerate(a, 1):
-        cur = [i]
-        for j, cb in enumerate(b, 1):
-            cur.append(min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (ca != cb)))
-        prev = cur
-    return prev[-1]
+    """Edit distance where two swapped neighbouring letters count as one change (optimal string alignment).
+    Week 5: swaps such as agdoa for agoda were missed by plain Levenshtein distance."""
+    d = [[0] * (len(b) + 1) for _ in range(len(a) + 1)]
+    for i in range(len(a) + 1):
+        d[i][0] = i
+    for j in range(len(b) + 1):
+        d[0][j] = j
+    for i in range(1, len(a) + 1):
+        for j in range(1, len(b) + 1):
+            d[i][j] = min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] != b[j - 1]))
+            if i > 1 and j > 1 and a[i - 1] == b[j - 2] and a[i - 2] == b[j - 1]:
+                d[i][j] = min(d[i][j], d[i - 2][j - 2] + 1)
+    return d[-1][-1]
+
+
+def near_copy(label: str, brand: str) -> str:
+    """'strong' = typical typosquat of the brand, 'weak' = close but could be an ordinary word, '' = not close.
+    Week 5 refinement after the false-alarm test: a changed or added FIRST letter (pagoda, cooking) and two-letter
+    differences (expedite, airbus) are usually real words, so they give CHECK FIRST instead of PHISHING."""
+    best = ""
+    for a, b in ((normalise(label), normalise(brand)), (label, brand)):   # with and without look-alike folding
+        if a == b:
+            return "strong"                              # only look-alike characters differ (rn for m, 0 for o)
+        d = lev(a, b)
+        if d == 1:
+            dropped_or_swapped = len(a) == len(b) - 1 or sorted(a) == sorted(b)
+            if a[0] == b[0] or dropped_or_swapped:
+                return "strong"
+            best = "weak"
+        elif d == 2 and len(b) >= 6:
+            best = "weak"
+    return best
 
 
 def normalise(s: str) -> str:
@@ -63,6 +92,8 @@ def parse_host(link: str) -> tuple[str, str]:
         return "", ""
     user = parts.netloc.rpartition("@")[0].lower()
     host = host.rstrip(".")
+    if host and IP_HOST.fullmatch(host):                 # number address: no further checks of the name needed
+        return host, user
     if host and not host.isascii():                      # look-alike letters -> punycode, so the xn-- rule fires
         try:
             host = host.encode("idna").decode("ascii")
@@ -102,8 +133,10 @@ def check(link: str, trusted: dict | None = None) -> LinkResult:
             weak.append(f'It uses the name "{b}" but not the official ending: the real {name} address is {t}.')
         elif t in prefix:
             strong.append(f'The real address "{t}" is placed in front of a different website ({dom}).')
-        elif lev(normalise(label), normalise(b)) <= 1 or (lev(label, b) <= 2 and len(b) >= 6):
+        elif (nc := near_copy(label, b)) == "strong":
             strong.append(f'"{label}" is a near copy of "{b}" (a letter or dash changed); it is not {name}.')
+        elif nc == "weak":
+            weak.append(f'"{label}" looks similar to "{b}"; make sure it is not a copy of {name}.')
         elif len(b) >= 5 and (b in label or b in prefix):
             weak.append(f'It uses the name "{b}", but it is not the official {name} address.')
     if (strong or weak) and "-" in label:

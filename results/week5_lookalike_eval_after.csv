@@ -1,0 +1,709 @@
+set,brand,trick,link,verdict,correct
+attack,booking.com,@ sign trick,https://booking.com@login-check.net/login,PHISHING,True
+attack,booking.com,brand in front of another domain,https://booking.com.account-check.net/login,PHISHING,True
+attack,booking.com,extra word,https://booking-login.com/login,CHECK FIRST,True
+attack,booking.com,extra word,https://booking-partner.com/login,CHECK FIRST,True
+attack,booking.com,extra word,https://booking-secure.com/login,CHECK FIRST,True
+attack,booking.com,extra word,https://booking-support.com/login,CHECK FIRST,True
+attack,booking.com,extra word,https://booking-verify.com/login,CHECK FIRST,True
+attack,booking.com,extra word,https://login-booking.com/login,CHECK FIRST,True
+attack,booking.com,extra word,https://partner-booking.com/login,CHECK FIRST,True
+attack,booking.com,extra word,https://secure-booking.com/login,CHECK FIRST,True
+attack,booking.com,extra word,https://support-booking.com/login,CHECK FIRST,True
+attack,booking.com,extra word,https://verify-booking.com/login,CHECK FIRST,True
+attack,booking.com,foreign look-alike letter,https://boоking.com/login,PHISHING,True
+attack,booking.com,foreign look-alike letter,https://bоoking.com/login,PHISHING,True
+attack,booking.com,letter doubled,https://bbooking.com/login,PHISHING,True
+attack,booking.com,letter doubled,https://bookiing.com/login,PHISHING,True
+attack,booking.com,letter doubled,https://bookingg.com/login,PHISHING,True
+attack,booking.com,letter doubled,https://bookinng.com/login,PHISHING,True
+attack,booking.com,letter doubled,https://bookking.com/login,PHISHING,True
+attack,booking.com,letter doubled,https://boooking.com/login,PHISHING,True
+attack,booking.com,letter dropped,https://boking.com/login,PHISHING,True
+attack,booking.com,letter dropped,https://booing.com/login,PHISHING,True
+attack,booking.com,letter dropped,https://bookig.com/login,PHISHING,True
+attack,booking.com,letter dropped,https://bookin.com/login,PHISHING,True
+attack,booking.com,letter dropped,https://bookng.com/login,PHISHING,True
+attack,booking.com,letter dropped,https://ooking.com/login,PHISHING,True
+attack,booking.com,letters swapped,https://bokoing.com/login,PHISHING,True
+attack,booking.com,letters swapped,https://booikng.com/login,PHISHING,True
+attack,booking.com,letters swapped,https://bookign.com/login,PHISHING,True
+attack,booking.com,letters swapped,https://booknig.com/login,PHISHING,True
+attack,booking.com,letters swapped,https://oboking.com/login,PHISHING,True
+attack,booking.com,look-alike character,https://b0oking.com/login,PHISHING,True
+attack,booking.com,look-alike character,https://bo0king.com/login,PHISHING,True
+attack,booking.com,look-alike character,https://book1ng.com/login,PHISHING,True
+attack,booking.com,look-alike character,https://bookinq.com/login,PHISHING,True
+attack,booking.com,number address,https://0313.0.0161.031/login,PHISHING,True
+attack,booking.com,number address,https://0xcb.0x0.0x71.0x19/login,PHISHING,True
+attack,booking.com,number address,https://203.0.113.25/login,PHISHING,True
+attack,booking.com,number address,https://203.0.113.25:8080/login,PHISHING,True
+attack,booking.com,number address,https://3405803801/login,PHISHING,True
+attack,booking.com,number address,https://[2001:db8::25]/login,PHISHING,True
+attack,booking.com,other ending,https://booking.co/login,CHECK FIRST,True
+attack,booking.com,other ending,https://booking.help/login,CHECK FIRST,True
+attack,booking.com,other ending,https://booking.info/login,CHECK FIRST,True
+attack,booking.com,other ending,https://booking.net/login,CHECK FIRST,True
+attack,booking.com,other ending,https://booking.org/login,CHECK FIRST,True
+attack,expedia.com,@ sign trick,https://expedia.com@login-check.net/login,PHISHING,True
+attack,expedia.com,brand in front of another domain,https://expedia.com.account-check.net/login,PHISHING,True
+attack,expedia.com,extra word,https://expedia-login.com/login,CHECK FIRST,True
+attack,expedia.com,extra word,https://expedia-partner.com/login,CHECK FIRST,True
+attack,expedia.com,extra word,https://expedia-secure.com/login,CHECK FIRST,True
+attack,expedia.com,extra word,https://expedia-support.com/login,CHECK FIRST,True
+attack,expedia.com,extra word,https://expedia-verify.com/login,CHECK FIRST,True
+attack,expedia.com,extra word,https://login-expedia.com/login,CHECK FIRST,True
+attack,expedia.com,extra word,https://partner-expedia.com/login,CHECK FIRST,True
+attack,expedia.com,extra word,https://secure-expedia.com/login,CHECK FIRST,True
+attack,expedia.com,extra word,https://support-expedia.com/login,CHECK FIRST,True
+attack,expedia.com,extra word,https://verify-expedia.com/login,CHECK FIRST,True
+attack,expedia.com,foreign look-alike letter,https://expediа.com/login,PHISHING,True
+attack,expedia.com,foreign look-alike letter,https://expеdia.com/login,PHISHING,True
+attack,expedia.com,foreign look-alike letter,https://exрedia.com/login,PHISHING,True
+attack,expedia.com,foreign look-alike letter,https://eхpedia.com/login,PHISHING,True
+attack,expedia.com,foreign look-alike letter,https://еxpedia.com/login,PHISHING,True
+attack,expedia.com,letter doubled,https://eexpedia.com/login,PHISHING,True
+attack,expedia.com,letter doubled,https://expeddia.com/login,PHISHING,True
+attack,expedia.com,letter doubled,https://expediaa.com/login,PHISHING,True
+attack,expedia.com,letter doubled,https://expediia.com/login,PHISHING,True
+attack,expedia.com,letter doubled,https://expeedia.com/login,PHISHING,True
+attack,expedia.com,letter doubled,https://exppedia.com/login,PHISHING,True
+attack,expedia.com,letter doubled,https://exxpedia.com/login,PHISHING,True
+attack,expedia.com,letter dropped,https://epedia.com/login,PHISHING,True
+attack,expedia.com,letter dropped,https://exedia.com/login,PHISHING,True
+attack,expedia.com,letter dropped,https://expdia.com/login,PHISHING,True
+attack,expedia.com,letter dropped,https://expeda.com/login,PHISHING,True
+attack,expedia.com,letter dropped,https://expedi.com/login,PHISHING,True
+attack,expedia.com,letter dropped,https://expeia.com/login,PHISHING,True
+attack,expedia.com,letter dropped,https://xpedia.com/login,PHISHING,True
+attack,expedia.com,letters swapped,https://epxedia.com/login,PHISHING,True
+attack,expedia.com,letters swapped,https://exepdia.com/login,PHISHING,True
+attack,expedia.com,letters swapped,https://expdeia.com/login,PHISHING,True
+attack,expedia.com,letters swapped,https://expedai.com/login,PHISHING,True
+attack,expedia.com,letters swapped,https://expeida.com/login,PHISHING,True
+attack,expedia.com,letters swapped,https://xepedia.com/login,PHISHING,True
+attack,expedia.com,look-alike character,https://3xpedia.com/login,PHISHING,True
+attack,expedia.com,look-alike character,https://exp3dia.com/login,PHISHING,True
+attack,expedia.com,look-alike character,https://exped1a.com/login,PHISHING,True
+attack,expedia.com,look-alike character,https://expedi4.com/login,PHISHING,True
+attack,expedia.com,other ending,https://expedia.co/login,CHECK FIRST,True
+attack,expedia.com,other ending,https://expedia.help/login,CHECK FIRST,True
+attack,expedia.com,other ending,https://expedia.info/login,CHECK FIRST,True
+attack,expedia.com,other ending,https://expedia.net/login,CHECK FIRST,True
+attack,expedia.com,other ending,https://expedia.org/login,CHECK FIRST,True
+attack,expedia.com.au,@ sign trick,https://expedia.com.au@login-check.net/login,PHISHING,True
+attack,expedia.com.au,brand in front of another domain,https://expedia.com.au.account-check.net/login,PHISHING,True
+attack,expedia.com.au,foreign look-alike letter,https://expediа.com.au/login,PHISHING,True
+attack,expedia.com.au,foreign look-alike letter,https://expеdia.com.au/login,PHISHING,True
+attack,expedia.com.au,foreign look-alike letter,https://exрedia.com.au/login,PHISHING,True
+attack,expedia.com.au,foreign look-alike letter,https://eхpedia.com.au/login,PHISHING,True
+attack,expedia.com.au,foreign look-alike letter,https://еxpedia.com.au/login,PHISHING,True
+attack,expedia.com.au,letter doubled,https://eexpedia.com.au/login,PHISHING,True
+attack,expedia.com.au,letter doubled,https://expeddia.com.au/login,PHISHING,True
+attack,expedia.com.au,letter doubled,https://expediaa.com.au/login,PHISHING,True
+attack,expedia.com.au,letter doubled,https://expediia.com.au/login,PHISHING,True
+attack,expedia.com.au,letter doubled,https://expeedia.com.au/login,PHISHING,True
+attack,expedia.com.au,letter doubled,https://exppedia.com.au/login,PHISHING,True
+attack,expedia.com.au,letter doubled,https://exxpedia.com.au/login,PHISHING,True
+attack,expedia.com.au,letter dropped,https://epedia.com.au/login,PHISHING,True
+attack,expedia.com.au,letter dropped,https://exedia.com.au/login,PHISHING,True
+attack,expedia.com.au,letter dropped,https://expdia.com.au/login,PHISHING,True
+attack,expedia.com.au,letter dropped,https://expeda.com.au/login,PHISHING,True
+attack,expedia.com.au,letter dropped,https://expedi.com.au/login,PHISHING,True
+attack,expedia.com.au,letter dropped,https://expeia.com.au/login,PHISHING,True
+attack,expedia.com.au,letter dropped,https://xpedia.com.au/login,PHISHING,True
+attack,expedia.com.au,letters swapped,https://epxedia.com.au/login,PHISHING,True
+attack,expedia.com.au,letters swapped,https://exepdia.com.au/login,PHISHING,True
+attack,expedia.com.au,letters swapped,https://expdeia.com.au/login,PHISHING,True
+attack,expedia.com.au,letters swapped,https://expedai.com.au/login,PHISHING,True
+attack,expedia.com.au,letters swapped,https://expeida.com.au/login,PHISHING,True
+attack,expedia.com.au,letters swapped,https://xepedia.com.au/login,PHISHING,True
+attack,expedia.com.au,look-alike character,https://3xpedia.com.au/login,PHISHING,True
+attack,expedia.com.au,look-alike character,https://exp3dia.com.au/login,PHISHING,True
+attack,expedia.com.au,look-alike character,https://exped1a.com.au/login,PHISHING,True
+attack,expedia.com.au,look-alike character,https://expedi4.com.au/login,PHISHING,True
+attack,expediapartnercentral.com,@ sign trick,https://expediapartnercentral.com@login-check.net/login,PHISHING,True
+attack,expediapartnercentral.com,brand in front of another domain,https://expediapartnercentral.com.account-check.net/login,PHISHING,True
+attack,expediapartnercentral.com,extra word,https://expediapartnercentral-login.com/login,CHECK FIRST,True
+attack,expediapartnercentral.com,extra word,https://expediapartnercentral-partner.com/login,CHECK FIRST,True
+attack,expediapartnercentral.com,extra word,https://expediapartnercentral-secure.com/login,CHECK FIRST,True
+attack,expediapartnercentral.com,extra word,https://expediapartnercentral-support.com/login,CHECK FIRST,True
+attack,expediapartnercentral.com,extra word,https://expediapartnercentral-verify.com/login,CHECK FIRST,True
+attack,expediapartnercentral.com,extra word,https://login-expediapartnercentral.com/login,CHECK FIRST,True
+attack,expediapartnercentral.com,extra word,https://partner-expediapartnercentral.com/login,CHECK FIRST,True
+attack,expediapartnercentral.com,extra word,https://secure-expediapartnercentral.com/login,CHECK FIRST,True
+attack,expediapartnercentral.com,extra word,https://support-expediapartnercentral.com/login,CHECK FIRST,True
+attack,expediapartnercentral.com,extra word,https://verify-expediapartnercentral.com/login,CHECK FIRST,True
+attack,expediapartnercentral.com,foreign look-alike letter,https://expediapartnercentrаl.com/login,PHISHING,True
+attack,expediapartnercentral.com,foreign look-alike letter,https://expediapartnercеntral.com/login,PHISHING,True
+attack,expediapartnercentral.com,foreign look-alike letter,https://expediapartnerсentral.com/login,PHISHING,True
+attack,expediapartnercentral.com,foreign look-alike letter,https://expediapartnеrcentral.com/login,PHISHING,True
+attack,expediapartnercentral.com,foreign look-alike letter,https://expediapаrtnercentral.com/login,PHISHING,True
+attack,expediapartnercentral.com,foreign look-alike letter,https://expediaрartnercentral.com/login,PHISHING,True
+attack,expediapartnercentral.com,foreign look-alike letter,https://expediаpartnercentral.com/login,PHISHING,True
+attack,expediapartnercentral.com,foreign look-alike letter,https://expеdiapartnercentral.com/login,PHISHING,True
+attack,expediapartnercentral.com,foreign look-alike letter,https://exрediapartnercentral.com/login,PHISHING,True
+attack,expediapartnercentral.com,foreign look-alike letter,https://eхpediapartnercentral.com/login,PHISHING,True
+attack,expediapartnercentral.com,foreign look-alike letter,https://еxpediapartnercentral.com/login,PHISHING,True
+attack,expediapartnercentral.com,letter doubled,https://eexpediapartnercentral.com/login,PHISHING,True
+attack,expediapartnercentral.com,letter doubled,https://expeddiapartnercentral.com/login,PHISHING,True
+attack,expediapartnercentral.com,letter doubled,https://expediaapartnercentral.com/login,PHISHING,True
+attack,expediapartnercentral.com,letter doubled,https://expediapaartnercentral.com/login,PHISHING,True
+attack,expediapartnercentral.com,letter doubled,https://expediaparrtnercentral.com/login,PHISHING,True
+attack,expediapartnercentral.com,letter doubled,https://expediapartneercentral.com/login,PHISHING,True
+attack,expediapartnercentral.com,letter doubled,https://expediapartnerccentral.com/login,PHISHING,True
+attack,expediapartnercentral.com,letter doubled,https://expediapartnerceentral.com/login,PHISHING,True
+attack,expediapartnercentral.com,letter doubled,https://expediapartnercenntral.com/login,PHISHING,True
+attack,expediapartnercentral.com,letter doubled,https://expediapartnercentraal.com/login,PHISHING,True
+attack,expediapartnercentral.com,letter doubled,https://expediapartnercentrall.com/login,PHISHING,True
+attack,expediapartnercentral.com,letter doubled,https://expediapartnercentrral.com/login,PHISHING,True
+attack,expediapartnercentral.com,letter doubled,https://expediapartnercenttral.com/login,PHISHING,True
+attack,expediapartnercentral.com,letter doubled,https://expediapartnerrcentral.com/login,PHISHING,True
+attack,expediapartnercentral.com,letter doubled,https://expediapartnnercentral.com/login,PHISHING,True
+attack,expediapartnercentral.com,letter doubled,https://expediaparttnercentral.com/login,PHISHING,True
+attack,expediapartnercentral.com,letter doubled,https://expediappartnercentral.com/login,PHISHING,True
+attack,expediapartnercentral.com,letter doubled,https://expediiapartnercentral.com/login,PHISHING,True
+attack,expediapartnercentral.com,letter doubled,https://expeediapartnercentral.com/login,PHISHING,True
+attack,expediapartnercentral.com,letter doubled,https://exppediapartnercentral.com/login,PHISHING,True
+attack,expediapartnercentral.com,letter doubled,https://exxpediapartnercentral.com/login,PHISHING,True
+attack,expediapartnercentral.com,letter dropped,https://epediapartnercentral.com/login,PHISHING,True
+attack,expediapartnercentral.com,letter dropped,https://exediapartnercentral.com/login,PHISHING,True
+attack,expediapartnercentral.com,letter dropped,https://expdiapartnercentral.com/login,PHISHING,True
+attack,expediapartnercentral.com,letter dropped,https://expedapartnercentral.com/login,PHISHING,True
+attack,expediapartnercentral.com,letter dropped,https://expediaartnercentral.com/login,PHISHING,True
+attack,expediapartnercentral.com,letter dropped,https://expediaparnercentral.com/login,PHISHING,True
+attack,expediapartnercentral.com,letter dropped,https://expediapartercentral.com/login,PHISHING,True
+attack,expediapartnercentral.com,letter dropped,https://expediapartnecentral.com/login,PHISHING,True
+attack,expediapartnercentral.com,letter dropped,https://expediapartnercenral.com/login,PHISHING,True
+attack,expediapartnercentral.com,letter dropped,https://expediapartnercental.com/login,PHISHING,True
+attack,expediapartnercentral.com,letter dropped,https://expediapartnercentra.com/login,PHISHING,True
+attack,expediapartnercentral.com,letter dropped,https://expediapartnercentrl.com/login,PHISHING,True
+attack,expediapartnercentral.com,letter dropped,https://expediapartnercetral.com/login,PHISHING,True
+attack,expediapartnercentral.com,letter dropped,https://expediapartnercntral.com/login,PHISHING,True
+attack,expediapartnercentral.com,letter dropped,https://expediapartnerentral.com/login,PHISHING,True
+attack,expediapartnercentral.com,letter dropped,https://expediapartnrcentral.com/login,PHISHING,True
+attack,expediapartnercentral.com,letter dropped,https://expediapatnercentral.com/login,PHISHING,True
+attack,expediapartnercentral.com,letter dropped,https://expediaprtnercentral.com/login,PHISHING,True
+attack,expediapartnercentral.com,letter dropped,https://expedipartnercentral.com/login,PHISHING,True
+attack,expediapartnercentral.com,letter dropped,https://expeiapartnercentral.com/login,PHISHING,True
+attack,expediapartnercentral.com,letter dropped,https://xpediapartnercentral.com/login,PHISHING,True
+attack,expediapartnercentral.com,letters swapped,https://epxediapartnercentral.com/login,PHISHING,True
+attack,expediapartnercentral.com,letters swapped,https://exepdiapartnercentral.com/login,PHISHING,True
+attack,expediapartnercentral.com,letters swapped,https://expdeiapartnercentral.com/login,PHISHING,True
+attack,expediapartnercentral.com,letters swapped,https://expedaipartnercentral.com/login,PHISHING,True
+attack,expediapartnercentral.com,letters swapped,https://expediaaprtnercentral.com/login,PHISHING,True
+attack,expediapartnercentral.com,letters swapped,https://expediaparntercentral.com/login,PHISHING,True
+attack,expediapartnercentral.com,letters swapped,https://expediapartenrcentral.com/login,PHISHING,True
+attack,expediapartnercentral.com,letters swapped,https://expediapartnecrentral.com/login,PHISHING,True
+attack,expediapartnercentral.com,letters swapped,https://expediapartnercenrtal.com/login,PHISHING,True
+attack,expediapartnercentral.com,letters swapped,https://expediapartnercentarl.com/login,PHISHING,True
+attack,expediapartnercentral.com,letters swapped,https://expediapartnercentrla.com/login,PHISHING,True
+attack,expediapartnercentral.com,letters swapped,https://expediapartnercetnral.com/login,PHISHING,True
+attack,expediapartnercentral.com,letters swapped,https://expediapartnercnetral.com/login,PHISHING,True
+attack,expediapartnercentral.com,letters swapped,https://expediapartnerecntral.com/login,PHISHING,True
+attack,expediapartnercentral.com,letters swapped,https://expediapartnrecentral.com/login,PHISHING,True
+attack,expediapartnercentral.com,letters swapped,https://expediapatrnercentral.com/login,PHISHING,True
+attack,expediapartnercentral.com,letters swapped,https://expediapratnercentral.com/login,PHISHING,True
+attack,expediapartnercentral.com,letters swapped,https://expedipaartnercentral.com/login,PHISHING,True
+attack,expediapartnercentral.com,letters swapped,https://expeidapartnercentral.com/login,PHISHING,True
+attack,expediapartnercentral.com,letters swapped,https://xepediapartnercentral.com/login,PHISHING,True
+attack,expediapartnercentral.com,look-alike character,https://3xpediapartnercentral.com/login,PHISHING,True
+attack,expediapartnercentral.com,look-alike character,https://exp3diapartnercentral.com/login,PHISHING,True
+attack,expediapartnercentral.com,look-alike character,https://exped1apartnercentral.com/login,PHISHING,True
+attack,expediapartnercentral.com,look-alike character,https://expedi4partnercentral.com/login,PHISHING,True
+attack,expediapartnercentral.com,look-alike character,https://expediap4rtnercentral.com/login,PHISHING,True
+attack,expediapartnercentral.com,look-alike character,https://expediapartn3rcentral.com/login,PHISHING,True
+attack,expediapartnercentral.com,look-alike character,https://expediapartnerc3ntral.com/login,PHISHING,True
+attack,expediapartnercentral.com,look-alike character,https://expediapartnercentr4l.com/login,PHISHING,True
+attack,expediapartnercentral.com,look-alike character,https://expediapartnercentra1.com/login,PHISHING,True
+attack,expediapartnercentral.com,other ending,https://expediapartnercentral.co/login,CHECK FIRST,True
+attack,expediapartnercentral.com,other ending,https://expediapartnercentral.help/login,CHECK FIRST,True
+attack,expediapartnercentral.com,other ending,https://expediapartnercentral.info/login,CHECK FIRST,True
+attack,expediapartnercentral.com,other ending,https://expediapartnercentral.net/login,CHECK FIRST,True
+attack,expediapartnercentral.com,other ending,https://expediapartnercentral.org/login,CHECK FIRST,True
+attack,airbnb.com,@ sign trick,https://airbnb.com@login-check.net/login,PHISHING,True
+attack,airbnb.com,brand in front of another domain,https://airbnb.com.account-check.net/login,PHISHING,True
+attack,airbnb.com,extra word,https://airbnb-login.com/login,CHECK FIRST,True
+attack,airbnb.com,extra word,https://airbnb-partner.com/login,CHECK FIRST,True
+attack,airbnb.com,extra word,https://airbnb-secure.com/login,CHECK FIRST,True
+attack,airbnb.com,extra word,https://airbnb-support.com/login,CHECK FIRST,True
+attack,airbnb.com,extra word,https://airbnb-verify.com/login,CHECK FIRST,True
+attack,airbnb.com,extra word,https://login-airbnb.com/login,CHECK FIRST,True
+attack,airbnb.com,extra word,https://partner-airbnb.com/login,CHECK FIRST,True
+attack,airbnb.com,extra word,https://secure-airbnb.com/login,CHECK FIRST,True
+attack,airbnb.com,extra word,https://support-airbnb.com/login,CHECK FIRST,True
+attack,airbnb.com,extra word,https://verify-airbnb.com/login,CHECK FIRST,True
+attack,airbnb.com,foreign look-alike letter,https://аirbnb.com/login,PHISHING,True
+attack,airbnb.com,letter doubled,https://aairbnb.com/login,PHISHING,True
+attack,airbnb.com,letter doubled,https://aiirbnb.com/login,PHISHING,True
+attack,airbnb.com,letter doubled,https://airbbnb.com/login,PHISHING,True
+attack,airbnb.com,letter doubled,https://airbnbb.com/login,PHISHING,True
+attack,airbnb.com,letter doubled,https://airbnnb.com/login,PHISHING,True
+attack,airbnb.com,letter doubled,https://airrbnb.com/login,PHISHING,True
+attack,airbnb.com,letter dropped,https://aibnb.com/login,PHISHING,True
+attack,airbnb.com,letter dropped,https://airbb.com/login,PHISHING,True
+attack,airbnb.com,letter dropped,https://airbn.com/login,PHISHING,True
+attack,airbnb.com,letter dropped,https://airnb.com/login,PHISHING,True
+attack,airbnb.com,letter dropped,https://arbnb.com/login,PHISHING,True
+attack,airbnb.com,letter dropped,https://irbnb.com/login,PHISHING,True
+attack,airbnb.com,letters swapped,https://aibrnb.com/login,PHISHING,True
+attack,airbnb.com,letters swapped,https://airbbn.com/login,PHISHING,True
+attack,airbnb.com,letters swapped,https://airnbb.com/login,PHISHING,True
+attack,airbnb.com,letters swapped,https://aribnb.com/login,PHISHING,True
+attack,airbnb.com,letters swapped,https://iarbnb.com/login,PHISHING,True
+attack,airbnb.com,look-alike character,https://4irbnb.com/login,PHISHING,True
+attack,airbnb.com,look-alike character,https://a1rbnb.com/login,PHISHING,True
+attack,airbnb.com,other ending,https://airbnb.co/login,CHECK FIRST,True
+attack,airbnb.com,other ending,https://airbnb.help/login,CHECK FIRST,True
+attack,airbnb.com,other ending,https://airbnb.info/login,CHECK FIRST,True
+attack,airbnb.com,other ending,https://airbnb.net/login,CHECK FIRST,True
+attack,airbnb.com,other ending,https://airbnb.org/login,CHECK FIRST,True
+attack,airbnb.com.au,@ sign trick,https://airbnb.com.au@login-check.net/login,PHISHING,True
+attack,airbnb.com.au,brand in front of another domain,https://airbnb.com.au.account-check.net/login,PHISHING,True
+attack,airbnb.com.au,foreign look-alike letter,https://аirbnb.com.au/login,PHISHING,True
+attack,airbnb.com.au,letter doubled,https://aairbnb.com.au/login,PHISHING,True
+attack,airbnb.com.au,letter doubled,https://aiirbnb.com.au/login,PHISHING,True
+attack,airbnb.com.au,letter doubled,https://airbbnb.com.au/login,PHISHING,True
+attack,airbnb.com.au,letter doubled,https://airbnbb.com.au/login,PHISHING,True
+attack,airbnb.com.au,letter doubled,https://airbnnb.com.au/login,PHISHING,True
+attack,airbnb.com.au,letter doubled,https://airrbnb.com.au/login,PHISHING,True
+attack,airbnb.com.au,letter dropped,https://aibnb.com.au/login,PHISHING,True
+attack,airbnb.com.au,letter dropped,https://airbb.com.au/login,PHISHING,True
+attack,airbnb.com.au,letter dropped,https://airbn.com.au/login,PHISHING,True
+attack,airbnb.com.au,letter dropped,https://airnb.com.au/login,PHISHING,True
+attack,airbnb.com.au,letter dropped,https://arbnb.com.au/login,PHISHING,True
+attack,airbnb.com.au,letter dropped,https://irbnb.com.au/login,PHISHING,True
+attack,airbnb.com.au,letters swapped,https://aibrnb.com.au/login,PHISHING,True
+attack,airbnb.com.au,letters swapped,https://airbbn.com.au/login,PHISHING,True
+attack,airbnb.com.au,letters swapped,https://airnbb.com.au/login,PHISHING,True
+attack,airbnb.com.au,letters swapped,https://aribnb.com.au/login,PHISHING,True
+attack,airbnb.com.au,letters swapped,https://iarbnb.com.au/login,PHISHING,True
+attack,airbnb.com.au,look-alike character,https://4irbnb.com.au/login,PHISHING,True
+attack,airbnb.com.au,look-alike character,https://a1rbnb.com.au/login,PHISHING,True
+attack,agoda.com,@ sign trick,https://agoda.com@login-check.net/login,PHISHING,True
+attack,agoda.com,brand in front of another domain,https://agoda.com.account-check.net/login,PHISHING,True
+attack,agoda.com,extra word,https://agoda-login.com/login,CHECK FIRST,True
+attack,agoda.com,extra word,https://agoda-partner.com/login,CHECK FIRST,True
+attack,agoda.com,extra word,https://agoda-secure.com/login,CHECK FIRST,True
+attack,agoda.com,extra word,https://agoda-support.com/login,CHECK FIRST,True
+attack,agoda.com,extra word,https://agoda-verify.com/login,CHECK FIRST,True
+attack,agoda.com,extra word,https://login-agoda.com/login,CHECK FIRST,True
+attack,agoda.com,extra word,https://partner-agoda.com/login,CHECK FIRST,True
+attack,agoda.com,extra word,https://secure-agoda.com/login,CHECK FIRST,True
+attack,agoda.com,extra word,https://support-agoda.com/login,CHECK FIRST,True
+attack,agoda.com,extra word,https://verify-agoda.com/login,CHECK FIRST,True
+attack,agoda.com,foreign look-alike letter,https://agodа.com/login,PHISHING,True
+attack,agoda.com,foreign look-alike letter,https://agоda.com/login,PHISHING,True
+attack,agoda.com,foreign look-alike letter,https://аgoda.com/login,PHISHING,True
+attack,agoda.com,letter doubled,https://aagoda.com/login,PHISHING,True
+attack,agoda.com,letter doubled,https://aggoda.com/login,PHISHING,True
+attack,agoda.com,letter doubled,https://agodaa.com/login,PHISHING,True
+attack,agoda.com,letter doubled,https://agodda.com/login,PHISHING,True
+attack,agoda.com,letter doubled,https://agooda.com/login,PHISHING,True
+attack,agoda.com,letter dropped,https://agda.com/login,PHISHING,True
+attack,agoda.com,letter dropped,https://agoa.com/login,PHISHING,True
+attack,agoda.com,letter dropped,https://agod.com/login,PHISHING,True
+attack,agoda.com,letter dropped,https://aoda.com/login,PHISHING,True
+attack,agoda.com,letter dropped,https://goda.com/login,PHISHING,True
+attack,agoda.com,letters swapped,https://agdoa.com/login,PHISHING,True
+attack,agoda.com,letters swapped,https://agoad.com/login,PHISHING,True
+attack,agoda.com,letters swapped,https://aogda.com/login,PHISHING,True
+attack,agoda.com,letters swapped,https://gaoda.com/login,PHISHING,True
+attack,agoda.com,look-alike character,https://4goda.com/login,PHISHING,True
+attack,agoda.com,look-alike character,https://ag0da.com/login,PHISHING,True
+attack,agoda.com,look-alike character,https://agod4.com/login,PHISHING,True
+attack,agoda.com,look-alike character,https://aqoda.com/login,PHISHING,True
+attack,agoda.com,other ending,https://agoda.co/login,CHECK FIRST,True
+attack,agoda.com,other ending,https://agoda.help/login,CHECK FIRST,True
+attack,agoda.com,other ending,https://agoda.info/login,CHECK FIRST,True
+attack,agoda.com,other ending,https://agoda.net/login,CHECK FIRST,True
+attack,agoda.com,other ending,https://agoda.org/login,CHECK FIRST,True
+attack,tripadvisor.com,@ sign trick,https://tripadvisor.com@login-check.net/login,PHISHING,True
+attack,tripadvisor.com,brand in front of another domain,https://tripadvisor.com.account-check.net/login,PHISHING,True
+attack,tripadvisor.com,extra word,https://login-tripadvisor.com/login,CHECK FIRST,True
+attack,tripadvisor.com,extra word,https://partner-tripadvisor.com/login,CHECK FIRST,True
+attack,tripadvisor.com,extra word,https://secure-tripadvisor.com/login,CHECK FIRST,True
+attack,tripadvisor.com,extra word,https://support-tripadvisor.com/login,CHECK FIRST,True
+attack,tripadvisor.com,extra word,https://tripadvisor-login.com/login,CHECK FIRST,True
+attack,tripadvisor.com,extra word,https://tripadvisor-partner.com/login,CHECK FIRST,True
+attack,tripadvisor.com,extra word,https://tripadvisor-secure.com/login,CHECK FIRST,True
+attack,tripadvisor.com,extra word,https://tripadvisor-support.com/login,CHECK FIRST,True
+attack,tripadvisor.com,extra word,https://tripadvisor-verify.com/login,CHECK FIRST,True
+attack,tripadvisor.com,extra word,https://verify-tripadvisor.com/login,CHECK FIRST,True
+attack,tripadvisor.com,foreign look-alike letter,https://tripadvisоr.com/login,PHISHING,True
+attack,tripadvisor.com,foreign look-alike letter,https://tripаdvisor.com/login,PHISHING,True
+attack,tripadvisor.com,foreign look-alike letter,https://triрadvisor.com/login,PHISHING,True
+attack,tripadvisor.com,letter doubled,https://triipadvisor.com/login,PHISHING,True
+attack,tripadvisor.com,letter doubled,https://tripaadvisor.com/login,PHISHING,True
+attack,tripadvisor.com,letter doubled,https://tripaddvisor.com/login,PHISHING,True
+attack,tripadvisor.com,letter doubled,https://tripadviisor.com/login,PHISHING,True
+attack,tripadvisor.com,letter doubled,https://tripadvisoor.com/login,PHISHING,True
+attack,tripadvisor.com,letter doubled,https://tripadvisorr.com/login,PHISHING,True
+attack,tripadvisor.com,letter doubled,https://tripadvissor.com/login,PHISHING,True
+attack,tripadvisor.com,letter doubled,https://tripadvvisor.com/login,PHISHING,True
+attack,tripadvisor.com,letter doubled,https://trippadvisor.com/login,PHISHING,True
+attack,tripadvisor.com,letter doubled,https://trripadvisor.com/login,PHISHING,True
+attack,tripadvisor.com,letter doubled,https://ttripadvisor.com/login,PHISHING,True
+attack,tripadvisor.com,letter dropped,https://ripadvisor.com/login,PHISHING,True
+attack,tripadvisor.com,letter dropped,https://tipadvisor.com/login,PHISHING,True
+attack,tripadvisor.com,letter dropped,https://triadvisor.com/login,PHISHING,True
+attack,tripadvisor.com,letter dropped,https://tripadisor.com/login,PHISHING,True
+attack,tripadvisor.com,letter dropped,https://tripadvior.com/login,PHISHING,True
+attack,tripadvisor.com,letter dropped,https://tripadviso.com/login,PHISHING,True
+attack,tripadvisor.com,letter dropped,https://tripadvisr.com/login,PHISHING,True
+attack,tripadvisor.com,letter dropped,https://tripadvsor.com/login,PHISHING,True
+attack,tripadvisor.com,letter dropped,https://tripavisor.com/login,PHISHING,True
+attack,tripadvisor.com,letter dropped,https://tripdvisor.com/login,PHISHING,True
+attack,tripadvisor.com,letter dropped,https://trpadvisor.com/login,PHISHING,True
+attack,tripadvisor.com,letters swapped,https://rtipadvisor.com/login,PHISHING,True
+attack,tripadvisor.com,letters swapped,https://tirpadvisor.com/login,PHISHING,True
+attack,tripadvisor.com,letters swapped,https://triapdvisor.com/login,PHISHING,True
+attack,tripadvisor.com,letters swapped,https://tripadivsor.com/login,PHISHING,True
+attack,tripadvisor.com,letters swapped,https://tripadviosr.com/login,PHISHING,True
+attack,tripadvisor.com,letters swapped,https://tripadvisro.com/login,PHISHING,True
+attack,tripadvisor.com,letters swapped,https://tripadvsior.com/login,PHISHING,True
+attack,tripadvisor.com,letters swapped,https://tripavdisor.com/login,PHISHING,True
+attack,tripadvisor.com,letters swapped,https://tripdavisor.com/login,PHISHING,True
+attack,tripadvisor.com,letters swapped,https://trpiadvisor.com/login,PHISHING,True
+attack,tripadvisor.com,look-alike character,https://tr1padvisor.com/login,PHISHING,True
+attack,tripadvisor.com,look-alike character,https://trip4dvisor.com/login,PHISHING,True
+attack,tripadvisor.com,look-alike character,https://tripadv1sor.com/login,PHISHING,True
+attack,tripadvisor.com,look-alike character,https://tripadvi5or.com/login,PHISHING,True
+attack,tripadvisor.com,look-alike character,https://tripadvis0r.com/login,PHISHING,True
+attack,tripadvisor.com,other ending,https://tripadvisor.co/login,CHECK FIRST,True
+attack,tripadvisor.com,other ending,https://tripadvisor.help/login,CHECK FIRST,True
+attack,tripadvisor.com,other ending,https://tripadvisor.info/login,CHECK FIRST,True
+attack,tripadvisor.com,other ending,https://tripadvisor.net/login,CHECK FIRST,True
+attack,tripadvisor.com,other ending,https://tripadvisor.org/login,CHECK FIRST,True
+attack,tripadvisor.com.au,@ sign trick,https://tripadvisor.com.au@login-check.net/login,PHISHING,True
+attack,tripadvisor.com.au,brand in front of another domain,https://tripadvisor.com.au.account-check.net/login,PHISHING,True
+attack,tripadvisor.com.au,foreign look-alike letter,https://tripadvisоr.com.au/login,PHISHING,True
+attack,tripadvisor.com.au,foreign look-alike letter,https://tripаdvisor.com.au/login,PHISHING,True
+attack,tripadvisor.com.au,foreign look-alike letter,https://triрadvisor.com.au/login,PHISHING,True
+attack,tripadvisor.com.au,letter doubled,https://triipadvisor.com.au/login,PHISHING,True
+attack,tripadvisor.com.au,letter doubled,https://tripaadvisor.com.au/login,PHISHING,True
+attack,tripadvisor.com.au,letter doubled,https://tripaddvisor.com.au/login,PHISHING,True
+attack,tripadvisor.com.au,letter doubled,https://tripadviisor.com.au/login,PHISHING,True
+attack,tripadvisor.com.au,letter doubled,https://tripadvisoor.com.au/login,PHISHING,True
+attack,tripadvisor.com.au,letter doubled,https://tripadvisorr.com.au/login,PHISHING,True
+attack,tripadvisor.com.au,letter doubled,https://tripadvissor.com.au/login,PHISHING,True
+attack,tripadvisor.com.au,letter doubled,https://tripadvvisor.com.au/login,PHISHING,True
+attack,tripadvisor.com.au,letter doubled,https://trippadvisor.com.au/login,PHISHING,True
+attack,tripadvisor.com.au,letter doubled,https://trripadvisor.com.au/login,PHISHING,True
+attack,tripadvisor.com.au,letter doubled,https://ttripadvisor.com.au/login,PHISHING,True
+attack,tripadvisor.com.au,letter dropped,https://ripadvisor.com.au/login,PHISHING,True
+attack,tripadvisor.com.au,letter dropped,https://tipadvisor.com.au/login,PHISHING,True
+attack,tripadvisor.com.au,letter dropped,https://triadvisor.com.au/login,PHISHING,True
+attack,tripadvisor.com.au,letter dropped,https://tripadisor.com.au/login,PHISHING,True
+attack,tripadvisor.com.au,letter dropped,https://tripadvior.com.au/login,PHISHING,True
+attack,tripadvisor.com.au,letter dropped,https://tripadviso.com.au/login,PHISHING,True
+attack,tripadvisor.com.au,letter dropped,https://tripadvisr.com.au/login,PHISHING,True
+attack,tripadvisor.com.au,letter dropped,https://tripadvsor.com.au/login,PHISHING,True
+attack,tripadvisor.com.au,letter dropped,https://tripavisor.com.au/login,PHISHING,True
+attack,tripadvisor.com.au,letter dropped,https://tripdvisor.com.au/login,PHISHING,True
+attack,tripadvisor.com.au,letter dropped,https://trpadvisor.com.au/login,PHISHING,True
+attack,tripadvisor.com.au,letters swapped,https://rtipadvisor.com.au/login,PHISHING,True
+attack,tripadvisor.com.au,letters swapped,https://tirpadvisor.com.au/login,PHISHING,True
+attack,tripadvisor.com.au,letters swapped,https://triapdvisor.com.au/login,PHISHING,True
+attack,tripadvisor.com.au,letters swapped,https://tripadivsor.com.au/login,PHISHING,True
+attack,tripadvisor.com.au,letters swapped,https://tripadviosr.com.au/login,PHISHING,True
+attack,tripadvisor.com.au,letters swapped,https://tripadvisro.com.au/login,PHISHING,True
+attack,tripadvisor.com.au,letters swapped,https://tripadvsior.com.au/login,PHISHING,True
+attack,tripadvisor.com.au,letters swapped,https://tripavdisor.com.au/login,PHISHING,True
+attack,tripadvisor.com.au,letters swapped,https://tripdavisor.com.au/login,PHISHING,True
+attack,tripadvisor.com.au,letters swapped,https://trpiadvisor.com.au/login,PHISHING,True
+attack,tripadvisor.com.au,look-alike character,https://tr1padvisor.com.au/login,PHISHING,True
+attack,tripadvisor.com.au,look-alike character,https://trip4dvisor.com.au/login,PHISHING,True
+attack,tripadvisor.com.au,look-alike character,https://tripadv1sor.com.au/login,PHISHING,True
+attack,tripadvisor.com.au,look-alike character,https://tripadvi5or.com.au/login,PHISHING,True
+attack,tripadvisor.com.au,look-alike character,https://tripadvis0r.com.au/login,PHISHING,True
+attack,siteminder.com,@ sign trick,https://siteminder.com@login-check.net/login,PHISHING,True
+attack,siteminder.com,brand in front of another domain,https://siteminder.com.account-check.net/login,PHISHING,True
+attack,siteminder.com,extra word,https://login-siteminder.com/login,CHECK FIRST,True
+attack,siteminder.com,extra word,https://partner-siteminder.com/login,CHECK FIRST,True
+attack,siteminder.com,extra word,https://secure-siteminder.com/login,CHECK FIRST,True
+attack,siteminder.com,extra word,https://siteminder-login.com/login,CHECK FIRST,True
+attack,siteminder.com,extra word,https://siteminder-partner.com/login,CHECK FIRST,True
+attack,siteminder.com,extra word,https://siteminder-secure.com/login,CHECK FIRST,True
+attack,siteminder.com,extra word,https://siteminder-support.com/login,CHECK FIRST,True
+attack,siteminder.com,extra word,https://siteminder-verify.com/login,CHECK FIRST,True
+attack,siteminder.com,extra word,https://support-siteminder.com/login,CHECK FIRST,True
+attack,siteminder.com,extra word,https://verify-siteminder.com/login,CHECK FIRST,True
+attack,siteminder.com,foreign look-alike letter,https://sitemindеr.com/login,PHISHING,True
+attack,siteminder.com,foreign look-alike letter,https://sitеminder.com/login,PHISHING,True
+attack,siteminder.com,letter doubled,https://siiteminder.com/login,PHISHING,True
+attack,siteminder.com,letter doubled,https://siteeminder.com/login,PHISHING,True
+attack,siteminder.com,letter doubled,https://sitemiinder.com/login,PHISHING,True
+attack,siteminder.com,letter doubled,https://sitemindder.com/login,PHISHING,True
+attack,siteminder.com,letter doubled,https://sitemindeer.com/login,PHISHING,True
+attack,siteminder.com,letter doubled,https://siteminderr.com/login,PHISHING,True
+attack,siteminder.com,letter doubled,https://siteminnder.com/login,PHISHING,True
+attack,siteminder.com,letter doubled,https://sitemminder.com/login,PHISHING,True
+attack,siteminder.com,letter doubled,https://sitteminder.com/login,PHISHING,True
+attack,siteminder.com,letter doubled,https://ssiteminder.com/login,PHISHING,True
+attack,siteminder.com,letter dropped,https://iteminder.com/login,PHISHING,True
+attack,siteminder.com,letter dropped,https://sieminder.com/login,PHISHING,True
+attack,siteminder.com,letter dropped,https://siteinder.com/login,PHISHING,True
+attack,siteminder.com,letter dropped,https://sitemider.com/login,PHISHING,True
+attack,siteminder.com,letter dropped,https://siteminde.com/login,PHISHING,True
+attack,siteminder.com,letter dropped,https://sitemindr.com/login,PHISHING,True
+attack,siteminder.com,letter dropped,https://siteminer.com/login,PHISHING,True
+attack,siteminder.com,letter dropped,https://sitemnder.com/login,PHISHING,True
+attack,siteminder.com,letter dropped,https://sitminder.com/login,PHISHING,True
+attack,siteminder.com,letter dropped,https://steminder.com/login,PHISHING,True
+attack,siteminder.com,letters swapped,https://isteminder.com/login,PHISHING,True
+attack,siteminder.com,letters swapped,https://sietminder.com/login,PHISHING,True
+attack,siteminder.com,letters swapped,https://siteimnder.com/login,PHISHING,True
+attack,siteminder.com,letters swapped,https://sitemidner.com/login,PHISHING,True
+attack,siteminder.com,letters swapped,https://sitemindre.com/login,PHISHING,True
+attack,siteminder.com,letters swapped,https://siteminedr.com/login,PHISHING,True
+attack,siteminder.com,letters swapped,https://sitemnider.com/login,PHISHING,True
+attack,siteminder.com,letters swapped,https://sitmeinder.com/login,PHISHING,True
+attack,siteminder.com,letters swapped,https://stieminder.com/login,PHISHING,True
+attack,siteminder.com,look-alike character,https://5iteminder.com/login,PHISHING,True
+attack,siteminder.com,look-alike character,https://s1teminder.com/login,PHISHING,True
+attack,siteminder.com,look-alike character,https://sit3minder.com/login,PHISHING,True
+attack,siteminder.com,look-alike character,https://sitem1nder.com/login,PHISHING,True
+attack,siteminder.com,look-alike character,https://sitemind3r.com/login,PHISHING,True
+attack,siteminder.com,look-alike character,https://siterninder.com/login,PHISHING,True
+attack,siteminder.com,other ending,https://siteminder.co/login,CHECK FIRST,True
+attack,siteminder.com,other ending,https://siteminder.help/login,CHECK FIRST,True
+attack,siteminder.com,other ending,https://siteminder.info/login,CHECK FIRST,True
+attack,siteminder.com,other ending,https://siteminder.net/login,CHECK FIRST,True
+attack,siteminder.com,other ending,https://siteminder.org/login,CHECK FIRST,True
+attack,harbourlinen.com.au,@ sign trick,https://harbourlinen.com.au@login-check.net/login,PHISHING,True
+attack,harbourlinen.com.au,brand in front of another domain,https://harbourlinen.com.au.account-check.net/login,PHISHING,True
+attack,harbourlinen.com.au,extra word,https://harbourlinen-login.com/login,CHECK FIRST,True
+attack,harbourlinen.com.au,extra word,https://harbourlinen-partner.com/login,CHECK FIRST,True
+attack,harbourlinen.com.au,extra word,https://harbourlinen-secure.com/login,CHECK FIRST,True
+attack,harbourlinen.com.au,extra word,https://harbourlinen-support.com/login,CHECK FIRST,True
+attack,harbourlinen.com.au,extra word,https://harbourlinen-verify.com/login,CHECK FIRST,True
+attack,harbourlinen.com.au,extra word,https://login-harbourlinen.com/login,CHECK FIRST,True
+attack,harbourlinen.com.au,extra word,https://partner-harbourlinen.com/login,CHECK FIRST,True
+attack,harbourlinen.com.au,extra word,https://secure-harbourlinen.com/login,CHECK FIRST,True
+attack,harbourlinen.com.au,extra word,https://support-harbourlinen.com/login,CHECK FIRST,True
+attack,harbourlinen.com.au,extra word,https://verify-harbourlinen.com/login,CHECK FIRST,True
+attack,harbourlinen.com.au,foreign look-alike letter,https://harbourlinеn.com.au/login,PHISHING,True
+attack,harbourlinen.com.au,foreign look-alike letter,https://harbоurlinen.com.au/login,PHISHING,True
+attack,harbourlinen.com.au,foreign look-alike letter,https://hаrbourlinen.com.au/login,PHISHING,True
+attack,harbourlinen.com.au,letter doubled,https://haarbourlinen.com.au/login,PHISHING,True
+attack,harbourlinen.com.au,letter doubled,https://harbbourlinen.com.au/login,PHISHING,True
+attack,harbourlinen.com.au,letter doubled,https://harboourlinen.com.au/login,PHISHING,True
+attack,harbourlinen.com.au,letter doubled,https://harbourliinen.com.au/login,PHISHING,True
+attack,harbourlinen.com.au,letter doubled,https://harbourlineen.com.au/login,PHISHING,True
+attack,harbourlinen.com.au,letter doubled,https://harbourlinenn.com.au/login,PHISHING,True
+attack,harbourlinen.com.au,letter doubled,https://harbourlinnen.com.au/login,PHISHING,True
+attack,harbourlinen.com.au,letter doubled,https://harbourllinen.com.au/login,PHISHING,True
+attack,harbourlinen.com.au,letter doubled,https://harbourrlinen.com.au/login,PHISHING,True
+attack,harbourlinen.com.au,letter doubled,https://harbouurlinen.com.au/login,PHISHING,True
+attack,harbourlinen.com.au,letter doubled,https://harrbourlinen.com.au/login,PHISHING,True
+attack,harbourlinen.com.au,letter doubled,https://hharbourlinen.com.au/login,PHISHING,True
+attack,harbourlinen.com.au,letter dropped,https://arbourlinen.com.au/login,PHISHING,True
+attack,harbourlinen.com.au,letter dropped,https://habourlinen.com.au/login,PHISHING,True
+attack,harbourlinen.com.au,letter dropped,https://harborlinen.com.au/login,PHISHING,True
+attack,harbourlinen.com.au,letter dropped,https://harboulinen.com.au/login,PHISHING,True
+attack,harbourlinen.com.au,letter dropped,https://harbourinen.com.au/login,PHISHING,True
+attack,harbourlinen.com.au,letter dropped,https://harbourlien.com.au/login,PHISHING,True
+attack,harbourlinen.com.au,letter dropped,https://harbourline.com.au/login,PHISHING,True
+attack,harbourlinen.com.au,letter dropped,https://harbourlinn.com.au/login,PHISHING,True
+attack,harbourlinen.com.au,letter dropped,https://harbourlnen.com.au/login,PHISHING,True
+attack,harbourlinen.com.au,letter dropped,https://harburlinen.com.au/login,PHISHING,True
+attack,harbourlinen.com.au,letter dropped,https://harourlinen.com.au/login,PHISHING,True
+attack,harbourlinen.com.au,letter dropped,https://hrbourlinen.com.au/login,PHISHING,True
+attack,harbourlinen.com.au,letters swapped,https://ahrbourlinen.com.au/login,PHISHING,True
+attack,harbourlinen.com.au,letters swapped,https://habrourlinen.com.au/login,PHISHING,True
+attack,harbourlinen.com.au,letters swapped,https://harborulinen.com.au/login,PHISHING,True
+attack,harbourlinen.com.au,letters swapped,https://harboulrinen.com.au/login,PHISHING,True
+attack,harbourlinen.com.au,letters swapped,https://harbourilnen.com.au/login,PHISHING,True
+attack,harbourlinen.com.au,letters swapped,https://harbourlienn.com.au/login,PHISHING,True
+attack,harbourlinen.com.au,letters swapped,https://harbourlinne.com.au/login,PHISHING,True
+attack,harbourlinen.com.au,letters swapped,https://harbourlnien.com.au/login,PHISHING,True
+attack,harbourlinen.com.au,letters swapped,https://harbuorlinen.com.au/login,PHISHING,True
+attack,harbourlinen.com.au,letters swapped,https://haroburlinen.com.au/login,PHISHING,True
+attack,harbourlinen.com.au,letters swapped,https://hrabourlinen.com.au/login,PHISHING,True
+attack,harbourlinen.com.au,look-alike character,https://h4rbourlinen.com.au/login,PHISHING,True
+attack,harbourlinen.com.au,look-alike character,https://harb0urlinen.com.au/login,PHISHING,True
+attack,harbourlinen.com.au,look-alike character,https://harbour1inen.com.au/login,PHISHING,True
+attack,harbourlinen.com.au,look-alike character,https://harbourl1nen.com.au/login,PHISHING,True
+attack,harbourlinen.com.au,look-alike character,https://harbourlin3n.com.au/login,PHISHING,True
+attack,harbourlinen.com.au,other ending,https://harbourlinen.co/login,CHECK FIRST,True
+attack,harbourlinen.com.au,other ending,https://harbourlinen.help/login,CHECK FIRST,True
+attack,harbourlinen.com.au,other ending,https://harbourlinen.info/login,CHECK FIRST,True
+attack,harbourlinen.com.au,other ending,https://harbourlinen.net/login,CHECK FIRST,True
+attack,harbourlinen.com.au,other ending,https://harbourlinen.org/login,CHECK FIRST,True
+attack,hotelname.com.au,@ sign trick,https://hotelname.com.au@login-check.net/login,PHISHING,True
+attack,hotelname.com.au,brand in front of another domain,https://hotelname.com.au.account-check.net/login,PHISHING,True
+attack,hotelname.com.au,extra word,https://hotelname-login.com/login,CHECK FIRST,True
+attack,hotelname.com.au,extra word,https://hotelname-partner.com/login,CHECK FIRST,True
+attack,hotelname.com.au,extra word,https://hotelname-secure.com/login,CHECK FIRST,True
+attack,hotelname.com.au,extra word,https://hotelname-support.com/login,CHECK FIRST,True
+attack,hotelname.com.au,extra word,https://hotelname-verify.com/login,CHECK FIRST,True
+attack,hotelname.com.au,extra word,https://login-hotelname.com/login,CHECK FIRST,True
+attack,hotelname.com.au,extra word,https://partner-hotelname.com/login,CHECK FIRST,True
+attack,hotelname.com.au,extra word,https://secure-hotelname.com/login,CHECK FIRST,True
+attack,hotelname.com.au,extra word,https://support-hotelname.com/login,CHECK FIRST,True
+attack,hotelname.com.au,extra word,https://verify-hotelname.com/login,CHECK FIRST,True
+attack,hotelname.com.au,foreign look-alike letter,https://hotelnamе.com.au/login,PHISHING,True
+attack,hotelname.com.au,foreign look-alike letter,https://hotelnаme.com.au/login,PHISHING,True
+attack,hotelname.com.au,foreign look-alike letter,https://hotеlname.com.au/login,PHISHING,True
+attack,hotelname.com.au,foreign look-alike letter,https://hоtelname.com.au/login,PHISHING,True
+attack,hotelname.com.au,letter doubled,https://hhotelname.com.au/login,PHISHING,True
+attack,hotelname.com.au,letter doubled,https://hootelname.com.au/login,PHISHING,True
+attack,hotelname.com.au,letter doubled,https://hoteelname.com.au/login,PHISHING,True
+attack,hotelname.com.au,letter doubled,https://hotellname.com.au/login,PHISHING,True
+attack,hotelname.com.au,letter doubled,https://hotelnaame.com.au/login,PHISHING,True
+attack,hotelname.com.au,letter doubled,https://hotelnamee.com.au/login,PHISHING,True
+attack,hotelname.com.au,letter doubled,https://hotelnamme.com.au/login,PHISHING,True
+attack,hotelname.com.au,letter doubled,https://hotelnname.com.au/login,PHISHING,True
+attack,hotelname.com.au,letter doubled,https://hottelname.com.au/login,PHISHING,True
+attack,hotelname.com.au,letter dropped,https://hoelname.com.au/login,PHISHING,True
+attack,hotelname.com.au,letter dropped,https://hotelame.com.au/login,PHISHING,True
+attack,hotelname.com.au,letter dropped,https://hotelnae.com.au/login,PHISHING,True
+attack,hotelname.com.au,letter dropped,https://hotelnam.com.au/login,PHISHING,True
+attack,hotelname.com.au,letter dropped,https://hotelnme.com.au/login,PHISHING,True
+attack,hotelname.com.au,letter dropped,https://hotename.com.au/login,PHISHING,True
+attack,hotelname.com.au,letter dropped,https://hotlname.com.au/login,PHISHING,True
+attack,hotelname.com.au,letter dropped,https://htelname.com.au/login,PHISHING,True
+attack,hotelname.com.au,letter dropped,https://otelname.com.au/login,PHISHING,True
+attack,hotelname.com.au,letters swapped,https://hoetlname.com.au/login,PHISHING,True
+attack,hotelname.com.au,letters swapped,https://hotelanme.com.au/login,PHISHING,True
+attack,hotelname.com.au,letters swapped,https://hotelnaem.com.au/login,PHISHING,True
+attack,hotelname.com.au,letters swapped,https://hotelnmae.com.au/login,PHISHING,True
+attack,hotelname.com.au,letters swapped,https://hotenlame.com.au/login,PHISHING,True
+attack,hotelname.com.au,letters swapped,https://hotlename.com.au/login,PHISHING,True
+attack,hotelname.com.au,letters swapped,https://htoelname.com.au/login,PHISHING,True
+attack,hotelname.com.au,letters swapped,https://ohtelname.com.au/login,PHISHING,True
+attack,hotelname.com.au,look-alike character,https://h0telname.com.au/login,PHISHING,True
+attack,hotelname.com.au,look-alike character,https://hot3lname.com.au/login,PHISHING,True
+attack,hotelname.com.au,look-alike character,https://hote1name.com.au/login,PHISHING,True
+attack,hotelname.com.au,look-alike character,https://hoteln4me.com.au/login,PHISHING,True
+attack,hotelname.com.au,look-alike character,https://hotelnam3.com.au/login,PHISHING,True
+attack,hotelname.com.au,look-alike character,https://hotelnarne.com.au/login,PHISHING,True
+attack,hotelname.com.au,other ending,https://hotelname.co/login,CHECK FIRST,True
+attack,hotelname.com.au,other ending,https://hotelname.help/login,CHECK FIRST,True
+attack,hotelname.com.au,other ending,https://hotelname.info/login,CHECK FIRST,True
+attack,hotelname.com.au,other ending,https://hotelname.net/login,CHECK FIRST,True
+attack,hotelname.com.au,other ending,https://hotelname.org/login,CHECK FIRST,True
+normal,,,https://www.google.com/,NOT ON LIST,True
+normal,,,https://www.gmail.com/,NOT ON LIST,True
+normal,,,https://www.youtube.com/,NOT ON LIST,True
+normal,,,https://www.microsoft.com/,NOT ON LIST,True
+normal,,,https://www.office.com/,NOT ON LIST,True
+normal,,,https://www.outlook.com/,NOT ON LIST,True
+normal,,,https://www.live.com/,NOT ON LIST,True
+normal,,,https://www.apple.com/,NOT ON LIST,True
+normal,,,https://www.icloud.com/,NOT ON LIST,True
+normal,,,https://www.amazon.com/,NOT ON LIST,True
+normal,,,https://www.amazon.com.au/,NOT ON LIST,True
+normal,,,https://www.facebook.com/,NOT ON LIST,True
+normal,,,https://www.instagram.com/,NOT ON LIST,True
+normal,,,https://www.whatsapp.com/,NOT ON LIST,True
+normal,,,https://www.linkedin.com/,NOT ON LIST,True
+normal,,,https://www.x.com/,NOT ON LIST,True
+normal,,,https://www.wikipedia.org/,NOT ON LIST,True
+normal,,,https://www.github.com/,NOT ON LIST,True
+normal,,,https://www.dropbox.com/,NOT ON LIST,True
+normal,,,https://www.zoom.us/,NOT ON LIST,True
+normal,,,https://www.paypal.com/,NOT ON LIST,True
+normal,,,https://www.stripe.com/,NOT ON LIST,True
+normal,,,https://www.adobe.com/,NOT ON LIST,True
+normal,,,https://www.docusign.com/,NOT ON LIST,True
+normal,,,https://www.salesforce.com/,NOT ON LIST,True
+normal,,,https://www.slack.com/,NOT ON LIST,True
+normal,,,https://www.canva.com/,NOT ON LIST,True
+normal,,,https://www.yahoo.com/,NOT ON LIST,True
+normal,,,https://www.bing.com/,NOT ON LIST,True
+normal,,,https://www.netflix.com/,NOT ON LIST,True
+normal,,,https://www.spotify.com/,NOT ON LIST,True
+normal,,,https://www.ebay.com/,NOT ON LIST,True
+normal,,,https://www.ebay.com.au/,NOT ON LIST,True
+normal,,,https://www.cloudflare.com/,NOT ON LIST,True
+normal,,,https://www.mozilla.org/,NOT ON LIST,True
+normal,,,https://www.commbank.com.au/,NOT ON LIST,True
+normal,,,https://www.anz.com.au/,NOT ON LIST,True
+normal,,,https://www.westpac.com.au/,NOT ON LIST,True
+normal,,,https://www.nab.com.au/,NOT ON LIST,True
+normal,,,https://www.ato.gov.au/,NOT ON LIST,True
+normal,,,https://www.my.gov.au/,NOT ON LIST,True
+normal,,,https://www.servicesaustralia.gov.au/,NOT ON LIST,True
+normal,,,https://www.auspost.com.au/,NOT ON LIST,True
+normal,,,https://www.telstra.com.au/,NOT ON LIST,True
+normal,,,https://www.optus.com.au/,NOT ON LIST,True
+normal,,,https://www.cyber.gov.au/,NOT ON LIST,True
+normal,,,https://www.abc.net.au/,NOT ON LIST,True
+normal,,,https://www.bom.gov.au/,NOT ON LIST,True
+normal,,,https://www.seek.com.au/,NOT ON LIST,True
+normal,,,https://www.domain.com.au/,NOT ON LIST,True
+normal,,,https://www.realestate.com.au/,NOT ON LIST,True
+normal,,,https://www.gumtree.com.au/,NOT ON LIST,True
+normal,,,https://www.jbhifi.com.au/,NOT ON LIST,True
+normal,,,https://www.bunnings.com.au/,NOT ON LIST,True
+normal,,,https://www.woolworths.com.au/,NOT ON LIST,True
+normal,,,https://www.coles.com.au/,NOT ON LIST,True
+normal,,,https://www.officeworks.com.au/,NOT ON LIST,True
+normal,,,https://www.fairwork.gov.au/,NOT ON LIST,True
+normal,,,https://www.transport.nsw.gov.au/,NOT ON LIST,True
+normal,,,https://www.qld.gov.au/,NOT ON LIST,True
+normal,,,https://www.hotels.com/,NOT ON LIST,True
+normal,,,https://www.trivago.com/,NOT ON LIST,True
+normal,,,https://www.kayak.com/,NOT ON LIST,True
+normal,,,https://www.skyscanner.net/,NOT ON LIST,True
+normal,,,https://www.skyscanner.com.au/,NOT ON LIST,True
+normal,,,https://www.qantas.com/,NOT ON LIST,True
+normal,,,https://www.virginaustralia.com/,NOT ON LIST,True
+normal,,,https://www.jetstar.com/,NOT ON LIST,True
+normal,,,https://www.wotif.com/,NOT ON LIST,True
+normal,,,https://www.lastminute.com.au/,NOT ON LIST,True
+normal,,,https://www.hostelworld.com/,NOT ON LIST,True
+normal,,,https://www.marriott.com/,NOT ON LIST,True
+normal,,,https://www.hilton.com/,NOT ON LIST,True
+normal,,,https://www.ihg.com/,NOT ON LIST,True
+normal,,,https://www.accor.com/,NOT ON LIST,True
+normal,,,https://www.hyatt.com/,NOT ON LIST,True
+normal,,,https://www.radissonhotels.com/,NOT ON LIST,True
+normal,,,https://www.choicehotels.com/,NOT ON LIST,True
+normal,,,https://www.bestwestern.com/,NOT ON LIST,True
+normal,,,https://www.trip.com/,NOT ON LIST,True
+normal,,,https://www.travelocity.com/,NOT ON LIST,True
+normal,,,https://www.orbitz.com/,NOT ON LIST,True
+normal,,,https://www.priceline.com/,NOT ON LIST,True
+normal,,,https://www.vrbo.com/,NOT ON LIST,True
+normal,,,https://www.stayz.com.au/,NOT ON LIST,True
+normal,,,https://www.cloudbeds.com/,NOT ON LIST,True
+normal,,,https://www.mews.com/,NOT ON LIST,True
+normal,,,https://www.opera.com/,NOT ON LIST,True
+normal,,,https://www.uber.com/,NOT ON LIST,True
+normal,,,https://www.xero.com/,NOT ON LIST,True
+normal,,,https://www.myob.com/,NOT ON LIST,True
+normal,,,https://www.quickbooks.com/,NOT ON LIST,True
+normal,,,https://www.intuit.com/,NOT ON LIST,True
+normal,,,https://www.squareup.com/,NOT ON LIST,True
+normal,,,https://www.shopify.com/,NOT ON LIST,True
+normal,,,https://www.mailchimp.com/,NOT ON LIST,True
+normal,,,https://www.hubspot.com/,NOT ON LIST,True
+normal,,,https://www.zendesk.com/,NOT ON LIST,True
+normal,,,https://www.atlassian.com/,NOT ON LIST,True
+normal,,,https://www.trello.com/,NOT ON LIST,True
+normal,,,https://www.asana.com/,NOT ON LIST,True
+normal,,,https://www.monday.com/,NOT ON LIST,True
+normal,,,https://www.notion.so/,NOT ON LIST,True
+normal,,,https://www.calendly.com/,NOT ON LIST,True
+normal,,,https://www.eventbrite.com/,NOT ON LIST,True
+normal,,,https://www.opentable.com/,NOT ON LIST,True
+normal,,,https://www.resdiary.com/,NOT ON LIST,True
+normal,,,https://www.deputy.com/,NOT ON LIST,True
+normal,,,https://www.tanda.co/,NOT ON LIST,True
+normal,,,https://www.bookingbuddy.com/,CHECK FIRST,False
+near-brand word,,,https://pagoda.com/,CHECK FIRST,True
+near-brand word,,,https://expedite.com/,CHECK FIRST,True
+near-brand word,,,https://expedition.com/,NOT ON LIST,True
+near-brand word,,,https://booklet.com/,NOT ON LIST,True
+near-brand word,,,https://cooking.com/,CHECK FIRST,True
+near-brand word,,,https://looking.com/,CHECK FIRST,True
+near-brand word,,,https://bookshop.org/,NOT ON LIST,True
+near-brand word,,,https://airline.com/,NOT ON LIST,True
+near-brand word,,,https://airbus.com/,CHECK FIRST,True
+near-brand word,,,https://agenda.com/,NOT ON LIST,True
+near-brand word,,,https://tripod.com/,NOT ON LIST,True
+near-brand word,,,https://sitemap.com/,NOT ON LIST,True
+near-brand word,,,https://harbour.com.au/,NOT ON LIST,True
