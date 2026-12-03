@@ -47,3 +47,17 @@ def test_nothing_to_check_raises():
     import pytest
     with pytest.raises(ValueError):
         combine()
+
+
+# ---------------- Week 5: no mixed messages
+def test_warning_is_not_mixed_with_official_address_reason():
+    v = combine(LinkResult("TRUSTED", ["This is the official address of Booking.com."]), guard_label="PHISHING",
+                record=CLEAN_RECORD | {"SSLfinal_State": -1})
+    assert v.label == "PHISHING"
+    assert not any(r.startswith("This is the official address") for r in v.reasons)
+    assert v.reasons[0].startswith("The address is on the hotel's trusted list, but")
+
+
+def test_safe_record_reason_is_not_shown_with_a_phishing_link():
+    v = combine(LinkResult("PHISHING", ["near copy"]), guard_label="SAFE", record=CLEAN_RECORD)
+    assert v.label == "PHISHING" and v.reasons == ["near copy"]

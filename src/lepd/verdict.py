@@ -30,28 +30,31 @@ class Verdict:
 def combine(link_result=None, guard_label: str | None = None, record: dict | None = None,
             p_phish: float | None = None, max_reasons: int = 3) -> Verdict:
     """link_result: Check A result (or None); guard_label: Check B verdict for a website record (or None)."""
-    labels, reasons, sources = [], [], {}
+    parts, sources = [], {}                             # (label of one check, its reasons)
     if link_result is not None:
         a = link_result.verdict
         sources["Check A (link check)"] = a
         if a == "NOT ON LIST" and guard_label is None:
             # an unknown link that only Check A could look at is never shown as SAFE
-            labels.append("CHECK FIRST")
-            reasons += link_result.reasons + ["The website itself could not be checked, so confirm it another way first."]
+            parts.append(("CHECK FIRST", link_result.reasons + ["The website itself could not be checked, so confirm it another way first."]))
         else:
-            labels.append("SAFE" if a in ("TRUSTED", "NOT ON LIST") else a)
-            if a != "NOT ON LIST":
-                reasons += link_result.reasons
+            parts.append(("SAFE" if a in ("TRUSTED", "NOT ON LIST") else a, link_result.reasons if a != "NOT ON LIST" else []))
     if guard_label is not None:
         sources["Check B (PhishNet-Guard)"] = guard_label + (f" (phishing score {p_phish:.2f})" if p_phish is not None else "")
-        labels.append(guard_label)
-        if guard_label != "SAFE" and record is not None:
-            reasons += warning_signs(record)
-        elif guard_label == "SAFE":
-            reasons.append("The website record does not show the usual phishing warning signs.")
-    if not labels:
+        if guard_label != "SAFE":
+            parts.append((guard_label, warning_signs(record) if record is not None else []))
+        else:
+            parts.append(("SAFE", ["The website record does not show the usual phishing warning signs."]))
+    if not parts:
         raise ValueError("Nothing to check: give a link, a website record or both.")
-    final = max(labels, key=lambda x: RANK[x])
-    if link_result is not None and link_result.verdict == "TRUSTED" and final == "SAFE":
-        reasons = link_result.reasons
+    final = max((lab for lab, _ in parts), key=lambda x: RANK[x])
+    if final == "SAFE":
+        reasons = [r for _, rs in parts for r in rs]
+        if link_result is not None and link_result.verdict == "TRUSTED":
+            reasons = link_result.reasons
+    else:
+        # Week 5: only the warnings are shown, so staff never read "official address" and "phishing" side by side
+        reasons = [r for lab, rs in parts if lab != "SAFE" for r in rs]
+        if link_result is not None and link_result.verdict == "TRUSTED":
+            reasons = ["The address is on the hotel's trusted list, but the website itself shows warning signs."] + reasons
     return Verdict(final, reasons[:max_reasons], ACTIONS[final], sources)
