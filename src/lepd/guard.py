@@ -8,6 +8,7 @@ from dataclasses import dataclass
 
 import numpy as np
 from imblearn.over_sampling import RandomOverSampler
+from imblearn.pipeline import make_pipeline as make_imb_pipeline
 from sklearn.ensemble import GradientBoostingClassifier, StackingClassifier
 from sklearn.linear_model import LogisticRegression
 from sklearn.model_selection import train_test_split
@@ -22,21 +23,29 @@ SAFE, CHECK, PHISHING = "SAFE", "CHECK FIRST", "PHISHING"
 
 
 def phishnet(seed: int = 0):
-    """PhishNet-style stacking model (base learners GB, KNN, DT; meta-learner LR)."""
+    """PhishNet-style stacking model (base learners GB, KNN, DT; meta-learner LR).
+    Week 5 refinement: random over-sampling now happens inside each base learner, so it is applied only to the
+    training folds of the stacking cross-validation. In Week 3 the rows were over-sampled before stacking, so copies
+    of the same row could sit in a training fold and in its validation fold. The meta-learner has a fixed random state."""
+    ros = lambda: RandomOverSampler(random_state=seed)                   # noqa: E731
     stack = StackingClassifier(
-        estimators=[("gb", GradientBoostingClassifier(random_state=seed)),
-                    ("knn", KNeighborsClassifier(n_neighbors=5)),
-                    ("dt", DecisionTreeClassifier(random_state=seed))],
-        final_estimator=LogisticRegression(C=0.0337, solver="saga", max_iter=5000),
+        estimators=[("gb", make_imb_pipeline(ros(), GradientBoostingClassifier(random_state=seed))),
+                    ("knn", make_imb_pipeline(ros(), KNeighborsClassifier(n_neighbors=5))),
+                    ("dt", make_imb_pipeline(ros(), DecisionTreeClassifier(random_state=seed)))],
+        final_estimator=LogisticRegression(C=0.0337, solver="saga", max_iter=5000, random_state=seed),
         cv=5)
     return make_pipeline(MinMaxScaler(), stack)
 
 
 def conformal_quantile(scores: np.ndarray, alpha: float) -> float:
-    """Finite-sample (n+1) corrected quantile of non-conformity scores."""
+    """Finite-sample (n+1) corrected quantile of non-conformity scores.
+    Week 5: when alpha is too small for the number of calibration rows ((n+1)(1-alpha) > n) the cut-off is infinite,
+    so the class is always kept in the prediction set (the answer becomes CHECK FIRST, never a false SAFE)."""
     n = len(scores)
     k = int(np.ceil((n + 1) * (1 - alpha))) - 1
-    return float(np.sort(scores)[min(max(k, 0), n - 1)])
+    if n == 0 or k >= n:
+        return float("inf")
+    return float(np.sort(scores)[max(k, 0)])
 
 
 @dataclass
@@ -69,8 +78,7 @@ def split(df, seed: int = 0):
 
 
 def fit_guard(X_fit, y_fit, X_cal, y_cal, seed: int = 0) -> Guard:
-    Xb, yb = RandomOverSampler(random_state=seed).fit_resample(X_fit, y_fit)
-    model = phishnet(seed).fit(Xb, yb)
+    model = phishnet(seed).fit(X_fit, y_fit)              # over-sampling happens inside the base learners
     p_cal = model.predict_proba(X_cal)
     cal_scores = {c: 1 - p_cal[y_cal == c, c] for c in (0, 1)}
     return Guard(model=model, cal_scores=cal_scores, seed=seed)
