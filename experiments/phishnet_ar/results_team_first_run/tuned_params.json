@@ -1,0 +1,21 @@
+{
+  "paper_cv_accuracy_%": 94.25071133698458,
+  "most_accurate": {
+    "gb_n": 275,
+    "gb_lr": 0.29225299816686584,
+    "gb_depth": 3,
+    "use_knn": true,
+    "dt_depth": 3,
+    "C": 1.080225973195386,
+    "knn_k": 10
+  },
+  "fastest_as_accurate": {
+    "gb_n": 75,
+    "gb_lr": 0.10763296680155521,
+    "gb_depth": 4,
+    "use_knn": false,
+    "dt_depth": 20,
+    "C": 0.13884530924063987,
+    "knn_k": 5
+  }
+}

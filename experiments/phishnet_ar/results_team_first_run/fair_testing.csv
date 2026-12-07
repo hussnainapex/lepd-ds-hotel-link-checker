@@ -1,0 +1,14 @@
+check,value,note
+UCI rows,11055.0,"UCI Phishing Websites"
+UCI duplicate rows,5206.0,rows identical to an earlier row (30 features + label)
+UCI rows after removing duplicates,5849.0,'clean rows' used in our tests
+UCI test rows with an exact copy in training (%),65.6,"80/20 split as in PhishNet, mean of 10 splits; these rows test memory, not detection"
+Kaggle rows,11054.0,same as UCI minus its first row
+Accuracy from Index column alone (%),52.1,"majority class = 55.7%; Index (row number) carries no signal, so it should not be a feature"
+Kaggle class = 1 rows,6157.0,PhishNet calls class 1 'phishing' (55.7%)
+Correlation of valid HTTPS with class,0.71,"strongly positive, so class 1 = LEGITIMATE (UCI: Result 1 = legitimate). PhishNet's class names are swapped"
+PhiUSIIL rows,235795.0,"PhiUSIIL Phishing URL Dataset, donated 2024, URLs mostly from 2023"
+PhiUSIIL duplicate feature rows,808.0,removed in our tests
+PhiUSIIL accuracy from URLSimilarityIndex alone (%),99.67,every legitimate URL scores 100: a leak; we drop this feature
+PhishNet accuracy on PhiUSIIL with URLSimilarityIndex (%),100.0,"10,000-row sample, one 80/20 split"
+PhishNet accuracy on PhiUSIIL without URLSimilarityIndex (%),99.9,"10,000-row sample, one 80/20 split"

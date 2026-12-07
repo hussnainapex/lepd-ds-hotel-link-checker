@@ -1,0 +1,25 @@
+dataset,comparison,measure,mean_difference,p_value,splits
+PhishNet dataset (UCI),PhishNet-AR (stack by trust + attack-aware) minus PhishNet,accuracy_%,-2.79,0.0006,10
+PhishNet dataset (UCI),PhishNet-AR (stack by trust + attack-aware) minus PhishNet,false_alarm_%,8.06,0.0,10
+PhishNet dataset (UCI),PhishNet-AR (stack by trust + attack-aware) minus PhishNet,phishing_caught_full_attack_%,29.42,0.0,10
+PhishNet dataset (UCI),PhishNet-AR (stack by trust + attack-aware) minus PhishNet,phishing_caught_partial_attack_%,20.7,0.0,10
+PhishNet dataset (UCI),PhishNet-AR (stack by trust + attack-aware) minus PhishNet + attack-aware training,accuracy_%,-1.26,0.0645,10
+PhishNet dataset (UCI),PhishNet-AR (stack by trust + attack-aware) minus PhishNet + attack-aware training,false_alarm_%,2.86,0.0265,10
+PhishNet dataset (UCI),PhishNet-AR (stack by trust + attack-aware) minus PhishNet + attack-aware training,phishing_caught_full_attack_%,2.76,0.0246,10
+PhishNet dataset (UCI),PhishNet-AR (stack by trust + attack-aware) minus PhishNet + attack-aware training,phishing_caught_partial_attack_%,0.98,0.1778,10
+PhishNet dataset (UCI),PhishNet + attack-aware training minus PhishNet,accuracy_%,-1.53,0.0009,10
+PhishNet dataset (UCI),PhishNet + attack-aware training minus PhishNet,false_alarm_%,5.19,0.0,10
+PhishNet dataset (UCI),PhishNet + attack-aware training minus PhishNet,phishing_caught_full_attack_%,26.66,0.0,10
+PhishNet dataset (UCI),PhishNet + attack-aware training minus PhishNet,phishing_caught_partial_attack_%,19.72,0.0,10
+PhiUSIIL (larger dataset),PhishNet-AR (stack by trust + attack-aware) minus PhishNet,accuracy_%,-0.75,0.013,5
+PhiUSIIL (larger dataset),PhishNet-AR (stack by trust + attack-aware) minus PhishNet,false_alarm_%,0.87,0.0257,5
+PhiUSIIL (larger dataset),PhishNet-AR (stack by trust + attack-aware) minus PhishNet,phishing_caught_full_attack_%,74.29,0.0,5
+PhiUSIIL (larger dataset),PhishNet-AR (stack by trust + attack-aware) minus PhishNet,phishing_caught_partial_attack_%,38.47,0.0,5
+PhiUSIIL (larger dataset),PhishNet-AR (stack by trust + attack-aware) minus PhishNet + attack-aware training,accuracy_%,-0.38,0.096,5
+PhiUSIIL (larger dataset),PhishNet-AR (stack by trust + attack-aware) minus PhishNet + attack-aware training,false_alarm_%,0.12,0.6554,5
+PhiUSIIL (larger dataset),PhishNet-AR (stack by trust + attack-aware) minus PhishNet + attack-aware training,phishing_caught_full_attack_%,28.63,0.0,5
+PhiUSIIL (larger dataset),PhishNet-AR (stack by trust + attack-aware) minus PhishNet + attack-aware training,phishing_caught_partial_attack_%,0.59,0.3335,5
+PhiUSIIL (larger dataset),PhishNet + attack-aware training minus PhishNet,accuracy_%,-0.37,0.0087,5
+PhiUSIIL (larger dataset),PhishNet + attack-aware training minus PhishNet,false_alarm_%,0.75,0.0028,5
+PhiUSIIL (larger dataset),PhishNet + attack-aware training minus PhishNet,phishing_caught_full_attack_%,45.66,0.0,5
+PhiUSIIL (larger dataset),PhishNet + attack-aware training minus PhishNet,phishing_caught_partial_attack_%,37.88,0.0,5

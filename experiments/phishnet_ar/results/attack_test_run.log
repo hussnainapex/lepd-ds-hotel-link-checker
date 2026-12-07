@@ -1,0 +1,55 @@
+PhishNet dataset (UCI) seed 0 PhishNet                       acc 94.44  full-attack caught 8.1  train 2s
+PhishNet dataset (UCI) seed 0 PhishNet + attack-aware traini acc 92.14  full-attack caught 37.4  train 5s
+PhishNet dataset (UCI) seed 0 PhishNet-AR (stack by trust +  acc 90.77  full-attack caught 39.9  train 11s
+PhishNet dataset (UCI) seed 1 PhishNet                       acc 93.25  full-attack caught 9.6  train 2s
+PhishNet dataset (UCI) seed 1 PhishNet + attack-aware traini acc 91.79  full-attack caught 37.6  train 5s
+PhishNet dataset (UCI) seed 1 PhishNet-AR (stack by trust +  acc 91.97  full-attack caught 38.1  train 11s
+PhishNet dataset (UCI) seed 2 PhishNet                       acc 94.70  full-attack caught 12.4  train 2s
+PhishNet dataset (UCI) seed 2 PhishNet + attack-aware traini acc 92.74  full-attack caught 36.4  train 5s
+PhishNet dataset (UCI) seed 2 PhishNet-AR (stack by trust +  acc 91.79  full-attack caught 41.1  train 11s
+PhishNet dataset (UCI) seed 3 PhishNet                       acc 94.36  full-attack caught 11.8  train 2s
+PhishNet dataset (UCI) seed 3 PhishNet + attack-aware traini acc 92.22  full-attack caught 37.7  train 5s
+PhishNet dataset (UCI) seed 3 PhishNet-AR (stack by trust +  acc 91.45  full-attack caught 39.1  train 11s
+PhishNet dataset (UCI) seed 4 PhishNet                       acc 93.76  full-attack caught 11.3  train 2s
+PhishNet dataset (UCI) seed 4 PhishNet + attack-aware traini acc 92.05  full-attack caught 38.4  train 5s
+PhishNet dataset (UCI) seed 4 PhishNet-AR (stack by trust +  acc 90.85  full-attack caught 41.4  train 11s
+PhishNet dataset (UCI) seed 5 PhishNet                       acc 94.53  full-attack caught 11.4  train 2s
+PhishNet dataset (UCI) seed 5 PhishNet + attack-aware traini acc 93.68  full-attack caught 36.3  train 5s
+PhishNet dataset (UCI) seed 5 PhishNet-AR (stack by trust +  acc 91.11  full-attack caught 37.3  train 11s
+PhishNet dataset (UCI) seed 6 PhishNet                       acc 94.36  full-attack caught 12.1  train 2s
+PhishNet dataset (UCI) seed 6 PhishNet + attack-aware traini acc 93.76  full-attack caught 36.6  train 5s
+PhishNet dataset (UCI) seed 6 PhishNet-AR (stack by trust +  acc 91.71  full-attack caught 38.4  train 11s
+PhishNet dataset (UCI) seed 7 PhishNet                       acc 94.53  full-attack caught 11.4  train 2s
+PhishNet dataset (UCI) seed 7 PhishNet + attack-aware traini acc 93.16  full-attack caught 40.1  train 5s
+PhishNet dataset (UCI) seed 7 PhishNet-AR (stack by trust +  acc 92.31  full-attack caught 43.2  train 11s
+PhishNet dataset (UCI) seed 8 PhishNet                       acc 95.13  full-attack caught 10.4  train 2s
+PhishNet dataset (UCI) seed 8 PhishNet + attack-aware traini acc 93.76  full-attack caught 37.1  train 5s
+PhishNet dataset (UCI) seed 8 PhishNet-AR (stack by trust +  acc 90.77  full-attack caught 43.2  train 11s
+PhishNet dataset (UCI) seed 9 PhishNet                       acc 93.85  full-attack caught 10.1  train 2s
+PhishNet dataset (UCI) seed 9 PhishNet + attack-aware traini acc 92.31  full-attack caught 37.6  train 5s
+PhishNet dataset (UCI) seed 9 PhishNet-AR (stack by trust +  acc 92.22  full-attack caught 41.2  train 11s
+PhiUSIIL (larger dataset) seed 0 PhishNet                       acc 99.90  full-attack caught 16.1  train 9s
+PhiUSIIL (larger dataset) seed 0 PhishNet + attack-aware traini acc 99.45  full-attack caught 59.7  train 32s
+PhiUSIIL (larger dataset) seed 0 PhishNet-AR (stack by trust +  acc 99.10  full-attack caught 88.7  train 57s
+PhiUSIIL (larger dataset) seed 1 PhishNet                       acc 99.85  full-attack caught 8.1  train 9s
+PhiUSIIL (larger dataset) seed 1 PhishNet + attack-aware traini acc 99.50  full-attack caught 58.3  train 32s
+PhiUSIIL (larger dataset) seed 1 PhishNet-AR (stack by trust +  acc 99.40  full-attack caught 85.4  train 58s
+PhiUSIIL (larger dataset) seed 2 PhishNet                       acc 99.85  full-attack caught 14.3  train 9s
+PhiUSIIL (larger dataset) seed 2 PhishNet + attack-aware traini acc 99.65  full-attack caught 61.3  train 33s
+PhiUSIIL (larger dataset) seed 2 PhishNet-AR (stack by trust +  acc 99.25  full-attack caught 89.8  train 58s
+PhiUSIIL (larger dataset) seed 3 PhishNet                       acc 99.90  full-attack caught 18.1  train 9s
+PhiUSIIL (larger dataset) seed 3 PhishNet + attack-aware traini acc 99.55  full-attack caught 58.9  train 33s
+PhiUSIIL (larger dataset) seed 3 PhishNet-AR (stack by trust +  acc 98.75  full-attack caught 90.5  train 58s
+PhiUSIIL (larger dataset) seed 4 PhishNet                       acc 99.90  full-attack caught 13.3  train 9s
+PhiUSIIL (larger dataset) seed 4 PhishNet + attack-aware traini acc 99.40  full-attack caught 60.0  train 33s
+PhiUSIIL (larger dataset) seed 4 PhishNet-AR (stack by trust +  acc 99.15  full-attack caught 87.0  train 58s
+dataset                          PhishNet dataset (UCI)                                                                              PhiUSIIL (larger dataset)                                                                             
+model                            PhishNet PhishNet + attack-aware training PhishNet-AR (stack by trust + attack-aware)      PhishNet PhishNet + attack-aware training PhishNet-AR (stack by trust + attack-aware)
+accuracy_%                          94.29                            92.76                                       91.50         99.88                            99.51                                       99.13
+false_alarm_%                        5.48                            10.67                                       13.53          0.09                             0.84                                        0.96
+phishing_caught_no_attack_%         94.07                            95.98                                       96.21         99.84                            99.98                                       99.25
+phishing_caught_partial_attack_%    59.44                            79.16                                       80.13         60.26                            98.14                                       98.73
+phishing_caught_full_attack_%       10.86                            37.52                                       40.28         13.98                            59.65                                       88.27
+false_alarm_on_cloned_legit_%        6.68                            14.20                                       10.72          0.00                             0.59                                        0.82
+train_s                              1.65                             4.69                                       11.37          9.39                            32.62                                       57.91
+predict_ms_per_1000_sites           11.73                            27.72                                       49.04         19.83                            56.06                                       82.45
