@@ -27,6 +27,12 @@ Thumbs.db
 
 # test-set records used by the demo are rebuilt by scripts/train.py from the dataset
 results/demo_test_records.csv
+results/lepd_test_records.csv
+results/lepd_test_records_disguised.csv
+
+# experiment package data (large, see experiments/phishnet_ar/data/README.md)
+experiments/phishnet_ar/data/*
+!experiments/phishnet_ar/data/README.md
 
 # reports, project logs, minutes and evidence packs are submitted on the LMS, not kept in Git
 *.docx
