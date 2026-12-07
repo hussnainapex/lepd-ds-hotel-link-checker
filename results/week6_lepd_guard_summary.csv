@@ -1,0 +1,5 @@
+test_set,model,phishnet_accuracy_%,phishnet_missed_rate_%,a0.05_missed_rate_%,a0.05_check_first_%,a0.05_accuracy_on_decided_%,a0.02_missed_rate_%,a0.02_check_first_%,a0.02_accuracy_on_decided_%,a0.01_missed_rate_%,a0.01_check_first_%,a0.01_accuracy_on_decided_%
+normal test websites,PhishNet-Guard,95.76,4.91,4.53,1.83,96.46,1.76,8.21,98.18,0.71,18.64,99.35
+fully disguised phishing,PhishNet-Guard,9.64,90.36,89.24,3.11,7.9,77.6,17.23,6.26,66.26,31.91,2.62
+normal test websites,LEPD-Guard,92.94,2.27,5.04,1.92,95.25,1.56,15.7,98.11,0.64,29.01,99.13
+fully disguised phishing,LEPD-Guard,39.39,60.61,81.62,6.36,12.89,51.47,43.35,9.14,37.36,60.3,5.85

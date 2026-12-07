@@ -1,0 +1,19 @@
+........................................................................ [ 88%]
+.........                                                                [100%]
+=============================== tests coverage ================================
+_______________ coverage: platform win32, python 3.14.6-final-0 _______________
+
+Name                     Stmts   Miss  Cover
+--------------------------------------------
+src\lepd\__init__.py         1      0   100%
+src\lepd\data.py            37      8    78%
+src\lepd\features.py        15      1    93%
+src\lepd\guard.py           62      8    87%
+src\lepd\integrity.py       20      0   100%
+src\lepd\lepd_model.py      66      0   100%
+src\lepd\lookalike.py      112      4    96%
+src\lepd\report_log.py      63      3    95%
+src\lepd\verdict.py         33      0   100%
+--------------------------------------------
+TOTAL                      409     24    94%
+81 passed in 135.11s (0:02:15)
