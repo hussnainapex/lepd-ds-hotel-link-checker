@@ -28,7 +28,8 @@ class Verdict:
 
 
 def combine(link_result=None, guard_label: str | None = None, record: dict | None = None,
-            p_phish: float | None = None, max_reasons: int = 3) -> Verdict:
+            p_phish: float | None = None, max_reasons: int = 3,
+            check_b_name: str = "Check B (PhishNet-Guard)") -> Verdict:
     """link_result: Check A result (or None); guard_label: Check B verdict for a website record (or None)."""
     parts, sources = [], {}                             # (label of one check, its reasons)
     if link_result is not None:
@@ -40,7 +41,7 @@ def combine(link_result=None, guard_label: str | None = None, record: dict | Non
         else:
             parts.append(("SAFE" if a in ("TRUSTED", "NOT ON LIST") else a, link_result.reasons if a != "NOT ON LIST" else []))
     if guard_label is not None:
-        sources["Check B (PhishNet-Guard)"] = guard_label + (f" (phishing score {p_phish:.2f})" if p_phish is not None else "")
+        sources[check_b_name] = guard_label + (f" (phishing score {p_phish:.2f})" if p_phish is not None else "")
         if guard_label != "SAFE":
             parts.append((guard_label, warning_signs(record) if record is not None else []))
         else:
