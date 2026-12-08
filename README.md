@@ -8,7 +8,9 @@ A staff member pastes a suspicious link, or checks a website record, and gets **
 | Part | What it does | Code |
 |---|---|---|
 | Check A: lookalike link check | Compares the link with the hotel's trusted list (near copies, brand in front of another site, IP address, punycode) | `src/lepd/lookalike.py` |
-| Check B: PhishNet-Guard | PhishNet 1.0 stack (Jain et al., 2026) + class-conditional conformal layer: SAFE / CHECK FIRST / PHISHING at risk level α | `src/lepd/guard.py` |
+| Check B: PhishNet-Guard (Weeks 3 to 5) | PhishNet 1.0 stack (Jain et al., 2026) + class-conditional conformal layer: SAFE / CHECK FIRST / PHISHING at risk level α | `src/lepd/guard.py` |
+| Check B: LEPD-Guard (from Week 6) | LEPD model (easy/hard sign split, stack by trust, attack-aware training) under the same conformal layer | `src/lepd/lepd_model.py` |
+| Command-line check | One link and/or one website record checked from the terminal, with Report to IT | `scripts/check_site.py` |
 | Verdict engine | Strongest warning wins; plain-English reasons; ACSC-based safe actions | `src/lepd/verdict.py`, `src/lepd/features.py` |
 | Report to IT log | CSV log of reported cases (no personal data fields; links may contain tokens, see docs/04) | `src/lepd/report_log.py` |
 | Test harness | Streamlit screen, kept only for testing (no interface or dashboard is part of the assessed output) | `app/streamlit_app.py` |
@@ -50,6 +52,44 @@ python -m bandit -r src app scripts         # static security scan
 python -m pip_audit -r requirements.txt     # known vulnerabilities in the pinned packages
 ```
 
+## Week 6: LEPD model (attack-resistant Check B)
+
+Supervisor direction (Week 6): the project needs its own contribution beyond PhishNet 1.0. Check B is now the
+**LEPD model** (`src/lepd/lepd_model.py`), still under the same CHECK FIRST (conformal) layer:
+
+* the 30 signs are split into 21 easy to fake (the phisher controls them on their own page) and 9 hard to fake;
+* **stack by trust**: one PhishNet-style stack sees only the easy signs, one only the hard signs, and a final
+  logistic regression learns how much to trust each (out-of-fold, 3 folds);
+* **attack-aware training**: disguised copies of training sites (both classes) are added, with the easy signs
+  copied from real legitimate sites.
+
+```powershell
+python scripts/train_lepd.py                 # train LEPD-Guard, save models/lepd_guard.joblib and its SHA-256
+python scripts/lepd_guard_eval.py            # PhishNet-Guard against LEPD-Guard, 5 splits, normal and fully disguised phishing
+python scripts/check_site.py --link https://admin.bookinq.com/login
+python scripts/check_site.py --record 15 --disguised    # the same phishing site after a page-clone disguise
+python scripts/check_site.py --list 10                  # test websites with their true label
+python -m pytest --cov=src/lepd              # all tests with coverage
+python -m bandit -r src scripts              # static security scan
+```
+
+The full experiment package (two datasets, attack test, whole-model tuning, significance tests) is in
+`experiments/phishnet_ar/` with its own README; `results/` there holds the verified re-run.
+
+Week 6 results (from the files in `results/` and `experiments/phishnet_ar/results/`):
+
+| Measure | PhishNet | LEPD |
+|---|---|---|
+| UCI clean rows, accuracy (10 splits) | 94.29% | 91.52% |
+| UCI, false alarms | 5.48% | 13.50% |
+| UCI, fully disguised phishing caught | 10.86% | 40.18% (p < 0.001) |
+| PhiUSIIL, accuracy (5 splits) | 99.88% | 99.13% |
+| PhiUSIIL, fully disguised phishing caught | 13.98% | 88.27% (p < 0.001) |
+| Disguised phishing shown as SAFE, Guard at alpha 1% (UCI, 5 splits) | 66.26% | 37.36% |
+
+Tests: 81 passed, 94% statement coverage (`results/week6_pytest_report.txt`); bandit: no issues in 1,294 lines
+(`results/week6_bandit.txt`). The main cost is more false alarms on the small UCI dataset and more CHECK FIRST answers.
+
 ## Repository layout
 
 ```text
@@ -58,7 +98,9 @@ config/         trusted_list.json (edited by the manager), settings.json (risk l
 data/           README with the download link; raw data is not committed
 docs/           requirements and scope, architecture, environment, logging strategy, risk register, data card, base paper comparison, meeting minutes
 results/        CSV evidence produced by the scripts (checksums, profiles, scenario and evaluation results)
-scripts/        profile_data.py, run_scenarios.py, train.py, evaluate.py, base_paper_comparison.py, lookalike_eval.py, robustness_test.py, measure_speed.py
+scripts/        profile_data.py, run_scenarios.py, train.py, evaluate.py, base_paper_comparison.py, lookalike_eval.py, robustness_test.py, measure_speed.py,
+                train_lepd.py, lepd_guard_eval.py, check_site.py (Week 6)
+experiments/    phishnet_ar/: two-dataset attack test, whole-model tuning and significance tests (Week 6)
 src/lepd/       the package
 tests/          pytest unit tests
 ```
