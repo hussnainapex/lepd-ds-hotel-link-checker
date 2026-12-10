@@ -35,7 +35,7 @@ streamlit run app/streamlit_app.py  # test harness only
 
 ## Week 5: base paper comparison, testing and hardening
 
-Supervisor direction (3 Dec 2026): no interface or dashboard. The project shows its results next to the base paper
+Project requirement (3 Dec 2026): no interface or dashboard. The project shows its results next to the base paper
 (PhishNet 1.0, Jain et al., 2026), the technical strategy used to improve it, and the practical implications.
 See `docs/07_base_paper_comparison.md`.
 
@@ -54,7 +54,7 @@ python -m pip_audit -r requirements.txt     # known vulnerabilities in the pinne
 
 ## Week 6: LEPD model (attack-resistant Check B)
 
-Supervisor direction (Week 6): the project needs its own contribution beyond PhishNet 1.0. Check B is now the
+Project requirement (Week 6): the project needs its own contribution beyond PhishNet 1.0. Check B is now the
 **LEPD model** (`src/lepd/lepd_model.py`), still under the same CHECK FIRST (conformal) layer:
 
 * the 30 signs are split into 21 easy to fake (the phisher controls them on their own page) and 9 hard to fake;

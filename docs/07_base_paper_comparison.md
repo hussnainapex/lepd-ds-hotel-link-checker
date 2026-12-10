@@ -2,7 +2,7 @@
 
 Base paper: Jain, A. et al. (2026) 'PhishNet 1.0: optuna-optimized stacking ensemble with Boruta-based feature selection for phishing URL detection', *Scientific Reports*, 16, 1480. https://doi.org/10.1038/s41598-025-31447-7
 
-Supervisor direction (3 Dec 2026): no interface or dashboard; show the results next to the base paper, the exact technical strategy used to improve it, and the practical implications. Everything below is produced by `python scripts/base_paper_comparison.py` (about 10 minutes). A one-split version for a live demo: `python scripts/base_paper_comparison.py --quick`.
+Project requirement (3 Dec 2026): no interface or dashboard; show the results next to the base paper, the exact technical strategy used to improve it, and the practical implications. Everything below is produced by `python scripts/base_paper_comparison.py` (about 10 minutes). A one-split version for a live demo: `python scripts/base_paper_comparison.py --quick`.
 
 ## 1. Paper setting rebuilt
 

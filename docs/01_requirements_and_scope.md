@@ -25,7 +25,7 @@ as low as possible.
 
 | Decision | Reason |
 |---|---|
-| Model comparison and duplicate removal are kept as **data checks**, not as the contribution | Assessor feedback in the 26 Nov class: these are lab work |
+| Model comparison and duplicate removal are kept as **data checks**, not as the contribution | As per the requirements (26 Nov): these are lab work |
 | The contribution is the product layer: Check A, the conformal SAFE / CHECK FIRST / PHISHING layer and the staff output | Gives a measurable safety gain (missed phishing) and a usable result for staff |
 | An unknown link that only Check A can examine is shown as **CHECK FIRST**, never SAFE | Check B needs 30 website signs that a pasted link alone does not give; showing SAFE would hide doubt (P2) |
 | Results are reported on **all rows and on clean rows** | 5,206 of 11,055 rows are exact duplicates; clean rows give an honest estimate |
@@ -37,4 +37,4 @@ In scope: link check, PhishNet rebuild with the conformal layer, staff screen, r
 and on the written hotel scenarios.
 
 Out of scope: collecting the 30 signs from live websites, email-client plug-ins, adversarial (evasion)
-attacks, user study with real staff (needs the assessor's approval and ethics clearance), deep learning.
+attacks, user study with real staff (needs approval and ethics clearance), deep learning.

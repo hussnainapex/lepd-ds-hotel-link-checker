@@ -10,7 +10,7 @@
 | R6 | Package version differences between members change results | Medium | Medium | Pinned `requirements.txt`, fixed seeds, checksum of the dataset | All | Controlled |
 | R7 | Sensitive data in logs or in Git | Low | High | No personal fields logged; data, models and logs in `.gitignore` | All | Controlled |
 | R8 | Team availability around submissions | Medium | Medium | Weekly meeting, tasks with owners and dates in the minutes | Team leader | Open |
-| R9 | Assessor's approval of the final scope still pending | Medium | High | Build on the 27 Nov version; record any change requests in the minutes | Team leader | Open |
+| R9 | Approval of the final scope still pending | Medium | High | Build on the 27 Nov version; record any change requests in the minutes | Team leader | Open |
 | R10 | Noisy or changed website records weaken Check B | Medium | High | Measured in Week 5 (robustness test); Guard still misses about 4 times fewer phishing sites than PhishNet alone; default stays alpha = 1 % | Model lead | Open, measured |
 | R11 | Model file replaced or tampered with (a joblib file can run code when loaded) | Low | High | Week 5: SHA-256 saved at training and checked before loading (`src/lepd/integrity.py`) | Security lead | Controlled |
 | R12 | Report log edited or deleted to hide a case | Low | Medium | Week 5: hash chain with a check on the Report log tab; manager notes the last hash; 90-day retention | Security lead | Controlled |
