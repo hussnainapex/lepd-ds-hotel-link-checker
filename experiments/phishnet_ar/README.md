@@ -1,6 +1,6 @@
 # PhishNet-AR: an attack-resistant PhishNet
 
-MIS5203 Applied IS Project, Part B. Group 1.
+MIS5320 Capstone Project, Part B (LEPD-DS Hotel Link Checker).
 
 This project rebuilds PhishNet 1.0 (Jain et al., *Scientific Reports* 16:1480, 2026) and makes three changes:
 
