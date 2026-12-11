@@ -1,0 +1,87 @@
+UCI 0 PhishNet 1.0                 acc 94.44 f1 94.52 auc 0.9875 full 8.1 @fa5 9.1 other 9.4 +2hard 7.0 9s
+UCI 0 Hard features only           acc 73.25 f1 73.98 auc 0.8051 full 73.7 @fa5 38.4 other 73.7 +2hard 60.6 4s
+UCI 0 Stack by trust only          acc 94.19 f1 94.30 auc 0.9878 full 6.6 @fa5 7.9 other 8.8 +2hard 5.0 22s
+UCI 0 Attack-aware training only   acc 92.14 f1 92.60 auc 0.9849 full 37.4 @fa5 21.0 other 37.3 +2hard 30.3 39s
+UCI 0 LEPD model                   acc 90.68 f1 91.42 auc 0.9777 full 40.4 @fa5 15.6 other 44.5 +2hard 34.9 87s
+UCI 1 PhishNet 1.0                 acc 93.25 f1 93.43 auc 0.9862 full 9.6 @fa5 8.1 other 11.4 +2hard 8.6 10s
+UCI 1 Hard features only           acc 73.76 f1 75.14 auc 0.8139 full 76.8 @fa5 38.4 other 76.8 +2hard 66.9 4s
+UCI 1 Stack by trust only          acc 93.42 f1 93.57 auc 0.9867 full 6.0 @fa5 4.1 other 8.4 +2hard 5.1 20s
+UCI 1 Attack-aware training only   acc 91.79 f1 92.30 auc 0.9808 full 37.6 @fa5 21.2 other 38.1 +2hard 31.0 19s
+UCI 1 LEPD model                   acc 92.05 f1 92.58 auc 0.9802 full 37.7 @fa5 12.4 other 43.0 +2hard 30.8 66s
+UCI 2 PhishNet 1.0                 acc 94.70 f1 94.88 auc 0.9903 full 12.4 @fa5 11.1 other 12.9 +2hard 10.3 8s
+UCI 2 Hard features only           acc 73.59 f1 73.84 auc 0.8070 full 72.2 @fa5 33.4 other 72.2 +2hard 63.6 4s
+UCI 2 Stack by trust only          acc 95.21 f1 95.34 auc 0.9916 full 5.8 @fa5 7.8 other 7.1 +2hard 5.6 19s
+UCI 2 Attack-aware training only   acc 92.74 f1 93.18 auc 0.9876 full 36.4 @fa5 21.9 other 37.1 +2hard 32.3 26s
+UCI 2 LEPD model                   acc 91.97 f1 92.49 auc 0.9819 full 40.6 @fa5 14.6 other 44.0 +2hard 36.3 56s
+UCI 3 PhishNet 1.0                 acc 94.36 f1 94.55 auc 0.9908 full 11.8 @fa5 11.1 other 11.4 +2hard 9.4 10s
+UCI 3 Hard features only           acc 72.14 f1 72.61 auc 0.7919 full 71.5 @fa5 32.5 other 71.5 +2hard 63.1 5s
+UCI 3 Stack by trust only          acc 94.87 f1 94.99 auc 0.9886 full 6.8 @fa5 7.1 other 7.6 +2hard 6.8 40s
+UCI 3 Attack-aware training only   acc 92.22 f1 92.70 auc 0.9852 full 37.7 @fa5 20.2 other 35.6 +2hard 31.0 17s
+UCI 3 LEPD model                   acc 91.54 f1 92.16 auc 0.9812 full 39.1 @fa5 15.7 other 40.7 +2hard 32.6 90s
+UCI 4 PhishNet 1.0                 acc 93.76 f1 93.95 auc 0.9852 full 11.3 @fa5 10.3 other 10.4 +2hard 10.1 23s
+UCI 4 Hard features only           acc 74.53 f1 74.75 auc 0.8161 full 73.0 @fa5 34.9 other 73.0 +2hard 61.6 10s
+UCI 4 Stack by trust only          acc 94.36 f1 94.53 auc 0.9877 full 7.1 @fa5 6.5 other 9.9 +2hard 7.0 63s
+UCI 4 Attack-aware training only   acc 92.05 f1 92.60 auc 0.9836 full 38.4 @fa5 18.2 other 38.9 +2hard 32.0 31s
+UCI 4 LEPD model                   acc 90.94 f1 91.64 auc 0.9810 full 40.2 @fa5 11.9 other 43.4 +2hard 34.4 74s
+UCI 5 PhishNet 1.0                 acc 94.53 f1 94.72 auc 0.9902 full 11.4 @fa5 10.6 other 12.4 +2hard 10.3 10s
+UCI 5 Hard features only           acc 71.79 f1 70.95 auc 0.7901 full 66.7 @fa5 35.4 other 66.7 +2hard 59.9 9s
+UCI 5 Stack by trust only          acc 95.38 f1 95.54 auc 0.9914 full 6.5 @fa5 6.5 other 7.8 +2hard 5.8 26s
+UCI 5 Attack-aware training only   acc 93.68 f1 94.09 auc 0.9878 full 36.3 @fa5 16.4 other 36.3 +2hard 32.1 27s
+UCI 5 LEPD model                   acc 91.11 f1 91.85 auc 0.9820 full 37.7 @fa5 15.2 other 41.1 +2hard 33.8 63s
+UCI 6 PhishNet 1.0                 acc 94.36 f1 94.48 auc 0.9901 full 12.1 @fa5 13.6 other 9.1 +2hard 11.3 5s
+UCI 6 Hard features only           acc 72.05 f1 71.29 auc 0.7988 full 67.2 @fa5 39.2 other 67.2 +2hard 58.3 3s
+UCI 6 Stack by trust only          acc 94.79 f1 94.90 auc 0.9926 full 6.5 @fa5 7.3 other 6.8 +2hard 6.3 16s
+UCI 6 Attack-aware training only   acc 93.76 f1 94.05 auc 0.9875 full 36.6 @fa5 27.5 other 36.1 +2hard 32.3 17s
+UCI 6 LEPD model                   acc 91.71 f1 92.26 auc 0.9854 full 38.4 @fa5 22.0 other 39.4 +2hard 30.6 39s
+UCI 7 PhishNet 1.0                 acc 94.53 f1 94.67 auc 0.9886 full 11.4 @fa5 11.6 other 11.9 +2hard 10.4 5s
+UCI 7 Hard features only           acc 71.62 f1 72.96 auc 0.7918 full 74.2 @fa5 40.9 other 74.2 +2hard 64.7 3s
+UCI 7 Stack by trust only          acc 94.70 f1 94.88 auc 0.9905 full 7.5 @fa5 6.5 other 9.1 +2hard 6.3 16s
+UCI 7 Attack-aware training only   acc 93.16 f1 93.56 auc 0.9863 full 40.1 @fa5 26.7 other 36.6 +2hard 31.6 17s
+UCI 7 LEPD model                   acc 92.22 f1 92.78 auc 0.9826 full 43.4 @fa5 16.1 other 42.2 +2hard 35.4 39s
+UCI 8 PhishNet 1.0                 acc 95.13 f1 95.28 auc 0.9915 full 10.4 @fa5 10.4 other 10.1 +2hard 9.8 6s
+UCI 8 Hard features only           acc 74.10 f1 74.85 auc 0.8102 full 74.7 @fa5 33.6 other 74.7 +2hard 66.7 3s
+UCI 8 Stack by trust only          acc 95.21 f1 95.38 auc 0.9906 full 8.8 @fa5 7.0 other 9.9 +2hard 7.9 16s
+UCI 8 Attack-aware training only   acc 93.76 f1 94.12 auc 0.9890 full 37.1 @fa5 24.7 other 38.2 +2hard 30.1 16s
+UCI 8 LEPD model                   acc 90.77 f1 91.52 auc 0.9838 full 43.2 @fa5 17.9 other 43.5 +2hard 37.7 48s
+UCI 9 PhishNet 1.0                 acc 93.85 f1 93.98 auc 0.9905 full 10.1 @fa5 9.9 other 9.8 +2hard 8.9 5s
+UCI 9 Hard features only           acc 73.76 f1 74.01 auc 0.8159 full 72.4 @fa5 45.9 other 72.4 +2hard 61.1 3s
+UCI 9 Stack by trust only          acc 94.36 f1 94.51 auc 0.9883 full 6.0 @fa5 5.8 other 7.6 +2hard 4.5 14s
+UCI 9 Attack-aware training only   acc 92.31 f1 92.73 auc 0.9844 full 37.6 @fa5 20.0 other 36.3 +2hard 31.5 15s
+UCI 9 LEPD model                   acc 92.14 f1 92.60 auc 0.9809 full 41.2 @fa5 15.4 other 40.2 +2hard 32.1 36s
+PhiUSIIL 0 PhishNet 1.0                 acc 99.90 f1 99.88 auc 1.0000 full 16.1 @fa5 54.2 other 15.6 +2hard 12.5 27s
+PhiUSIIL 0 Hard features only           acc 97.80 f1 97.41 auc 0.9952 full 97.3 @fa5 99.4 other 97.3 +2hard 92.2 13s
+PhiUSIIL 0 Stack by trust only          acc 99.90 f1 99.88 auc 1.0000 full 61.7 @fa5 99.1 other 61.2 +2hard 51.7 51s
+PhiUSIIL 0 Attack-aware training only   acc 99.45 f1 99.36 auc 1.0000 full 59.7 @fa5 68.2 other 59.3 +2hard 53.2 99s
+PhiUSIIL 0 LEPD model                   acc 99.10 f1 98.94 auc 0.9997 full 88.7 @fa5 97.2 other 89.5 +2hard 82.7 205s
+PhiUSIIL 1 PhishNet 1.0                 acc 99.85 f1 99.82 auc 0.9999 full 8.1 @fa5 54.8 other 8.2 +2hard 6.3 32s
+PhiUSIIL 1 Hard features only           acc 98.15 f1 97.82 auc 0.9973 full 97.6 @fa5 99.4 other 97.6 +2hard 92.1 16s
+PhiUSIIL 1 Stack by trust only          acc 99.85 f1 99.82 auc 1.0000 full 3.4 @fa5 98.9 other 4.3 +2hard 2.7 94s
+PhiUSIIL 1 Attack-aware training only   acc 99.50 f1 99.42 auc 0.9999 full 58.3 @fa5 68.2 other 58.3 +2hard 49.8 188s
+PhiUSIIL 1 LEPD model                   acc 99.40 f1 99.30 auc 0.9999 full 85.4 @fa5 98.7 other 85.8 +2hard 74.9 235s
+PhiUSIIL 2 PhishNet 1.0                 acc 99.85 f1 99.82 auc 1.0000 full 14.3 @fa5 65.6 other 14.8 +2hard 11.6 54s
+PhiUSIIL 2 Hard features only           acc 97.25 f1 96.75 auc 0.9955 full 96.2 @fa5 98.6 other 96.2 +2hard 91.5 14s
+PhiUSIIL 2 Stack by trust only          acc 99.90 f1 99.88 auc 1.0000 full 3.8 @fa5 98.1 other 4.3 +2hard 3.2 61s
+PhiUSIIL 2 Attack-aware training only   acc 99.65 f1 99.59 auc 1.0000 full 61.3 @fa5 70.4 other 59.3 +2hard 53.6 100s
+PhiUSIIL 2 LEPD model                   acc 99.25 f1 99.12 auc 0.9999 full 89.8 @fa5 97.2 other 89.2 +2hard 81.6 154s
+PhiUSIIL 3 PhishNet 1.0                 acc 99.90 f1 99.88 auc 1.0000 full 18.1 @fa5 67.6 other 19.4 +2hard 15.2 22s
+PhiUSIIL 3 Hard features only           acc 97.65 f1 97.25 auc 0.9950 full 97.6 @fa5 99.1 other 97.6 +2hard 92.2 11s
+PhiUSIIL 3 Stack by trust only          acc 99.85 f1 99.82 auc 1.0000 full 58.9 @fa5 98.9 other 59.1 +2hard 46.8 51s
+PhiUSIIL 3 Attack-aware training only   acc 99.55 f1 99.47 auc 1.0000 full 58.9 @fa5 68.6 other 60.2 +2hard 52.3 79s
+PhiUSIIL 3 LEPD model                   acc 98.75 f1 98.54 auc 0.9996 full 90.5 @fa5 97.1 other 90.8 +2hard 82.6 140s
+PhiUSIIL 4 PhishNet 1.0                 acc 99.90 f1 99.88 auc 1.0000 full 13.3 @fa5 58.8 other 13.7 +2hard 10.0 23s
+PhiUSIIL 4 Hard features only           acc 97.05 f1 96.55 auc 0.9942 full 96.9 @fa5 99.1 other 96.9 +2hard 92.8 12s
+PhiUSIIL 4 Stack by trust only          acc 99.85 f1 99.82 auc 1.0000 full 2.1 @fa5 98.7 other 2.2 +2hard 1.4 44s
+PhiUSIIL 4 Attack-aware training only   acc 99.40 f1 99.30 auc 1.0000 full 60.0 @fa5 68.9 other 58.6 +2hard 53.9 94s
+PhiUSIIL 4 LEPD model                   acc 99.15 f1 99.01 auc 0.9997 full 87.0 @fa5 96.9 other 87.8 +2hard 78.6 170s
+                                     accuracy_%  precision_%  recall_%   f1_%  false_alarm_%  roc_auc_clean  roc_auc_full_disguise  caught_partial_%  caught_full_%  caught_full_other_donors_%  caught_full_plus_1_hard_%  caught_full_plus_2_hard_%  train_s  caught_full_at_fa1_%  caught_full_at_fa5_%  accuracy_%_std  precision_%_std  recall_%_std  f1_%_std  false_alarm_%_std  roc_auc_clean_std  roc_auc_full_disguise_std  caught_partial_%_std  caught_full_%_std  caught_full_other_donors_%_std  caught_full_plus_1_hard_%_std  caught_full_plus_2_hard_%_std  train_s_std  caught_full_at_fa1_%_std  caught_full_at_fa5_%_std
+dataset  model                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              
+UCI      PhishNet 1.0                     94.29        94.83     94.07  94.45           5.48           0.99                   0.64             59.44          10.86                       10.89                      10.38                       9.60     9.14                  4.30                 10.58            0.54             0.75          0.94      0.53               0.85               0.00                       0.02                  2.63               1.31                            1.31                           1.43                           1.20         5.35                      1.32                      1.47
+         Hard features only               73.06        74.79     72.24  73.44          26.06           0.80                   0.80             72.24          72.24                       72.24                      67.76                      62.65     4.75                 18.56                 37.27            1.06             1.44          3.15      1.46               2.78               0.01                       0.01                  3.15               3.15                            3.15                           2.58                           2.87         2.63                      3.46                      4.13
+         Stack by trust only              94.65        95.19     94.40  94.79           5.09           0.99                   0.73             57.78           6.74                        8.31                       6.32                       6.03    25.22                  1.49                  6.64            0.59             0.50          1.00      0.59               0.55               0.00                       0.01                  2.24               0.89                            1.11                           1.03                           1.04        15.22                      0.70                      1.10
+         Attack-aware training only       92.76        90.57     95.98  93.19          10.67           0.99                   0.76             79.14          37.52                       37.04                      34.72                      31.41    22.31                  7.65                 21.77            0.77             1.04          0.76      0.71               1.27               0.00                       0.01                  1.88               1.12                            1.08                           1.67                           0.79         7.90                      2.11                      3.54
+         LEPD model                       91.51        88.40     96.21  92.13          13.50           0.98                   0.74             79.85          40.20                       42.22                      37.02                      33.87    59.62                  4.64                 15.68            0.59             1.11          0.51      0.49               1.50               0.00                       0.01                  1.53               2.02                            1.76                           1.70                           2.34        19.70                      1.70                      2.82
+PhiUSIIL PhishNet 1.0                     99.88        99.88     99.84  99.86           0.09           1.00                   0.87             60.26          13.98                       14.36                      13.00                      11.12    31.64                 39.06                 60.16            0.03             0.00          0.06      0.03               0.00               0.00                       0.02                  1.81               3.76                            4.03                           3.28                           3.26        12.92                      6.51                      6.15
+         Hard features only               97.58        97.16     97.16  97.16           2.11           1.00                   1.00             97.16          97.16                       97.16                      94.76                      92.20    13.22                 90.22                 99.11            0.44             0.70          0.59      0.51               0.53               0.00                       0.00                  0.59               0.59                            0.59                           0.70                           0.46         2.14                      3.75                      0.34
+         Stack by trust only              99.87        99.81     99.88  99.85           0.14           1.00                   0.99             80.80          25.97                       26.25                      23.41                      21.15    60.05                 85.95                 98.75            0.03             0.13          0.17      0.03               0.10               0.00                       0.00                  8.86              31.34                           30.98                          27.99                          25.71        19.77                      4.91                      0.38
+         Attack-aware training only       99.51        98.88     99.98  99.43           0.84           1.00                   0.90             98.14          59.65                       59.15                      56.45                      52.57   112.09                 60.73                 68.84            0.10             0.22          0.05      0.11               0.17               0.00                       0.01                  0.47               1.17                            0.73                           1.42                           1.65        43.30                      1.76                      0.92
+         LEPD model                       99.13        98.72     99.25  98.98           0.96           1.00                   0.99             98.73          88.27                       88.63                      84.23                      80.07   180.85                 88.91                 97.41            0.24             0.49          0.28      0.28               0.37               0.00                       0.00                  0.38               2.07                            1.93                           1.73                           3.36        38.78                      2.10                      0.73

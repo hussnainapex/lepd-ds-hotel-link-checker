@@ -1,0 +1,101 @@
+cv,model,fold,accuracy_%,recall_%,f1_%,false_alarm_%
+ordinary 5-fold,Gradient boosting,0,95.07,94.286,94.43,4.305
+ordinary 5-fold,Gradient boosting,1,95.115,94.694,94.501,4.549
+ordinary 5-fold,Gradient boosting,2,94.799,93.98,94.124,4.549
+ordinary 5-fold,Gradient boosting,3,94.301,93.054,93.532,4.708
+ordinary 5-fold,Gradient boosting,4,94.301,93.258,93.545,4.87
+ordinary 5-fold,Decision tree,0,96.336,96.531,95.895,3.818
+ordinary 5-fold,Decision tree,1,96.472,95.102,95.984,2.437
+ordinary 5-fold,Decision tree,2,95.794,93.673,95.179,2.518
+ordinary 5-fold,Decision tree,3,96.11,95.301,95.594,3.247
+ordinary 5-fold,Decision tree,4,95.884,94.28,95.302,2.841
+ordinary 5-fold,K-nearest neighbours,0,94.03,94.898,93.373,6.661
+ordinary 5-fold,K-nearest neighbours,1,94.618,93.265,93.888,4.305
+ordinary 5-fold,K-nearest neighbours,2,94.256,93.367,93.51,5.037
+ordinary 5-fold,K-nearest neighbours,3,93.985,93.973,93.259,6.006
+ordinary 5-fold,K-nearest neighbours,4,94.075,92.339,93.244,4.545
+ordinary 5-fold,Support vector machine,0,92.356,90.408,91.293,6.093
+ordinary 5-fold,Support vector machine,1,93.351,91.837,92.45,5.443
+ordinary 5-fold,Support vector machine,2,93.261,91.939,92.363,5.686
+ordinary 5-fold,Support vector machine,3,92.356,89.683,91.221,5.519
+ordinary 5-fold,Support vector machine,4,92.583,91.011,91.572,6.169
+ordinary 5-fold,Logistic regression,0,92.221,90.816,91.189,6.661
+ordinary 5-fold,Logistic regression,1,93.261,92.449,92.402,6.093
+ordinary 5-fold,Logistic regression,2,93.306,92.245,92.434,5.849
+ordinary 5-fold,Logistic regression,3,92.447,90.705,91.405,6.169
+ordinary 5-fold,Logistic regression,4,92.221,91.216,91.216,6.981
+ordinary 5-fold,Naive Bayes,0,60.697,99.898,69.261,70.512
+ordinary 5-fold,Naive Bayes,1,60.289,99.796,69.019,71.162
+ordinary 5-fold,Naive Bayes,2,59.747,100.0,68.772,72.299
+ordinary 5-fold,Naive Bayes,3,60.606,99.898,69.19,70.617
+ordinary 5-fold,Naive Bayes,4,58.752,99.796,68.179,73.864
+ordinary 5-fold,PhishNet 1.0,0,96.834,97.245,96.457,3.493
+ordinary 5-fold,PhishNet 1.0,1,97.377,96.531,97.026,1.95
+ordinary 5-fold,PhishNet 1.0,2,96.563,95.204,96.087,2.356
+ordinary 5-fold,PhishNet 1.0,3,96.517,96.221,96.073,3.247
+ordinary 5-fold,PhishNet 1.0,4,96.427,95.301,95.938,2.679
+ordinary 5-fold,Hard features only,0,74.898,74.796,72.538,25.02
+ordinary 5-fold,Hard features only,1,74.808,79.388,73.639,28.838
+ordinary 5-fold,Hard features only,2,74.084,75.51,72.09,27.051
+ordinary 5-fold,Hard features only,3,74.898,75.894,72.807,25.893
+ordinary 5-fold,Hard features only,4,75.486,75.792,73.248,24.756
+ordinary 5-fold,Attack-aware training only,0,96.291,97.857,95.9,4.955
+ordinary 5-fold,Attack-aware training only,1,96.291,96.837,95.859,4.143
+ordinary 5-fold,Attack-aware training only,2,95.613,95.918,95.094,4.63
+ordinary 5-fold,Attack-aware training only,3,95.794,96.936,95.329,5.114
+ordinary 5-fold,Attack-aware training only,4,95.251,95.914,94.705,5.276
+ordinary 5-fold,LEPD model,0,93.08,96.633,92.526,9.748
+ordinary 5-fold,LEPD model,1,93.578,96.837,93.039,9.017
+ordinary 5-fold,LEPD model,2,92.718,96.429,92.15,10.236
+ordinary 5-fold,LEPD model,3,91.361,95.812,90.76,12.175
+ordinary 5-fold,LEPD model,4,92.356,95.301,91.695,9.984
+grouped 5-fold,Gradient boosting,0,95.524,95.714,94.987,4.627
+grouped 5-fold,Gradient boosting,1,94.801,94.286,94.142,4.789
+grouped 5-fold,Gradient boosting,2,94.701,92.536,93.928,3.577
+grouped 5-fold,Gradient boosting,3,94.08,92.762,93.285,4.87
+grouped 5-fold,Gradient boosting,4,94.661,94.586,94.01,5.28
+grouped 5-fold,Decision tree,0,93.761,94.796,93.086,7.062
+grouped 5-fold,Decision tree,1,93.4,92.551,92.551,5.925
+grouped 5-fold,Decision tree,2,92.935,91.513,91.984,5.935
+grouped 5-fold,Decision tree,3,91.731,92.864,90.873,9.172
+grouped 5-fold,Decision tree,4,93.439,95.301,92.79,8.042
+grouped 5-fold,K-nearest neighbours,0,91.591,92.143,90.663,8.847
+grouped 5-fold,K-nearest neighbours,1,92.315,91.837,91.371,7.305
+grouped 5-fold,K-nearest neighbours,2,90.127,90.082,88.99,9.837
+grouped 5-fold,K-nearest neighbours,3,92.544,90.826,91.525,6.088
+grouped 5-fold,K-nearest neighbours,4,90.588,93.156,89.764,11.454
+grouped 5-fold,Support vector machine,0,93.128,91.531,92.189,5.601
+grouped 5-fold,Support vector machine,1,92.224,91.735,91.269,7.386
+grouped 5-fold,Support vector machine,2,93.659,91.104,92.716,4.309
+grouped 5-fold,Support vector machine,3,92.318,89.093,91.137,5.114
+grouped 5-fold,Support vector machine,4,92.67,92.033,91.752,6.824
+grouped 5-fold,Logistic regression,0,93.445,92.041,92.56,5.438
+grouped 5-fold,Logistic regression,1,91.727,91.327,90.725,7.955
+grouped 5-fold,Logistic regression,2,93.478,91.616,92.562,5.041
+grouped 5-fold,Logistic regression,3,91.731,88.889,90.503,6.006
+grouped 5-fold,Logistic regression,4,92.579,92.543,91.7,7.392
+grouped 5-fold,Naive Bayes,0,59.177,100.0,68.46,73.295
+grouped 5-fold,Naive Bayes,1,61.121,100.0,69.504,69.805
+grouped 5-fold,Naive Bayes,2,61.277,99.591,69.497,69.187
+grouped 5-fold,Naive Bayes,3,58.834,100.0,68.291,73.945
+grouped 5-fold,Naive Bayes,4,60.181,99.694,68.927,71.243
+grouped 5-fold,PhishNet 1.0,0,95.434,94.592,94.834,3.896
+grouped 5-fold,PhishNet 1.0,1,95.027,94.388,94.388,4.464
+grouped 5-fold,PhishNet 1.0,2,94.52,93.558,93.798,4.715
+grouped 5-fold,PhishNet 1.0,3,93.719,93.578,92.962,6.169
+grouped 5-fold,PhishNet 1.0,4,94.434,96.118,93.865,6.905
+grouped 5-fold,Hard features only,0,73.327,73.469,70.936,26.786
+grouped 5-fold,Hard features only,1,71.293,75.612,70.005,32.143
+grouped 5-fold,Hard features only,2,71.92,76.278,70.644,31.545
+grouped 5-fold,Hard features only,3,72.933,69.623,69.517,24.432
+grouped 5-fold,Hard features only,4,71.81,70.889,69.02,27.457
+grouped 5-fold,Attack-aware training only,0,94.033,96.531,93.478,7.955
+grouped 5-fold,Attack-aware training only,1,91.863,96.327,91.296,11.688
+grouped 5-fold,Attack-aware training only,2,92.98,94.888,92.292,8.537
+grouped 5-fold,Attack-aware training only,3,91.55,94.088,90.802,10.471
+grouped 5-fold,Attack-aware training only,4,91.9,96.629,91.357,11.86
+grouped 5-fold,LEPD model,0,92.224,97.143,91.715,11.688
+grouped 5-fold,LEPD model,1,89.647,96.122,89.162,15.503
+grouped 5-fold,LEPD model,2,91.576,95.501,90.944,11.545
+grouped 5-fold,LEPD model,3,90.962,95.107,90.319,12.338
+grouped 5-fold,LEPD model,4,90.226,96.425,89.734,14.703

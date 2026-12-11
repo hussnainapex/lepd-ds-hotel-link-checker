@@ -1,0 +1,11 @@
+,,caught_greedy_%,caught_greedy_%
+,,mean,std
+dataset,model,,
+UCI,PhishNet 1.0,0.0,0.0
+UCI,Hard features only,76.0,2.29
+UCI,Attack-aware training only,3.83,1.76
+UCI,LEPD model,22.0,4.0
+PhiUSIIL,PhishNet 1.0,2.33,1.53
+PhiUSIIL,Hard features only,96.5,2.18
+PhiUSIIL,Attack-aware training only,55.5,3.61
+PhiUSIIL,LEPD model,88.0,2.5

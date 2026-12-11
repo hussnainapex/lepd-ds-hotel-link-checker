@@ -1,0 +1,25 @@
+dataset,seed,model,caught_greedy_%
+UCI,0,PhishNet 1.0,0.0
+UCI,0,Hard features only,76.5
+UCI,0,Attack-aware training only,5.5
+UCI,0,LEPD model,26.0
+UCI,1,PhishNet 1.0,0.0
+UCI,1,Hard features only,78.0
+UCI,1,Attack-aware training only,4.0
+UCI,1,LEPD model,18.0
+UCI,2,PhishNet 1.0,0.0
+UCI,2,Hard features only,73.5
+UCI,2,Attack-aware training only,2.0
+UCI,2,LEPD model,22.0
+PhiUSIIL,0,PhishNet 1.0,2.0
+PhiUSIIL,0,Hard features only,97.5
+PhiUSIIL,0,Attack-aware training only,52.5
+PhiUSIIL,0,LEPD model,88.0
+PhiUSIIL,1,PhishNet 1.0,4.0
+PhiUSIIL,1,Hard features only,98.0
+PhiUSIIL,1,Attack-aware training only,54.50000000000001
+PhiUSIIL,1,LEPD model,90.5
+PhiUSIIL,2,PhishNet 1.0,1.0
+PhiUSIIL,2,Hard features only,94.0
+PhiUSIIL,2,Attack-aware training only,59.5
+PhiUSIIL,2,LEPD model,85.5
