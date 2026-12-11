@@ -1,0 +1,18 @@
+0 PhishNet-Guard done
+0 LEPD-Guard done
+1 PhishNet-Guard done
+1 LEPD-Guard done
+2 PhishNet-Guard done
+2 LEPD-Guard done
+3 PhishNet-Guard done
+3 LEPD-Guard done
+4 PhishNet-Guard done
+4 LEPD-Guard done
+                      legit_sent_to_check_first_%  legit_shown_phishing_%  phishing_shown_safe_%  phishing_sent_to_check_first_%  disguised_phishing_shown_safe_%  disguised_phishing_sent_to_check_first_%
+model          alpha                                                                                                                                                                                       
+PhishNet-Guard 0.01                         18.05                    0.32                   0.71                           19.19                            66.26                                     31.91
+               0.02                          8.84                    1.59                   1.76                            7.61                            77.60                                     17.23
+               0.05                          1.77                    2.35                   4.53                            1.90                            89.24                                      3.11
+LEPD-Guard     0.01                         27.26                    0.61                   0.64                           30.66                            37.36                                     60.30
+               0.02                         15.70                    1.66                   1.56                           15.70                            51.47                                     43.35
+               0.05                          1.81                    4.26                   5.04                            2.03                            81.62                                      6.36
