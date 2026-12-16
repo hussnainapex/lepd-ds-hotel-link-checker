@@ -96,6 +96,7 @@ Tests: 81 passed, 94% statement coverage (`results/week6_pytest_report.txt`); ba
 app/            Streamlit staff screen
 config/         trusted_list.json (edited by the manager), settings.json (risk levels, log path)
 data/           README with the download link; raw data is not committed
+demo/           LEPD_PhishNet_AR_Colab.ipynb: the main LEPD experiment as one Google Colab notebook (Week 7)
 docs/           requirements and scope, architecture, environment, logging strategy, risk register, data card, base paper comparison, meeting minutes
 results/        CSV evidence produced by the scripts (checksums, profiles, scenario and evaluation results)
 scripts/        profile_data.py, run_scenarios.py, train.py, evaluate.py, base_paper_comparison.py, lookalike_eval.py, robustness_test.py, measure_speed.py,
