@@ -90,13 +90,31 @@ Week 6 results (from the files in `results/` and `experiments/phishnet_ar/result
 Tests: 81 passed, 94% statement coverage (`results/week6_pytest_report.txt`); bandit: no issues in 1,294 lines
 (`results/week6_bandit.txt`). The main cost is more false alarms on the small UCI dataset and more CHECK FIRST answers.
 
+## Week 7: reproduce the whole final report
+
+Every table and figure of the final report comes from a script in this repository. To run all of them in order:
+
+```powershell
+python -m pip install -r requirements-full.txt    # exact versions, including optuna, shap and matplotlib
+python scripts/get_data.py                         # downloads UCI, PhiUSIIL and the Kaggle copy, checks each SHA-256
+# then the Week 1-6 commands above, and:
+python scripts/check_first_workload.py             # CHECK FIRST by alpha 5%, 2%, 1% (Table 14)
+cd experiments/phishnet_ar
+python run_all.py                                  # scripts 01 to 10: attack test, tuning, extended evaluation,
+                                                   # grouped CV, split sensitivity and SHAP, report figures and tables
+```
+
+`colab/LEPD_Full_Run_Colab.ipynb` does all of this on Google Colab with nothing to upload: it clones this
+repository, downloads the data, runs every script, shows the figures and puts each report table next to the
+results stored here (see `colab/README.md`).
+
 ## Repository layout
 
 ```text
 app/            Streamlit staff screen
 config/         trusted_list.json (edited by the manager), settings.json (risk levels, log path)
 data/           README with the download link; raw data is not committed
-demo/           LEPD_PhishNet_AR_Colab.ipynb: the main LEPD experiment as one Google Colab notebook (Week 7)
+colab/          LEPD_Full_Run_Colab.ipynb: the whole repository run on Google Colab, every report table and figure (Week 7)
 docs/           requirements and scope, architecture, environment, logging strategy, risk register, data card, base paper comparison, meeting minutes
 results/        CSV evidence produced by the scripts (checksums, profiles, scenario and evaluation results)
 scripts/        profile_data.py, run_scenarios.py, train.py, evaluate.py, base_paper_comparison.py, lookalike_eval.py, robustness_test.py, measure_speed.py,
