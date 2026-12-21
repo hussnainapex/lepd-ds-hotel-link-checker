@@ -1,0 +1,6 @@
+# Everything needed to reproduce the final report: the app, the tests and all experiments (Python 3.13 or 3.14).
+# Install: python -m pip install -r requirements-full.txt
+-r requirements-dev.txt
+optuna==5.1.0
+shap==0.54.1
+matplotlib==3.11.2
