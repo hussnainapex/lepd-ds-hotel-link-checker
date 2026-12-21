@@ -1,0 +1,10 @@
+model,paper_accuracy_%,paper_f1_%,ours_all_accuracy_%,ours_all_accuracy_sd,ours_all_f1_%,ours_clean_accuracy_%,ours_clean_accuracy_sd,ours_clean_f1_%
+Gradient boosting,95.34,95.82,94.79,0.45,94.11,95.11,0.71,95.21
+Decision tree,94.98,95.49,96.24,0.44,95.72,93.89,0.8,94.05
+K-nearest neighbours,93.85,94.46,94.37,0.4,93.66,93.27,0.67,93.5
+Support vector machine,93.08,93.85,92.71,0.42,91.66,93.01,1.02,93.1
+Logistic regression,93.03,93.79,92.64,0.59,91.64,93.04,0.86,93.17
+Naive Bayes,59.61,43.52,60.63,0.58,69.21,66.36,1.03,75.42
+Soft voting (GB+KNN+DT),95.93,96.35,96.73,0.34,96.3,95.43,0.48,95.55
+Stacking + LR,96.07,96.47,96.67,0.36,96.22,95.83,0.48,95.94
+PhishNet 1.0 (Optuna stacking),96.15,96.66,96.73,0.33,96.29,95.68,0.47,95.79

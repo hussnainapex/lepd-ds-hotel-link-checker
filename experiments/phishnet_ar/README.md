@@ -21,7 +21,7 @@ It uses two datasets: the one PhishNet used (UCI, about 11,000 sites) and a much
 
 | Path | What it holds |
 | --- | --- |
-| `data/` | `Training Dataset.arff` (PhishNet dataset (UCI)), `PhiUSIIL_Phishing_URL_Dataset.csv` (2024), `kaggle_phishing.csv` (the Kaggle copy PhishNet used) |
+| `data/` | `Training Dataset.arff` (PhishNet dataset (UCI)), `PhiUSIIL_Phishing_URL_Dataset.csv` (2024), `kaggle_phishing.csv` (the Kaggle copy PhishNet used); `python ../../scripts/get_data.py` downloads and checks all three |
 | `src/data.py` | Loads both datasets; lists the easy-to-fake and hard-to-fake features |
 | `src/models.py` | `phishnet()` (the rebuild) and `TrustStack` (PhishNet-AR's stack by trust) |
 | `src/attacks.py` | The disguise attack and attack-aware training |
@@ -31,6 +31,11 @@ It uses two datasets: the one PhishNet used (UCI, about 11,000 sites) and a much
 | `scripts/03_tuning.py` | Multi-objective Optuna tuning and comparison with PhishNet's settings |
 | `scripts/04_make_charts.py` | Charts for the report |
 | `scripts/05_significance.py` | Significance tests for the attack test |
+| `scripts/06_extended_eval.py` | All metrics, ablation (5 models), matched false alarms, disguise strength, unseen and greedy attacks |
+| `scripts/07_grouped_cv.py` | Ordinary against grouped 5-fold cross-validation for every model |
+| `scripts/08_split_sensitivity_shap.py` | Borderline signs moved between groups; SHAP per view; meta-model weights; worked case |
+| `scripts/09_report_figures.py` | The report's figures, from the result files (`results/figures/`) |
+| `scripts/10_report_tables.py` | Every report table, from the result files (`results/report_tables/`); `--compare` puts two runs side by side |
 | `results/` | All CSV results, logs and charts |
 
 ## How to run
@@ -38,9 +43,9 @@ It uses two datasets: the one PhishNet used (UCI, about 11,000 sites) and a much
 ```
 python -m venv .venv
 .venv\Scripts\activate          (Windows)   or   source .venv/bin/activate
-pip install -r requirements.txt
-python run_all.py               (about 20-30 minutes)
-python scripts/05_significance.py
+pip install -r ../../requirements-full.txt
+python ../../scripts/get_data.py
+python run_all.py               (scripts 01 to 10; several hours, 06 to 08 are the longest)
 ```
 
 Each script can also be run on its own. `02_attack_test.py` takes optional arguments:

@@ -1,0 +1,6 @@
+protocol,phishnet_accuracy_%
+P0 Paper setting,96.73
+P1 Clean rows,95.68
+P2 Attack test,94.29
+P3 Tuning test,94.675
+P4 Guard test,95.76

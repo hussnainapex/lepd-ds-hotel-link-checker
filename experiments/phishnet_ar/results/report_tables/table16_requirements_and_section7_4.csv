@@ -1,0 +1,12 @@
+item,value,out_of
+P1 hotel scenarios correct,8.0,8.0
+P1 generated look-alike attacks correct,585.0,585.0
+P1 normal sites with no alarm,109.0,110.0
+P2 LEPD-Guard phishing shown SAFE at alpha 1% (clean) %,0.64,
+P2 LEPD-Guard disguised phishing shown SAFE at alpha 1% %,37.36,
+P7 link check + verdict ms,1.37,
+P7 LEPD model file MB,0.51,
+P9 PhiUSIIL LEPD minus PhishNet caught full (points),74.28907168037604,
+P9 UCI LEPD minus PhishNet caught full (points),29.354304635761586,
+7.4 automated tests passed,81.0,
+7.4 line coverage %,94.0,

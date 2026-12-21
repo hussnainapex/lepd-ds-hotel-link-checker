@@ -1,0 +1,11 @@
+dataset,model,caught_full_%,false_alarm_%,caught_full_at_fa1_%,caught_full_at_fa5_%
+UCI,PhishNet 1.0,10.86,5.48,4.3,10.58
+UCI,Hard features only,72.27,26.17,18.56,37.27
+UCI,Stack by trust only,6.72,5.09,1.49,6.64
+UCI,Attack-aware training only,37.52,10.67,7.65,21.77
+UCI,LEPD model,40.22,13.5,4.64,15.68
+PhiUSIIL,PhishNet 1.0,13.98,0.09,39.06,60.16
+PhiUSIIL,Hard features only,97.16,2.11,90.22,99.11
+PhiUSIIL,Stack by trust only,25.92,0.14,85.95,98.75
+PhiUSIIL,Attack-aware training only,59.65,0.84,60.73,68.84
+PhiUSIIL,LEPD model,88.27,0.96,88.91,97.41

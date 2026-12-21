@@ -1,0 +1,7 @@
+split,model,accuracy_% (mean),false_alarm_% (mean),caught_full_disguise_% (mean)
+main split (21 easy / 9 hard),PhishNet 1.0,94.1,5.76,10.03
+main split (21 easy / 9 hard),LEPD model,91.45,13.57,39.9
+SSL treated as hard (20 / 10),PhishNet 1.0,94.1,5.76,49.5
+SSL treated as hard (20 / 10),LEPD model,92.12,10.07,82.62
+backlinks and WHOIS as easy (23 / 7),PhishNet 1.0,94.1,5.76,9.4
+backlinks and WHOIS as easy (23 / 7),LEPD model,92.36,11.59,26.66
