@@ -61,7 +61,9 @@ def fetch(name, info, tries=3):
     for attempt in range(1, tries + 1):
         try:
             print(f"downloading {name} (try {attempt}) ...", flush=True)
-            raw = urllib.request.urlopen(info["url"], timeout=300).read()
+            if not info["url"].startswith("https://"):   # only the fixed https sources above, never file:// or other schemes
+                sys.exit(f"STOP: {info['url']} is not an https link")
+            raw = urllib.request.urlopen(info["url"], timeout=300).read()  # nosec B310: fixed https URL, checked above
             with zipfile.ZipFile(io.BytesIO(raw)) as z:
                 member = [m for m in z.namelist() if m.endswith(info.get("member", name))][0]
                 data = fix(z.read(member), info.get("fix"))
