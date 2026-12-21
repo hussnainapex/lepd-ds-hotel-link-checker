@@ -1,6 +1,6 @@
 dataset,seed,model,TP,FP,FN,TN
 UCI,0,PhishNet 1.0,561,22,43,544
-UCI,0,Hard features only,445,154,159,412
+UCI,0,Hard features only,447,160,157,406
 UCI,0,Stack by trust only,563,27,41,539
 UCI,0,Attack-aware training only,576,64,28,502
 UCI,0,LEPD model,581,86,23,480

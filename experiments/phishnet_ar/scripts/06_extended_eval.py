@@ -12,7 +12,7 @@ Same datasets, splits, donors and disguise as 02_attack_test.py (UCI: 10 splits;
       - full disguise plus 1 or 2 faked hard signs
       - greedy score-guided attack: the attacker changes easy signs one at a time, each time picking the change
         that lowers the model's phishing score most, until the site is passed as legitimate (budget: all easy
-        signs; 200 phishing test sites per split; first 3 splits)
+        signs; 200 phishing test sites per split; first 3 splits; all five models)
   * ROC curve points (seed 0) for clean and fully disguised test sets
 Writes results/extended_*.csv.
 Run: python scripts/06_extended_eval.py [n_splits_uci] [n_splits_phiusiil] [phiusiil_sample]"""
@@ -143,7 +143,7 @@ for dname, loader, n in [("UCI", lambda s: load_uci(), N_UCI),
                     fpr, tpr, _ = roc_curve(yy, ss)
                     for a, b in zip(fpr, tpr):
                         roc_pts.append({"dataset": dname, "model": mname, "test_set": setname, "fpr": a, "tpr": b})
-            if seed < GREEDY_SPLITS and mname in ("PhishNet 1.0", "Hard features only", "Attack-aware training only", "LEPD model"):
+            if seed < GREEDY_SPLITS:                                          # all five models
                 sub = ph_te.sample(min(GREEDY_ROWS, len(ph_te)), random_state=seed)
                 g = greedy(m, sub, easy, donors, np.random.default_rng(7000 + seed), legit_vals)
                 greedy_rows.append({"dataset": dname, "seed": seed, "model": mname, "caught_greedy_%": g})
