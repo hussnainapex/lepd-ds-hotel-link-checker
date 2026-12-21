@@ -55,9 +55,15 @@ if TAG != "week3":
             "import sklearn.ensemble, pandas; from lepd.integrity import load_checked; from lepd.lookalike import check; "
             "from lepd.verdict import combine; g = load_checked('models/phishnet_guard.joblib'); "
             "combine(link_result=check('https://admin.bookinq.com/x')); "
-            "print((time.perf_counter() - t) * 1000, psutil.Process().memory_info().peak_wset / 1e6)")
-    runs = [subprocess.run([sys.executable, "-c", cold], cwd=ROOT, capture_output=True, text=True, check=True).stdout.split()  # nosec B603: fixed command
-            for _ in range(5)]
+            "ms = (time.perf_counter() - t) * 1000; m = psutil.Process().memory_info(); "
+            "peak = getattr(m, 'peak_wset', None) or __import__('resource').getrusage(0).ru_maxrss * 1024; "   # Windows / Linux
+            "print(ms, peak / 1e6)")
+    runs = []
+    for _ in range(5):
+        r = subprocess.run([sys.executable, "-c", cold], cwd=ROOT, capture_output=True, text=True)  # nosec B603: fixed command
+        if r.returncode != 0:
+            sys.exit("cold start failed:\n" + r.stderr)
+        runs.append(r.stdout.split())
     ms = [float(r[0]) for r in runs]; mb = [float(r[1]) for r in runs]
     rows.append(["cold start in a new process (imports + checked model load + first verdict), max of 5", 5, max(ms)])
     rows.append(["peak memory of that process in MB (max of 5)", 5, max(mb)])
