@@ -6,7 +6,7 @@
 | Python | 3.14.6 in a virtual environment (`.venv`) | Isolates project packages; same versions for every member |
 | Packages | pinned in `requirements.txt` (pandas, numpy, scipy, scikit-learn, imbalanced-learn, joblib, streamlit, pytest) | Reproducible results; versions recorded as evidence |
 | Editor | VS Code | Free, Git integration |
-| Version control | Git + GitHub (private repository, members added as collaborators) | Mandatory for the assessment; history shows incremental progress |
+| Version control | Git + GitHub (public repository; team members push as collaborators) | Mandatory for the assessment; history shows incremental progress |
 | UI | Streamlit | Simple local web screen, no front-end code needed |
 | Tests | pytest | Fast unit tests for rules and calculations |
 
