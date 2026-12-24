@@ -24,7 +24,19 @@ py -3.14 -m venv .venv
 Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass   # only if Activate.ps1 is blocked
 .venv\Scripts\Activate.ps1                                   # in cmd.exe: .venv\Scripts\activate.bat
 python -m pip install -r requirements.txt
-# put "Training Dataset.arff" in data/raw (see data/README.md), then:
+python scripts/get_data.py          # downloads UCI, PhiUSIIL and the Kaggle copy, checks each SHA-256
+python scripts/train_lepd.py        # trains the LEPD model with CHECK FIRST (about 1 minute)
+python scripts/check_site.py --link https://admin.bookinq.com/extranet    # Check A: PHISHING
+python scripts/check_site.py --record 15                                  # Check B: PHISHING
+python scripts/check_site.py --record 15 --disguised                      # Check B: CHECK FIRST
+python scripts/check_site.py --link https://admin.bookinq.com/extranet --report   # add the case to the IT log
+python scripts/check_site.py --verify-log      # tamper check of the Report to IT log
+python scripts/check_site.py --clean-log       # retention rule (90 days, config/settings.json)
+```
+
+Earlier weeks, step by step:
+
+```powershell
 python scripts/profile_data.py      # Week 1: data checksum and quality profile
 python scripts/run_scenarios.py     # Week 3: 8 hotel scenarios through Check A
 python scripts/train.py             # Week 3: train PhishNet-Guard, save models/phishnet_guard.joblib

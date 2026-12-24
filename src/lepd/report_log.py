@@ -62,7 +62,7 @@ def append(path, link: str, verdict, risk_level: str, staff_role: str = "front d
         "reasons": _cell(" | ".join(verdict.reasons)),
         "risk_level": _cell(risk_level),
         "check_a": verdict.sources.get("Check A (link check)", ""),
-        "check_b": verdict.sources.get("Check B (PhishNet-Guard)", ""),
+        "check_b": next((s for k, s in verdict.sources.items() if k.startswith("Check B")), ""),
     }
     row["prev_hash"] = old[-1]["row_hash"] if old else GENESIS
     row["row_hash"] = row_hash(row, row["prev_hash"])

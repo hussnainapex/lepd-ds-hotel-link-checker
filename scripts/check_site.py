@@ -9,7 +9,9 @@ Examples (from the repository root, after python scripts/train_lepd.py):
   python scripts/check_site.py --record 3
   python scripts/check_site.py --record 3 --disguised          (the same website after a page-clone disguise)
   python scripts/check_site.py --link https://example.org --record 3 --risk "medium caution" --report
-  python scripts/check_site.py --list 10                       (first 10 test websites with their true label)"""
+  python scripts/check_site.py --list 10                       (first 10 test websites with their true label)
+  python scripts/check_site.py --verify-log                    (tamper check of the Report to IT log)
+  python scripts/check_site.py --clean-log                     (retention rule: delete rows older than 90 days)"""
 import argparse
 import json
 import sys
@@ -24,7 +26,7 @@ from lepd.features import FEATURES  # noqa: E402
 from lepd.integrity import ModelIntegrityError, load_checked  # noqa: E402
 from lepd.lepd_model import trust_reason  # noqa: E402
 from lepd.lookalike import check, load_trusted  # noqa: E402
-from lepd.report_log import append  # noqa: E402
+from lepd.report_log import append, purge_older_than, verify  # noqa: E402
 from lepd.verdict import combine  # noqa: E402
 
 SETTINGS = json.loads((ROOT / "config" / "settings.json").read_text(encoding="utf-8"))
@@ -40,9 +42,30 @@ def main(argv=None) -> int:
     ap.add_argument("--risk", default=SETTINGS["default_risk_level"], choices=list(SETTINGS["risk_levels"]))
     ap.add_argument("--report", action="store_true", help="write the case to the Report to IT log")
     ap.add_argument("--list", type=int, metavar="N", help="show the first N test websites and stop")
+    ap.add_argument("--verify-log", action="store_true", help="check the Report to IT log for changed or deleted rows")
+    ap.add_argument("--clean-log", action="store_true", help="apply the retention rule: delete log rows older than the set days")
     a = ap.parse_args(argv)
 
-    recs = pd.read_csv(RECORDS[a.disguised], index_col="record_id") if (a.record is not None or a.list) else None
+    log_path = ROOT / SETTINGS["report_log_path"]
+    if a.verify_log or a.clean_log:
+        if a.clean_log:
+            days = SETTINGS["report_log_retention_days"]
+            print(f"Retention rule: {purge_older_than(log_path, days)} rows older than {days} days removed.")
+        if a.verify_log:
+            ok, msg = verify(log_path)
+            print(("Log intact: " if ok else "Log problem: ") + msg)
+            return 0 if ok else 3
+        return 0
+
+    recs = None
+    if a.record is not None or a.list:
+        if not RECORDS[a.disguised].exists():
+            print("The test website records are not there yet. Run: python scripts/train_lepd.py")
+            return 2
+        recs = pd.read_csv(RECORDS[a.disguised], index_col="record_id")
+    if a.record is not None and a.record not in recs.index:
+        print(f"There is no test website with record {a.record}. See the list with: python scripts/check_site.py --list 10")
+        return 2
     if a.list:
         print(recs[["is_phishing"]].head(a.list).to_string())
         return 0
@@ -83,7 +106,7 @@ def main(argv=None) -> int:
     for s in v.actions:
         print(f"  - {s}")
     if a.report:
-        append(ROOT / SETTINGS["report_log_path"], a.link or f"website record {a.record}", v, a.risk, "front desk",
+        append(log_path, a.link or f"website record {a.record}", v, a.risk, "front desk",
                SETTINGS["max_link_length"])
         print(f"\nReported to IT: {SETTINGS['report_log_path']}")
     return 0
