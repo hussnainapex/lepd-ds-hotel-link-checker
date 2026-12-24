@@ -1,7 +1,0 @@
-dataset,model,accuracy_%,false_alarm_%,phishing_caught_no_attack_%,phishing_caught_partial_attack_%,phishing_caught_full_attack_%,false_alarm_on_cloned_legit_%,train_s,predict_ms_per_1000_sites
-PhishNet dataset (UCI),PhishNet,94.29,5.48,94.07,59.44,10.86,6.68,6.18,45.68
-PhishNet dataset (UCI),PhishNet + attack-aware training,92.76,10.67,95.98,79.16,37.52,14.2,16.77,112.74
-PhishNet dataset (UCI),PhishNet-AR (stack by trust + attack-aware),91.52,13.5,96.23,79.85,40.18,10.72,43.92,324.0
-PhiUSIIL (larger dataset),PhishNet,99.88,0.09,99.84,60.26,13.98,0.0,36.98,99.97
-PhiUSIIL (larger dataset),PhishNet + attack-aware training,99.51,0.84,99.98,98.14,59.65,0.59,139.47,321.53
-PhiUSIIL (larger dataset),PhishNet-AR (stack by trust + attack-aware),99.13,0.96,99.25,98.73,88.27,0.82,294.77,703.17

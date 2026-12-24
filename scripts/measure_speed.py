@@ -1,7 +1,7 @@
 """Speed and size check for objective P7 (verdict < 1 s, model < 5 MB, link check offline).
 Week 5 adds: a cold start in a new process (Python start + imports + checked model load), repeated 5 times, and the
 peak memory of that process, as the closest check to a slower hotel PC that we can run (no hotel PC was available).
-Run from the repository root after train.py:  python scripts/measure_speed.py [week3|week5]"""
+Run from the repository root after train_lepd.py:  python scripts/measure_speed.py [week3|week5]"""
 import platform
 import subprocess  # nosec B404: only runs this project's own Python with a fixed command (no user input)
 import sys
@@ -19,10 +19,10 @@ from lepd.lookalike import SCENARIOS, check, load_trusted  # noqa: E402
 from lepd.integrity import load_checked  # noqa: E402
 from lepd.verdict import combine  # noqa: E402
 
-TAG = sys.argv[1] if len(sys.argv) > 1 else "week3"
+TAG = sys.argv[1] if len(sys.argv) > 1 else "lepd"
 
-MODEL = ROOT / "models" / "phishnet_guard.joblib"
-RECORDS = ROOT / "results" / "demo_test_records.csv"
+MODEL = ROOT / "models" / "lepd_guard.joblib"
+RECORDS = ROOT / "results" / "lepd_test_records.csv"
 REPEAT = 200
 
 trusted = load_trusted()
@@ -53,7 +53,7 @@ targets = ["< 1000 ms", "-", "< 1000 ms"]
 if TAG != "week3":
     cold = ("import sys, time, psutil; t = time.perf_counter(); sys.path.insert(0, 'src'); "
             "import sklearn.ensemble, pandas; from lepd.integrity import load_checked; from lepd.lookalike import check; "
-            "from lepd.verdict import combine; g = load_checked('models/phishnet_guard.joblib'); "
+            "from lepd.verdict import combine; g = load_checked('models/lepd_guard.joblib'); "
             "combine(link_result=check('https://admin.bookinq.com/x')); "
             "ms = (time.perf_counter() - t) * 1000; m = psutil.Process().memory_info(); "
             "peak = getattr(m, 'peak_wset', None) or __import__('resource').getrusage(0).ru_maxrss * 1024; "   # Windows / Linux

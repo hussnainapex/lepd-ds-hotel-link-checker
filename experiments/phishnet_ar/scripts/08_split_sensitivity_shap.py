@@ -79,7 +79,7 @@ ev = Xte.sample(300, random_state=seed)
 for view, cols, model in (("easy", EASY, m.easy_model_), ("hard", HARD, m.hard_model_)):
     f = lambda A, model=model, cols=cols: model.predict_proba(pd.DataFrame(A, columns=cols))[:, 1]   # noqa: E731
     ex = shap.explainers.Permutation(f, shap.maskers.Independent(bg[cols].values), feature_names=cols, seed=seed)
-    sv = ex(ev[cols].values)
+    sv = ex(ev[cols].values, max_evals=2 * len(cols) + 1, silent=True)
     pd.DataFrame({"feature": cols, "mean_abs_shap": np.abs(sv.values).mean(0)}) \
         .sort_values("mean_abs_shap", ascending=False).round(4).to_csv(OUT / f"shap_{view}_view.csv", index=False)
     print(view, "view SHAP done", flush=True)

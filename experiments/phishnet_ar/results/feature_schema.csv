@@ -1,0 +1,80 @@
+dataset,feature,group,reason
+UCI,having_IP_Address,easy,Link or host construction is under the site operator's control.
+UCI,URL_Length,easy,Link or host construction is under the site operator's control.
+UCI,Shortining_Service,easy,Link or host construction is under the site operator's control.
+UCI,having_At_Symbol,easy,Link or host construction is under the site operator's control.
+UCI,double_slash_redirecting,easy,Link or host construction is under the site operator's control.
+UCI,Prefix_Suffix,easy,Link or host construction is under the site operator's control.
+UCI,having_Sub_Domain,easy,Link or host construction is under the site operator's control.
+UCI,HTTPS_token,easy,Link or host construction is under the site operator's control.
+UCI,port,easy,Page or server configuration is under the site operator's control.
+UCI,SSLfinal_State,easy,Certificate availability is controllable. Issuer and age are borderline.
+UCI,Favicon,easy,Page or server configuration is under the site operator's control.
+UCI,Request_URL,easy,Page or server configuration is under the site operator's control.
+UCI,URL_of_Anchor,easy,Page or server configuration is under the site operator's control.
+UCI,Links_in_tags,easy,Page or server configuration is under the site operator's control.
+UCI,SFH,easy,Page or server configuration is under the site operator's control.
+UCI,Submitting_to_email,easy,Page or server configuration is under the site operator's control.
+UCI,Redirect,easy,Page or server configuration is under the site operator's control.
+UCI,on_mouseover,easy,Page or server configuration is under the site operator's control.
+UCI,RightClick,easy,Page or server configuration is under the site operator's control.
+UCI,popUpWidnow,easy,Page or server configuration is under the site operator's control.
+UCI,Iframe,easy,Page or server configuration is under the site operator's control.
+UCI,Domain_registeration_length,harder,A registered term entails cost and is held fixed.
+UCI,Abnormal_URL,harder,Registration identity is external. This assignment is varied in sensitivity tests.
+UCI,age_of_domain,harder,Registration history predates the observed page.
+UCI,DNSRecord,harder,DNS status is kept fixed over a page change.
+UCI,web_traffic,harder,External measures depend on visitors.
+UCI,Page_Rank,harder,External ranking is outside the current page.
+UCI,Google_Index,harder,Search inclusion depends on an external index.
+UCI,Links_pointing_to_page,harder,Backlinks depend on other sites. Their assignment is tested separately.
+UCI,Statistical_report,harder,Depends on independent reputation records.
+PhiUSIIL,IsHTTPS,easy,Certificate use is controllable. This is a borderline assumption.
+PhiUSIIL,LineOfCode,easy,"Page content, structure or behaviour is part of the editable view."
+PhiUSIIL,LargestLineLength,easy,"Page content, structure or behaviour is part of the editable view."
+PhiUSIIL,HasTitle,easy,"Page content, structure or behaviour is part of the editable view."
+PhiUSIIL,DomainTitleMatchScore,easy,Title choice affects the score. The address also constrains it.
+PhiUSIIL,URLTitleMatchScore,easy,Title choice affects the score. The address also constrains it.
+PhiUSIIL,HasFavicon,easy,"Page content, structure or behaviour is part of the editable view."
+PhiUSIIL,Robots,easy,"Page content, structure or behaviour is part of the editable view."
+PhiUSIIL,IsResponsive,easy,"Page content, structure or behaviour is part of the editable view."
+PhiUSIIL,NoOfURLRedirect,easy,"Page content, structure or behaviour is part of the editable view."
+PhiUSIIL,NoOfSelfRedirect,easy,"Page content, structure or behaviour is part of the editable view."
+PhiUSIIL,HasDescription,easy,"Page content, structure or behaviour is part of the editable view."
+PhiUSIIL,NoOfPopup,easy,"Page content, structure or behaviour is part of the editable view."
+PhiUSIIL,NoOfiFrame,easy,"Page content, structure or behaviour is part of the editable view."
+PhiUSIIL,HasExternalFormSubmit,easy,"Page content, structure or behaviour is part of the editable view."
+PhiUSIIL,HasSocialNet,easy,"Page content, structure or behaviour is part of the editable view."
+PhiUSIIL,HasSubmitButton,easy,"Page content, structure or behaviour is part of the editable view."
+PhiUSIIL,HasHiddenFields,easy,"Page content, structure or behaviour is part of the editable view."
+PhiUSIIL,HasPasswordField,easy,"Page content, structure or behaviour is part of the editable view."
+PhiUSIIL,Bank,easy,"Page content, structure or behaviour is part of the editable view."
+PhiUSIIL,Pay,easy,"Page content, structure or behaviour is part of the editable view."
+PhiUSIIL,Crypto,easy,"Page content, structure or behaviour is part of the editable view."
+PhiUSIIL,HasCopyrightInfo,easy,"Page content, structure or behaviour is part of the editable view."
+PhiUSIIL,NoOfImage,easy,"Page content, structure or behaviour is part of the editable view."
+PhiUSIIL,NoOfCSS,easy,"Page content, structure or behaviour is part of the editable view."
+PhiUSIIL,NoOfJS,easy,"Page content, structure or behaviour is part of the editable view."
+PhiUSIIL,NoOfSelfRef,easy,"Page content, structure or behaviour is part of the editable view."
+PhiUSIIL,NoOfEmptyRef,easy,"Page content, structure or behaviour is part of the editable view."
+PhiUSIIL,NoOfExternalRef,easy,"Page content, structure or behaviour is part of the editable view."
+PhiUSIIL,URLLength,harder,Address property held fixed even when the page is copied.
+PhiUSIIL,DomainLength,harder,Host property held fixed in this page-copy experiment.
+PhiUSIIL,IsDomainIP,harder,Host property held fixed in this page-copy experiment.
+PhiUSIIL,CharContinuationRate,harder,Address property held fixed even when the page is copied.
+PhiUSIIL,TLDLegitimateProb,harder,Host property held fixed in this page-copy experiment.
+PhiUSIIL,URLCharProb,harder,Address property held fixed even when the page is copied.
+PhiUSIIL,TLDLength,harder,Host property held fixed in this page-copy experiment.
+PhiUSIIL,NoOfSubDomain,harder,Host property held fixed in this page-copy experiment.
+PhiUSIIL,HasObfuscation,harder,Address property held fixed even when the page is copied.
+PhiUSIIL,NoOfObfuscatedChar,harder,Address property held fixed even when the page is copied.
+PhiUSIIL,ObfuscationRatio,harder,Address property held fixed even when the page is copied.
+PhiUSIIL,NoOfLettersInURL,harder,Address property held fixed even when the page is copied.
+PhiUSIIL,LetterRatioInURL,harder,Address property held fixed even when the page is copied.
+PhiUSIIL,NoOfDegitsInURL,harder,Address property held fixed even when the page is copied.
+PhiUSIIL,DegitRatioInURL,harder,Address property held fixed even when the page is copied.
+PhiUSIIL,NoOfEqualsInURL,harder,Address property held fixed even when the page is copied.
+PhiUSIIL,NoOfQMarkInURL,harder,Address property held fixed even when the page is copied.
+PhiUSIIL,NoOfAmpersandInURL,harder,Address property held fixed even when the page is copied.
+PhiUSIIL,NoOfOtherSpecialCharsInURL,harder,Address property held fixed even when the page is copied.
+PhiUSIIL,SpacialCharRatioInURL,harder,Address property held fixed even when the page is copied.

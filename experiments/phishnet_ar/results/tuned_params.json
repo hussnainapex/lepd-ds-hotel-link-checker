@@ -1,21 +1,30 @@
 {
-  "paper_cv_accuracy_%": 94.25071133698458,
+  "development_rows": 4576,
+  "test_rows": 1145,
+  "population": 8,
+  "trial_count": 40,
+  "seed": 731,
+  "reference_cv": [
+    95.67314812825414,
+    21.199283159663903
+  ],
   "most_accurate": {
     "gb_n": 275,
-    "gb_lr": 0.29225299816686584,
-    "gb_depth": 3,
+    "gb_lr": 0.11499018089418564,
+    "gb_depth": 6,
     "use_knn": true,
-    "dt_depth": 3,
-    "C": 1.080225973195386,
-    "knn_k": 10
+    "dt_depth": 29,
+    "C": 5.5667721977709705,
+    "knn_k": 5
   },
+  "best_trial": 6,
   "fastest_as_accurate": {
-    "gb_n": 75,
-    "gb_lr": 0.10763296680155521,
+    "gb_n": 125,
+    "gb_lr": 0.1743943731992199,
     "gb_depth": 4,
     "use_knn": false,
-    "dt_depth": 20,
-    "C": 0.13884530924063987,
-    "knn_k": 5
-  }
+    "dt_depth": 4,
+    "C": 0.23281940409620064
+  },
+  "fast_trial": 39
 }

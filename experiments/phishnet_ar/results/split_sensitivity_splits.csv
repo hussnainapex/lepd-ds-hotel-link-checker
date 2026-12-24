@@ -1,31 +1,31 @@
 split,seed,model,accuracy_%,false_alarm_%,caught_full_disguise_%
-main split (21 easy / 9 hard),0,PhishNet 1.0,94.444,3.887,9.603
-main split (21 easy / 9 hard),0,LEPD model,90.769,15.194,41.391
-main split (21 easy / 9 hard),1,PhishNet 1.0,93.248,6.537,11.921
-main split (21 easy / 9 hard),1,LEPD model,92.051,12.191,42.219
-main split (21 easy / 9 hard),2,PhishNet 1.0,94.701,5.83,8.94
-main split (21 easy / 9 hard),2,LEPD model,91.966,12.191,38.907
-main split (21 easy / 9 hard),3,PhishNet 1.0,94.359,6.184,10.43
-main split (21 easy / 9 hard),3,LEPD model,91.538,13.604,38.079
-main split (21 easy / 9 hard),4,PhishNet 1.0,93.761,6.36,9.272
-main split (21 easy / 9 hard),4,LEPD model,90.94,14.664,38.907
-SSL treated as hard (20 / 10),0,PhishNet 1.0,94.444,3.887,46.358
-SSL treated as hard (20 / 10),0,LEPD model,91.709,10.777,82.947
-SSL treated as hard (20 / 10),1,PhishNet 1.0,93.248,6.537,49.007
-SSL treated as hard (20 / 10),1,LEPD model,91.624,9.717,81.457
-SSL treated as hard (20 / 10),2,PhishNet 1.0,94.701,5.83,48.841
-SSL treated as hard (20 / 10),2,LEPD model,92.051,10.601,82.45
-SSL treated as hard (20 / 10),3,PhishNet 1.0,94.359,6.184,51.821
-SSL treated as hard (20 / 10),3,LEPD model,93.248,8.834,83.775
-SSL treated as hard (20 / 10),4,PhishNet 1.0,93.761,6.36,51.49
-SSL treated as hard (20 / 10),4,LEPD model,91.966,10.424,82.45
-backlinks and WHOIS as easy (23 / 7),0,PhishNet 1.0,94.444,3.887,8.775
-backlinks and WHOIS as easy (23 / 7),0,LEPD model,92.564,11.484,25.497
-backlinks and WHOIS as easy (23 / 7),1,PhishNet 1.0,93.248,6.537,11.258
-backlinks and WHOIS as easy (23 / 7),1,LEPD model,92.137,11.661,26.49
-backlinks and WHOIS as easy (23 / 7),2,PhishNet 1.0,94.701,5.83,7.947
-backlinks and WHOIS as easy (23 / 7),2,LEPD model,92.051,12.014,27.318
-backlinks and WHOIS as easy (23 / 7),3,PhishNet 1.0,94.359,6.184,10.099
-backlinks and WHOIS as easy (23 / 7),3,LEPD model,92.991,10.601,26.159
-backlinks and WHOIS as easy (23 / 7),4,PhishNet 1.0,93.761,6.36,8.94
-backlinks and WHOIS as easy (23 / 7),4,LEPD model,92.051,12.191,27.815
+main split (21 easy / 9 hard),0,PhishNet 1.0,94.444,4.064,10.099
+main split (21 easy / 9 hard),0,LEPD model,90.769,15.018,40.728
+main split (21 easy / 9 hard),1,PhishNet 1.0,93.504,6.184,12.086
+main split (21 easy / 9 hard),1,LEPD model,91.88,12.191,42.881
+main split (21 easy / 9 hard),2,PhishNet 1.0,94.53,6.184,8.444
+main split (21 easy / 9 hard),2,LEPD model,91.795,12.544,39.073
+main split (21 easy / 9 hard),3,PhishNet 1.0,94.359,6.007,10.43
+main split (21 easy / 9 hard),3,LEPD model,91.282,13.958,37.914
+main split (21 easy / 9 hard),4,PhishNet 1.0,93.761,6.184,9.768
+main split (21 easy / 9 hard),4,LEPD model,90.855,15.018,39.073
+SSL treated as hard (20 / 10),0,PhishNet 1.0,94.444,4.064,46.523
+SSL treated as hard (20 / 10),0,LEPD model,91.538,10.954,82.947
+SSL treated as hard (20 / 10),1,PhishNet 1.0,93.504,6.184,49.007
+SSL treated as hard (20 / 10),1,LEPD model,91.624,9.717,81.126
+SSL treated as hard (20 / 10),2,PhishNet 1.0,94.53,6.184,48.675
+SSL treated as hard (20 / 10),2,LEPD model,91.966,10.777,82.45
+SSL treated as hard (20 / 10),3,PhishNet 1.0,94.359,6.007,51.49
+SSL treated as hard (20 / 10),3,LEPD model,93.333,8.834,83.444
+SSL treated as hard (20 / 10),4,PhishNet 1.0,93.761,6.184,51.49
+SSL treated as hard (20 / 10),4,LEPD model,91.966,10.601,82.285
+backlinks and WHOIS as easy (23 / 7),0,PhishNet 1.0,94.444,4.064,8.94
+backlinks and WHOIS as easy (23 / 7),0,LEPD model,92.65,11.484,25.662
+backlinks and WHOIS as easy (23 / 7),1,PhishNet 1.0,93.504,6.184,11.424
+backlinks and WHOIS as easy (23 / 7),1,LEPD model,91.966,11.837,26.325
+backlinks and WHOIS as easy (23 / 7),2,PhishNet 1.0,94.53,6.184,7.45
+backlinks and WHOIS as easy (23 / 7),2,LEPD model,92.222,11.484,27.318
+backlinks and WHOIS as easy (23 / 7),3,PhishNet 1.0,94.359,6.007,10.099
+backlinks and WHOIS as easy (23 / 7),3,LEPD model,92.821,10.954,26.159
+backlinks and WHOIS as easy (23 / 7),4,PhishNet 1.0,93.761,6.184,8.775
+backlinks and WHOIS as easy (23 / 7),4,LEPD model,92.137,11.837,28.146

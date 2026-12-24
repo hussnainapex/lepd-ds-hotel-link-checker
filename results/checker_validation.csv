@@ -1,0 +1,8 @@
+check,value,unit
+Automated tests passed,86,tests
+Line coverage for src/lepd,94,%
+Bandit findings in src/lepd and app,0,findings
+Hotel scenarios correct,8,of 8
+"Fixed Check A cases, attack",585,of 585
+"Fixed Check A cases, normal",109,of 110
+"Fixed Check A cases, near-brand word",13,of 13

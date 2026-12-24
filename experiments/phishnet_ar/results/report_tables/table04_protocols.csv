@@ -1,6 +1,6 @@
-protocol,phishnet_accuracy_%
-P0 Paper setting,96.73
-P1 Clean rows,95.68
-P2 Attack test,94.29
-P3 Tuning test,94.675
-P4 Guard test,95.76
+protocol,sample,rows,features,split,PhishNet_accuracy_%
+P0,Original UCI,11055,24,10 x 80/20,96.71
+P1,Conflict-free UCI,5721,24,10 x 80/20,95.62
+P2,Deduplicated UCI,5849,30,10 x 80/20,94.35042735
+P3R,Conflict-free UCI,5721,30,"4,576 development / 1,145 test",95.63318777
+P4,Conflict-free UCI,5721,30,5 x 60/20/20,95.7032

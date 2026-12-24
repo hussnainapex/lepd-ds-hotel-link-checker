@@ -30,6 +30,7 @@ guard = fit_lepd_guard(X_fit, y_fit, X_cal, y_cal, SEED)
 train_s = time.perf_counter() - t0
 
 model_path = ROOT / "models" / "lepd_guard.joblib"
+model_path.parent.mkdir(exist_ok=True)
 joblib.dump(guard, model_path, compress=3)
 digest = hashlib.sha256(model_path.read_bytes()).hexdigest()
 model_path.with_suffix(".sha256").write_text(digest + "\n", encoding="utf-8")

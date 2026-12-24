@@ -3,7 +3,7 @@
 UCI, all 11,055 rows, 30 signs. 5-fold cross-validation twice with the same models:
   ordinary folds (as in PhishNet 1.0) and grouped folds, where rows with an identical feature pattern stay in the
   same fold, so no test row has an exact copy in training.
-Models: the six single classifiers of the base paper, PhishNet 1.0, and the three LEPD variants.
+Models: the six single classifiers of the base paper, PhishNet 1.0, and the four LEPD variants.
 Writes results/grouped_cv_folds.csv and results/grouped_cv_summary.csv.
 Run: python scripts/07_grouped_cv.py"""
 import sys, time
@@ -58,6 +58,7 @@ MODELS = {
     "PhishNet 1.0": lambda X, y: phishnet(SEED).fit(*bal(X, y)),
     "Hard features only": lambda X, y: Cols(phishnet(SEED).fit(*bal(X[hard], y)), hard),
     "Attack-aware training only": lambda X, y: phishnet(SEED).fit(*bal(*attack_aware(X, y, easy, rng()))),
+    "Stack by trust only": lambda X, y: TrustStack(easy, hard, SEED).fit(*bal(X, y)),
     "LEPD model": lambda X, y: TrustStack(easy, hard, SEED).fit(*bal(*attack_aware(X, y, easy, rng()))),
 }
 
@@ -67,6 +68,8 @@ for kind, folds in (("ordinary 5-fold", list(StratifiedKFold(5, shuffle=True, ra
                     ("grouped 5-fold", list(StratifiedGroupKFold(5, shuffle=True, random_state=SEED).split(X, y, groups)))):
     for name, fit in MODELS.items():
         for k, (tr, te) in enumerate(folds):
+            if kind.startswith("grouped") and set(groups[tr]).intersection(groups[te]):
+                raise ValueError("Grouped fold leakage")
             Xtr, Xte = X.iloc[tr].reset_index(drop=True), X.iloc[te].reset_index(drop=True)
             p = fit(Xtr, y[tr]).predict(Xte)
             rows.append({"cv": kind, "model": name, "fold": k, "accuracy_%": accuracy_score(y[te], p) * 100,

@@ -30,10 +30,10 @@ def test_link_tab_shows_verdict_reasons_and_actions(link, expected):
 
 
 # ---------------- Week 5: website record tab with the integrity-checked model
-MODEL = Path(__file__).resolve().parents[1] / "models" / "phishnet_guard.joblib"
+MODEL = Path(__file__).resolve().parents[1] / "models" / "lepd_guard.joblib"
 
 
-@pytest.mark.skipif(not MODEL.exists(), reason="model not trained (python scripts/train.py)")
+@pytest.mark.skipif(not MODEL.exists(), reason="model not trained (python scripts/train_lepd.py)")
 def test_record_tab_gives_a_verdict_with_the_checked_model():
     at = AppTest.from_file(APP, default_timeout=60).run()
     btn = [b for b in at.button if b.label == "Check website record"][0]

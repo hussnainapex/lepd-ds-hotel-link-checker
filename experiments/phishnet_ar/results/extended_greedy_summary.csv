@@ -1,13 +1,11 @@
-,,caught_greedy_%,caught_greedy_%
-,,mean,std
-dataset,model,,
+dataset,model,caught_greedy_%,caught_greedy_%_std
 UCI,PhishNet 1.0,0.0,0.0
-UCI,Hard features only,76.17,2.36
+UCI,Hard features only,76.16666666666667,2.362907813126306
 UCI,Stack by trust only,0.0,0.0
-UCI,Attack-aware training only,3.83,1.76
-UCI,LEPD model,22.0,4.0
-PhiUSIIL,PhishNet 1.0,2.33,1.53
-PhiUSIIL,Hard features only,96.5,2.18
-PhiUSIIL,Stack by trust only,20.5,35.51
-PhiUSIIL,Attack-aware training only,55.5,3.61
+UCI,Attack-aware training only,3.5,0.5
+UCI,LEPD model,22.166666666666668,4.010403138505321
+PhiUSIIL,PhishNet 1.0,2.3333333333333335,1.5275252316519468
+PhiUSIIL,Hard features only,96.5,2.179449471770337
+PhiUSIIL,Stack by trust only,20.5,35.50704155516198
+PhiUSIIL,Attack-aware training only,55.5,3.605551275463991
 PhiUSIIL,LEPD model,88.0,2.5

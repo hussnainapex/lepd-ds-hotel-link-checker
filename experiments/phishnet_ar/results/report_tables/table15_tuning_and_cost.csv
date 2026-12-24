@@ -1,6 +1,0 @@
-model,accuracy_%,f1_%,train_s,predict_ms_per_1000_sites,predict_ms_per_1000_sites (first Linux run)
-PhishNet (paper settings),94.675,94.837,8.401,69.862,11.64
-Tuned: most accurate,95.453,95.601,22.647,79.585,15.32
-Tuned: fastest as accurate,94.906,95.048,7.583,9.88,3.138
-"PhishNet 1.0 (P2, UCI)",94.29,,6.18,45.68,
-"LEPD model (P2, UCI)",91.51,,43.92,324.0,

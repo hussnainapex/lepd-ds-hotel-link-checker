@@ -1,0 +1,4 @@
+set,cases,correct,correct_%,CHECK FIRST,NOT ON LIST,PHISHING
+attack,585,585,100.0,135,0,450
+normal,110,109,99.091,1,109,0
+near-brand word,13,13,100.0,5,8,0

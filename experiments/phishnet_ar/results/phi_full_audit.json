@@ -1,0 +1,19 @@
+{
+  "input": 235795,
+  "excluded_conflicting": 0,
+  "duplicate_rows_removed": 38626,
+  "retained": 197169,
+  "train": 157517,
+  "test": 39652,
+  "features": 47,
+  "train_phishing": 49728,
+  "test_phishing": 12619,
+  "shared_hostnames": 0,
+  "shared_vectors": 0,
+  "grouping": "hostname or identical 47-feature input",
+  "excluded_predictors": [
+    "URLSimilarityIndex",
+    "URLCharProb",
+    "TLDLegitimateProb"
+  ]
+}

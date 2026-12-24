@@ -1,11 +1,11 @@
 cv,fold,accuracy_%,precision_%,recall_%,f1_%,missed_phishing_%
 ordinary 5-fold (as in the paper),0,96.924,95.968,97.143,96.552,2.857
-ordinary 5-fold (as in the paper),1,97.422,97.528,96.633,97.078,3.367
+ordinary 5-fold (as in the paper),1,97.377,97.428,96.633,97.029,3.367
 ordinary 5-fold (as in the paper),2,96.608,96.794,95.51,96.148,4.49
 ordinary 5-fold (as in the paper),3,96.382,95.914,95.914,95.914,4.086
-ordinary 5-fold (as in the paper),4,95.975,96.258,94.586,95.415,5.414
-grouped 5-fold (no copy of a test row in training),0,95.524,94.903,95.0,94.952,5.0
+ordinary 5-fold (as in the paper),4,96.065,96.266,94.791,95.522,5.209
+grouped 5-fold (no copy of a test row in training),0,95.298,94.422,95.0,94.71,5.0
 grouped 5-fold (no copy of a test row in training),1,95.298,95.155,94.184,94.667,5.816
 grouped 5-fold (no copy of a test row in training),2,95.29,95.238,94.07,94.65,5.93
-grouped 5-fold (no copy of a test row in training),3,93.267,91.683,93.272,92.471,6.728
+grouped 5-fold (no copy of a test row in training),3,93.312,91.692,93.374,92.525,6.626
 grouped 5-fold (no copy of a test row in training),4,94.208,91.512,95.812,93.613,4.188

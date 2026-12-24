@@ -1,7 +1,7 @@
 stage,method,accuracy_% (on decided rows for the Guard),missed_phishing_%,sent_to_check_first_%
-"1 Paper setting (all rows, 80:20)",PhishNet 1.0 rebuilt,96.73,4.22,0.0
-"2 Honest test (clean rows, 80:20)",PhishNet 1.0 rebuilt,95.68,4.75,0.0
-"3 Our refined PhishNet (clean rows, 60% fit)",over-sampling inside folds,95.56,4.94,0.0
-"4 PhishNet-Guard, alpha 5%",conformal layer,96.26,4.08,1.89
-"5 PhishNet-Guard, alpha 2%",conformal layer,97.93,1.64,8.09
-"6 PhishNet-Guard, alpha 1%",conformal layer,99.08,0.68,17.39
+"1 Paper setting (all rows, 80:20)",PhishNet 1.0 rebuilt,96.71,4.21,0.0
+"2 Honest test (clean rows, 80:20)",PhishNet 1.0 rebuilt,95.62,4.82,0.0
+"3 Our refined PhishNet (clean rows, 60% fit)",over-sampling inside folds,95.51,5.11,0.0
+"4 PhishNet-Guard, alpha 5%",conformal layer,96.23,4.13,1.82
+"5 PhishNet-Guard, alpha 2%",conformal layer,97.89,1.69,8.02
+"6 PhishNet-Guard, alpha 1%",conformal layer,99.12,0.61,18.11

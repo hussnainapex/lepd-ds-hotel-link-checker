@@ -1,0 +1,11 @@
+dataset,model,TN,FP,FN,TP
+UCI,PhishNet 1.0,5349,311,5386,654
+UCI,Hard features only,4193,1467,1701,4339
+UCI,Stack by trust only,5372,288,5634,406
+UCI,Attack-aware training only,5058,602,3771,2269
+UCI,LEPD model,4893,767,3606,2434
+PhiUSIIL,PhishNet 1.0,5740,5,3660,595
+PhiUSIIL,Hard features only,5624,121,121,4134
+PhiUSIIL,Stack by trust only,5737,8,3154,1101
+PhiUSIIL,Attack-aware training only,5697,48,1717,2538
+PhiUSIIL,LEPD model,5690,55,499,3756

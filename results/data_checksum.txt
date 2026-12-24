@@ -2,4 +2,4 @@ file: data/raw/Training Dataset.arff
 source: https://archive.ics.uci.edu/dataset/327/phishing+websites
 size_bytes: 800920
 sha256: 3bcf93b1612306537ee2737751f1bac185b2a77886ab376644c3bf0c7f7cb3e6
-checked: 2026-12-02 10:57 UTC
+checked: 2026-12-24 09:18 UTC

@@ -1,0 +1,76 @@
+dataset,seed,model,TP,FP,FN,TN
+UCI,0,PhishNet 1.0,47,23,557,543
+UCI,0,Hard features only,447,160,157,406
+UCI,0,Stack by trust only,45,26,559,540
+UCI,0,Attack-aware training only,231,65,373,501
+UCI,0,LEPD model,242,85,362,481
+UCI,1,PhishNet 1.0,58,35,546,531
+UCI,1,Hard features only,464,167,140,399
+UCI,1,Stack by trust only,36,35,568,531
+UCI,1,Attack-aware training only,224,65,380,501
+UCI,1,LEPD model,230,69,374,497
+UCI,2,PhishNet 1.0,76,35,528,531
+UCI,2,Hard features only,436,141,168,425
+UCI,2,Stack by trust only,35,25,569,541
+UCI,2,Attack-aware training only,222,62,382,504
+UCI,2,LEPD model,248,71,356,495
+UCI,3,PhishNet 1.0,73,34,531,532
+UCI,3,Hard features only,419,142,185,424
+UCI,3,Stack by trust only,41,25,563,541
+UCI,3,Attack-aware training only,228,68,376,498
+UCI,3,LEPD model,234,79,370,487
+UCI,4,PhishNet 1.0,69,35,535,531
+UCI,4,Hard features only,442,138,162,428
+UCI,4,Stack by trust only,44,33,560,533
+UCI,4,Attack-aware training only,231,68,373,498
+UCI,4,LEPD model,251,85,353,481
+UCI,5,PhishNet 1.0,66,32,538,534
+UCI,5,Hard features only,403,129,201,437
+UCI,5,Stack by trust only,39,30,565,536
+UCI,5,Attack-aware training only,219,59,385,507
+UCI,5,LEPD model,225,86,379,480
+UCI,6,PhishNet 1.0,72,28,532,538
+UCI,6,Hard features only,406,130,198,436
+UCI,6,Stack by trust only,38,23,566,543
+UCI,6,Attack-aware training only,223,45,381,521
+UCI,6,LEPD model,232,71,372,495
+UCI,7,PhishNet 1.0,69,30,535,536
+UCI,7,Hard features only,433,166,171,400
+UCI,7,Stack by trust only,41,32,563,534
+UCI,7,Attack-aware training only,243,56,361,510
+UCI,7,LEPD model,262,71,342,495
+UCI,8,PhishNet 1.0,64,28,540,538
+UCI,8,Hard features only,453,155,151,411
+UCI,8,Stack by trust only,52,29,552,537
+UCI,8,Attack-aware training only,220,53,384,513
+UCI,8,LEPD model,260,87,344,479
+UCI,9,PhishNet 1.0,60,31,544,535
+UCI,9,Hard features only,436,139,168,427
+UCI,9,Stack by trust only,35,30,569,536
+UCI,9,Attack-aware training only,228,61,376,505
+UCI,9,LEPD model,250,63,354,503
+PhiUSIIL,0,PhishNet 1.0,137,1,714,1148
+PhiUSIIL,0,Hard features only,828,21,23,1128
+PhiUSIIL,0,Stack by trust only,521,2,330,1147
+PhiUSIIL,0,Attack-aware training only,508,11,343,1138
+PhiUSIIL,0,LEPD model,755,9,96,1140
+PhiUSIIL,1,PhishNet 1.0,69,1,782,1148
+PhiUSIIL,1,Hard features only,831,17,20,1132
+PhiUSIIL,1,Stack by trust only,29,0,822,1149
+PhiUSIIL,1,Attack-aware training only,496,9,355,1140
+PhiUSIIL,1,LEPD model,727,9,124,1140
+PhiUSIIL,2,PhishNet 1.0,122,1,729,1148
+PhiUSIIL,2,Hard features only,819,23,32,1126
+PhiUSIIL,2,Stack by trust only,32,2,819,1147
+PhiUSIIL,2,Attack-aware training only,522,7,329,1142
+PhiUSIIL,2,LEPD model,764,7,87,1142
+PhiUSIIL,3,PhishNet 1.0,154,1,697,1148
+PhiUSIIL,3,Hard features only,831,27,20,1122
+PhiUSIIL,3,Stack by trust only,501,1,350,1148
+PhiUSIIL,3,Attack-aware training only,501,9,350,1140
+PhiUSIIL,3,LEPD model,770,18,81,1131
+PhiUSIIL,4,PhishNet 1.0,113,1,738,1148
+PhiUSIIL,4,Hard features only,825,33,26,1116
+PhiUSIIL,4,Stack by trust only,18,3,833,1146
+PhiUSIIL,4,Attack-aware training only,511,12,340,1137
+PhiUSIIL,4,LEPD model,740,12,111,1137

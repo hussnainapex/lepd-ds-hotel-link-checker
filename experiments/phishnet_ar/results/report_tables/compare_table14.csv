@@ -1,0 +1,7 @@
+model,alpha,legit_sent_to_check_first_%_reference,legit_shown_phishing_%_reference,phishing_shown_safe_%_reference,phishing_sent_to_check_first_%_reference,disguised_phishing_shown_safe_%_reference,disguised_phishing_sent_to_check_first_%_reference,legit_sent_to_check_first_%_run,legit_shown_phishing_%_run,phishing_shown_safe_%_run,phishing_sent_to_check_first_%_run,disguised_phishing_shown_safe_%_run,disguised_phishing_sent_to_check_first_%_run,legit_sent_to_check_first_%_delta_pp,legit_shown_phishing_%_delta_pp,phishing_shown_safe_%_delta_pp,phishing_sent_to_check_first_%_delta_pp,disguised_phishing_shown_safe_%_delta_pp,disguised_phishing_sent_to_check_first_%_delta_pp
+LEPD-Guard,0.01,27.26,0.61,0.64,30.66,37.36,60.3,27.7254,0.6138,0.6768,30.4228,36.6498,61.049,0.4654,0.0038,0.0368,-0.2372,-0.7102,0.749
+LEPD-Guard,0.02,15.7,1.66,1.56,15.7,51.47,43.35,15.343,1.5524,1.5902,16.4804,51.438,43.4178,-0.357,-0.1076,0.0302,0.7804,-0.032,0.0678
+LEPD-Guard,0.05,1.81,4.26,5.04,2.03,81.62,6.36,1.6968,4.4044,5.0424,1.9628,81.7258,6.0576,-0.1132,0.1444,0.0024,-0.0672,0.1058,-0.3024
+PhishNet-Guard,0.01,18.05,0.32,0.71,19.19,66.26,31.91,18.267,0.3252,0.643,19.0526,66.0914,32.0812,0.217,0.0052,-0.067,-0.1374,-0.1686,0.1712
+PhishNet-Guard,0.02,8.84,1.59,1.76,7.61,77.6,17.23,9.2778,1.5886,1.861,7.3774,77.1912,17.5972,0.4378,-0.0014,0.101,-0.2326,-0.4088,0.3672
+PhishNet-Guard,0.05,1.77,2.35,4.53,1.9,89.24,3.11,1.697,2.3828,4.5346,1.7598,89.306,2.9102,-0.073,0.0328,0.0046,-0.1402,0.066,-0.1998

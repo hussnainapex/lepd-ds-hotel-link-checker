@@ -1,4 +1,4 @@
 case,easy_view_phishing_score,hard_view_phishing_score,lepd_phishing_score,phishnet_phishing_score
 phishing test site,0.932,0.925,0.996,0.962
 "same site, fully disguised",0.4,0.925,0.914,0.416
-legitimate test site,0.101,0.083,0.003,0.04
+legitimate test site,0.101,0.083,0.003,0.039

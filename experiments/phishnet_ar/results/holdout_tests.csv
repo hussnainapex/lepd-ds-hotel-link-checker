@@ -1,0 +1,4 @@
+reference,candidate,difference_pp,new_correct,new_errors,mcnemar_exact_p,holm_p
+Reference,Accuracy choice,1.0480349344978102,16,4,0.01181793212890625,0.03545379638671875
+Reference,Speed choice,0.349344978165933,18,14,0.5966148958541453,1.0
+Paper subset,Boruta subset,-0.349344978165933,8,12,0.5034446716308594,1.0

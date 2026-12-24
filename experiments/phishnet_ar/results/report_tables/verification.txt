@@ -1,0 +1,40 @@
+PASS  One record per split and model
+PASS  Every score is finite
+PASS  All rates in range
+PASS  Both AUCs in range
+PASS  UCI has five models and the correct paired seeds
+PASS  PhiUSIIL has five models and the correct paired seeds
+PASS  Five models on three adaptive evaluation splits per dataset
+PASS  Complete confusion rows clean
+PASS  Held-out totals clean
+PASS  Accuracy, precision, recall, F1 and false alarms match the counts
+PASS  Complete confusion rows _disguised
+PASS  Held-out totals _disguised
+PASS  Full-disguise recall agrees with TP / positives
+PASS  All twenty seed-zero ROC curves
+PASS  Seed-zero curves match the corresponding AUC values
+PASS  All reference keys present for table10
+PASS  All guard models, levels and splits
+PASS  All reference keys present for table14
+PASS  Ordinary and grouped CV cover all models and folds
+PASS  Three feature splits, two models, five seeds
+PASS  Both views have SHAP results
+PASS  Feature assignments and reasons
+PASS  Forty completed Optuna trials
+PASS  Five complete NSGA-II generations
+PASS  Strict UCI partition sizes and membership
+PASS  Three tuning folds exclude the final test set
+PASS  Train-only Boruta and independent paper subset
+PASS  Scored rows equal reserved IDs
+PASS  All five final accuracies match raw predictions
+PASS  Three prespecified paired tests have valid adjusted probabilities
+PASS  External source held fixed for both models
+PASS  phi_partitions covers all 235795 source rows
+PASS  phi_partitions has no hostname or feature groups in common
+PASS  phi_partitions has five models and complete confusion counts
+PASS  phi_bulk_partitions covers all 235795 source rows
+PASS  phi_bulk_partitions has no hostname or feature groups in common
+PASS  phi_bulk_partitions has five models and complete confusion counts
+PASS  Original models cover every distinct PhiUSIIL vector
+PASS  Guard accuracy measured on five splits
+PASS  Five strength levels for each model and dataset

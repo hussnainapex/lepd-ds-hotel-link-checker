@@ -1,5 +1,5 @@
 meta_feature,coefficient
-easy-view log-odds (le),1.2514
-hard-view log-odds (lh),1.0915
-product (le x lh),-0.0875
-intercept,0.0375
+easy-view log-odds (le),1.2518
+hard-view log-odds (lh),1.0935
+product (le x lh),-0.0862
+intercept,0.0353

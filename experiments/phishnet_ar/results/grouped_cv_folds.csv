@@ -33,22 +33,27 @@ ordinary 5-fold,PhishNet 1.0,0,96.834,97.245,96.457,3.493
 ordinary 5-fold,PhishNet 1.0,1,97.377,96.531,97.026,1.95
 ordinary 5-fold,PhishNet 1.0,2,96.563,95.204,96.087,2.356
 ordinary 5-fold,PhishNet 1.0,3,96.517,96.221,96.073,3.247
-ordinary 5-fold,PhishNet 1.0,4,96.427,95.301,95.938,2.679
-ordinary 5-fold,Hard features only,0,74.898,74.796,72.538,25.02
-ordinary 5-fold,Hard features only,1,74.808,79.388,73.639,28.838
+ordinary 5-fold,PhishNet 1.0,4,96.382,95.403,95.893,2.841
+ordinary 5-fold,Hard features only,0,75.215,74.694,72.763,24.37
+ordinary 5-fold,Hard features only,1,74.943,79.388,73.744,28.595
 ordinary 5-fold,Hard features only,2,74.084,75.51,72.09,27.051
-ordinary 5-fold,Hard features only,3,74.898,75.894,72.807,25.893
-ordinary 5-fold,Hard features only,4,75.486,75.792,73.248,24.756
+ordinary 5-fold,Hard features only,3,74.582,77.63,73.007,27.841
+ordinary 5-fold,Hard features only,4,75.441,75.587,73.159,24.675
 ordinary 5-fold,Attack-aware training only,0,96.291,97.857,95.9,4.955
 ordinary 5-fold,Attack-aware training only,1,96.291,96.837,95.859,4.143
 ordinary 5-fold,Attack-aware training only,2,95.613,95.918,95.094,4.63
 ordinary 5-fold,Attack-aware training only,3,95.794,96.936,95.329,5.114
 ordinary 5-fold,Attack-aware training only,4,95.251,95.914,94.705,5.276
-ordinary 5-fold,LEPD model,0,93.08,96.633,92.526,9.748
-ordinary 5-fold,LEPD model,1,93.578,96.837,93.039,9.017
+ordinary 5-fold,Stack by trust only,0,95.432,94.184,94.813,3.574
+ordinary 5-fold,Stack by trust only,1,96.517,95.408,96.045,2.6
+ordinary 5-fold,Stack by trust only,2,95.251,94.286,94.624,3.981
+ordinary 5-fold,Stack by trust only,3,95.658,94.484,95.067,3.409
+ordinary 5-fold,Stack by trust only,4,95.477,94.076,94.851,3.409
+ordinary 5-fold,LEPD model,0,93.035,96.531,92.473,9.748
+ordinary 5-fold,LEPD model,1,93.487,96.837,92.948,9.18
 ordinary 5-fold,LEPD model,2,92.718,96.429,92.15,10.236
-ordinary 5-fold,LEPD model,3,91.361,95.812,90.76,12.175
-ordinary 5-fold,LEPD model,4,92.356,95.301,91.695,9.984
+ordinary 5-fold,LEPD model,3,91.271,95.71,90.663,12.256
+ordinary 5-fold,LEPD model,4,92.356,95.199,91.687,9.903
 grouped 5-fold,Gradient boosting,0,95.524,95.714,94.987,4.627
 grouped 5-fold,Gradient boosting,1,94.801,94.286,94.142,4.789
 grouped 5-fold,Gradient boosting,2,94.701,92.536,93.928,3.577
@@ -84,18 +89,23 @@ grouped 5-fold,PhishNet 1.0,1,95.027,94.388,94.388,4.464
 grouped 5-fold,PhishNet 1.0,2,94.52,93.558,93.798,4.715
 grouped 5-fold,PhishNet 1.0,3,93.719,93.578,92.962,6.169
 grouped 5-fold,PhishNet 1.0,4,94.434,96.118,93.865,6.905
-grouped 5-fold,Hard features only,0,73.327,73.469,70.936,26.786
+grouped 5-fold,Hard features only,0,73.734,73.878,71.365,26.38
 grouped 5-fold,Hard features only,1,71.293,75.612,70.005,32.143
-grouped 5-fold,Hard features only,2,71.92,76.278,70.644,31.545
-grouped 5-fold,Hard features only,3,72.933,69.623,69.517,24.432
-grouped 5-fold,Hard features only,4,71.81,70.889,69.02,27.457
+grouped 5-fold,Hard features only,2,71.966,74.642,70.226,30.163
+grouped 5-fold,Hard features only,3,72.797,69.623,69.411,24.675
+grouped 5-fold,Hard features only,4,71.719,71.399,69.105,28.026
 grouped 5-fold,Attack-aware training only,0,94.033,96.531,93.478,7.955
 grouped 5-fold,Attack-aware training only,1,91.863,96.327,91.296,11.688
 grouped 5-fold,Attack-aware training only,2,92.98,94.888,92.292,8.537
 grouped 5-fold,Attack-aware training only,3,91.55,94.088,90.802,10.471
 grouped 5-fold,Attack-aware training only,4,91.9,96.629,91.357,11.86
-grouped 5-fold,LEPD model,0,92.224,97.143,91.715,11.688
-grouped 5-fold,LEPD model,1,89.647,96.122,89.162,15.503
+grouped 5-fold,Stack by trust only,0,95.389,94.286,94.769,3.734
+grouped 5-fold,Stack by trust only,1,93.807,94.082,93.084,6.412
+grouped 5-fold,Stack by trust only,2,94.746,92.945,94.002,3.821
+grouped 5-fold,Stack by trust only,3,93.357,92.049,92.473,5.601
+grouped 5-fold,Stack by trust only,4,94.615,93.871,93.919,4.793
+grouped 5-fold,LEPD model,0,92.269,97.041,91.751,11.526
+grouped 5-fold,LEPD model,1,89.241,96.122,88.784,16.234
 grouped 5-fold,LEPD model,2,91.576,95.501,90.944,11.545
-grouped 5-fold,LEPD model,3,90.962,95.107,90.319,12.338
-grouped 5-fold,LEPD model,4,90.226,96.425,89.734,14.703
+grouped 5-fold,LEPD model,3,91.053,95.311,90.426,12.338
+grouped 5-fold,LEPD model,4,90.181,96.425,89.691,14.785

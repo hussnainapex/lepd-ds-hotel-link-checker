@@ -19,7 +19,7 @@ def phishnet(seed=0, gb_n=100, gb_lr=0.1, gb_depth=3, knn_k=5, dt_depth=None, C=
         est.append(("knn", KNeighborsClassifier(n_neighbors=knn_k)))
     est.append(("dt", DecisionTreeClassifier(max_depth=dt_depth, random_state=seed)))
     stack = StackingClassifier(estimators=est, cv=cv,
-                               final_estimator=LogisticRegression(C=C, solver="saga", max_iter=5000))
+                               final_estimator=LogisticRegression(C=C, solver="saga", random_state=seed, max_iter=5000))
     return make_pipeline(MinMaxScaler(), stack)
 
 

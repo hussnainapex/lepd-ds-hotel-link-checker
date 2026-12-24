@@ -5,6 +5,7 @@ The files are not stored in git. This script puts them where the code expects th
   experiments/phishnet_ar/data/Training Dataset.arff              the same file (LEPD experiments)
   experiments/phishnet_ar/data/PhiUSIIL_Phishing_URL_Dataset.csv  UCI dataset 967 (LEPD experiments)
   experiments/phishnet_ar/data/kaggle_phishing.csv                the Kaggle copy PhishNet 1.0 used (01_fair_testing.py)
+  experiments/phishnet_ar/data/PhishingData.arff                 UCI 379 transfer test
 Each file is checked against the SHA-256 of the copy used for the report. A broken or changed download stops the
 run here, with a clear message, instead of failing half-way through an experiment.
 Two files need one small change to become that copy: the UCI PhiUSIIL file has an extra first column, FILENAME
@@ -22,6 +23,11 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 FILES = {
+    "PhishingData.arff": {
+        "url": "https://archive.ics.uci.edu/static/public/379/website+phishing.zip",
+        "sha256": "ec1c4594cb152e99bd0820855b19eff78a367d623ac5e7f419e6ba3c47dd2432",
+        "to": [ROOT / "experiments" / "phishnet_ar" / "data"],
+    },
     "Training Dataset.arff": {
         "url": "https://archive.ics.uci.edu/static/public/327/phishing+websites.zip",
         "sha256": "3bcf93b1612306537ee2737751f1bac185b2a77886ab376644c3bf0c7f7cb3e6",

@@ -18,8 +18,8 @@ from lepd.verdict import combine  # noqa: E402
 
 SETTINGS = json.loads((ROOT / "config" / "settings.json").read_text(encoding="utf-8"))
 LOG = ROOT / SETTINGS["report_log_path"]
-MODEL = ROOT / "models" / "phishnet_guard.joblib"
-RECORDS = ROOT / "results" / "demo_test_records.csv"
+MODEL = ROOT / "models" / "lepd_guard.joblib"
+RECORDS = ROOT / "results" / "lepd_test_records.csv"
 COLOURS = {"SAFE": "#1e7b34", "CHECK FIRST": "#b26a00", "PHISHING": "#b00020"}
 
 st.set_page_config(page_title="Hotel Link Checker", page_icon="🔒", layout="centered")
@@ -27,9 +27,9 @@ st.set_page_config(page_title="Hotel Link Checker", page_icon="🔒", layout="ce
 
 @st.cache_resource
 def get_guard():
-    """Week 5: the model is loaded only if its SHA-256 matches the value saved by scripts/train.py."""
+    """The model is loaded only if its SHA-256 matches the value saved by scripts/train_lepd.py."""
     if not MODEL.exists():
-        return None, "Model not trained yet. Run: python scripts/train.py"
+        return None, "Model not trained yet. Run: python scripts/train_lepd.py"
     try:
         return load_checked(MODEL), ""
     except ModelIntegrityError as e:
@@ -72,7 +72,7 @@ def show(verdict, link_text: str, risk_name: str, role: str, key: str):
 
 
 st.title("🔒 Hotel Link Checker")
-st.caption("Paste a link from an email or message. You get SAFE, CHECK FIRST or PHISHING, the reasons and what to do.")
+st.caption("A pasted address is checked as text only. The LEPD model scores separate held-out records. No web page is opened.")
 
 with st.sidebar:
     st.header("Settings")
@@ -80,7 +80,7 @@ with st.sidebar:
     risk_name = SETTINGS["default_risk_level"]
     alpha = SETTINGS["risk_levels"][risk_name]
     st.write(f"Caution level: **{risk_name}** (set by the manager)")
-    st.caption(f"Website check risk level α = {alpha:.0%}: on average at most about {alpha:.0%} of phishing websites shown as SAFE.")
+    st.caption(f"Calibration level α = {alpha:.0%}. This target depends on future sites resembling calibration data. A disguised site can still be missed.")
     role = st.selectbox("Your role", ["front desk", "reservations", "accounts", "manager"])
     with st.expander("Hotel trusted list"):
         for d, n in load_trusted().items():
@@ -99,14 +99,14 @@ with tab_link:
 with tab_record:
     (guard, problem), recs = get_guard(), get_records()
     if guard is None or recs is None:
-        st.warning(problem or "Test records missing. Run: python scripts/train.py")
+        st.warning(problem or "Test records missing. Run: python scripts/train_lepd.py")
     else:
         st.write("Websites from the held-out test set (never used for training). Each record has the 30 warning signs.")
         rid = st.number_input("Record number", min_value=0, max_value=len(recs) - 1, value=0, step=1)
         rec = recs.iloc[int(rid)]
         if st.button("Check website record"):
             labels, p = guard.verdicts(rec[FEATURES].to_frame().T.astype(int), alpha)
-            st.session_state["rec_result"] = (int(rid), alpha, combine(guard_label=labels[0], record=rec[FEATURES].to_dict(), p_phish=float(p[0])))
+            st.session_state["rec_result"] = (int(rid), alpha, combine(guard_label=labels[0], record=rec[FEATURES].to_dict(), p_phish=float(p[0]), check_b_name="Check B (LEPD-Guard)"))
         if "rec_result" in st.session_state:
             rid_done, alpha_done, v = st.session_state["rec_result"]
             st.caption(f"Checked at risk level α = {alpha_done:.0%}.")

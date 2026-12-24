@@ -1,0 +1,564 @@
+{
+  "mode": "full",
+  "environment": {
+    "python": "3.13.5",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "source": "f05e1d0 + revised validation",
+    "packages": {
+      "Boruta": "0.4.3",
+      "numpy": "2.5.5",
+      "pandas": "3.1.2",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "imbalanced-learn": "0.14.2",
+      "shap": "0.54.1",
+      "matplotlib": "3.11.2",
+      "optuna": "5.1.0",
+      "streamlit": "1.68.0",
+      "pytest": "9.2.0",
+      "pytest-cov": "7.1.0",
+      "bandit": "1.9.4",
+      "joblib": "1.6.0"
+    }
+  },
+  "source_fingerprint": "11603b74399d19de6d792105b4585e86698434261bb3df0abfa71f3d1c3b36e6",
+  "checkpoints": [
+    {
+      "step": "datasets",
+      "command": [
+        "scripts/get_data.py"
+      ],
+      "source": "11603b74399d19de6d792105b4585e86698434261bb3df0abfa71f3d1c3b36e6",
+      "files": {},
+      "checked_utc": "2026-12-24T13:18:50.590377+00:00"
+    },
+    {
+      "step": "profile",
+      "command": [
+        "scripts/profile_data.py"
+      ],
+      "source": "11603b74399d19de6d792105b4585e86698434261bb3df0abfa71f3d1c3b36e6",
+      "files": {
+        "results/week1_data_profile.csv": "02808256803a62d557b0ae4ac4721de479eec360af30ea2f3d25e5eb67f6aded",
+        "results/week1_duplicate_leakage.csv": "8a57eb491857c93afcf8ad42f3ab6f24a9e171c03bdcff93542e91942839f51a",
+        "results/week1_feature_values.csv": "0ba352486746e11a10119f3be7115e90112c5e703aa44587e7ae1da195d8a802",
+        "results/data_checksum.txt": "8f2ece8d2ea02d653bfd4212e03ea6f1b2141d9ae66cdd55361c72ff0543c2da"
+      },
+      "checked_utc": "2026-12-24T13:16:50.826070+00:00"
+    },
+    {
+      "step": "train_lepd",
+      "command": [
+        "scripts/train_lepd.py"
+      ],
+      "source": "11603b74399d19de6d792105b4585e86698434261bb3df0abfa71f3d1c3b36e6",
+      "files": {
+        "models/lepd_guard.joblib": "79fc2f0df6607e53b378091dbf496f8ef5e23db811a1e3dedfebbef439419880",
+        "models/lepd_guard.sha256": "1fc823cd7add9025ba0715b1cba4383e168905fe7d59f050966b9c23b24b9857",
+        "results/lepd_test_records.csv": "2b1456ea2bb49c047e18c53c7aa89f527493215ef2fc2ce39d55c15acf0c32e6",
+        "results/lepd_test_records_disguised.csv": "02c04d7f1b4eac632f8179c12b65474296ff68302f2558d88bff29e90e889b72",
+        "results/week6_lepd_guard_seed0.csv": "96db518189bf0ecb424fb6a0af9174e1c004d36a1fe0fd0c165194c62f1286f3"
+      },
+      "checked_utc": "2026-12-24T13:17:20.124035+00:00"
+    },
+    {
+      "step": "scenarios",
+      "command": [
+        "scripts/run_scenarios.py"
+      ],
+      "source": "11603b74399d19de6d792105b4585e86698434261bb3df0abfa71f3d1c3b36e6",
+      "files": {
+        "results/week3_hotel_scenarios.csv": "3de1364b3654923c06dd99f097dc8848ef004367417789cf35ae2bec04f10f67"
+      },
+      "checked_utc": "2026-12-24T13:17:20.740688+00:00"
+    },
+    {
+      "step": "link_validation",
+      "command": [
+        "scripts/link_validation.py"
+      ],
+      "source": "11603b74399d19de6d792105b4585e86698434261bb3df0abfa71f3d1c3b36e6",
+      "files": {
+        "results/link_validation.csv": "71271b055bfcdfc49b48aca4dff350fdc99f4135ea14ef795a84f4c8725439cb"
+      },
+      "checked_utc": "2026-12-24T13:17:21.928483+00:00"
+    },
+    {
+      "step": "case",
+      "command": [
+        "scripts/check_site.py",
+        "--record",
+        "15"
+      ],
+      "source": "11603b74399d19de6d792105b4585e86698434261bb3df0abfa71f3d1c3b36e6",
+      "files": {},
+      "checked_utc": "2026-12-24T13:18:52.737916+00:00"
+    },
+    {
+      "step": "case_disguised",
+      "command": [
+        "scripts/check_site.py",
+        "--link",
+        "https://www.booking.com/hotel/partner-login",
+        "--record",
+        "15",
+        "--disguised"
+      ],
+      "source": "11603b74399d19de6d792105b4585e86698434261bb3df0abfa71f3d1c3b36e6",
+      "files": {},
+      "checked_utc": "2026-12-24T13:18:54.658760+00:00"
+    },
+    {
+      "step": "tests",
+      "command": [
+        "-m",
+        "pytest",
+        "-q",
+        "--cov=src/lepd",
+        "--cov-report=term-missing",
+        "--junitxml=results/tests.xml"
+      ],
+      "source": "11603b74399d19de6d792105b4585e86698434261bb3df0abfa71f3d1c3b36e6",
+      "files": {
+        "results/tests.xml": "9e58bc93745e93cd3ee4ee22b3ec4b1bf5c4bc201729c77323448a2ebad7652e"
+      },
+      "checked_utc": "2026-12-24T13:17:51.789301+00:00"
+    },
+    {
+      "step": "scan",
+      "command": [
+        "-m",
+        "bandit",
+        "-q",
+        "-r",
+        "src/lepd",
+        "app",
+        "-f",
+        "json",
+        "-o",
+        "results/bandit.json"
+      ],
+      "source": "11603b74399d19de6d792105b4585e86698434261bb3df0abfa71f3d1c3b36e6",
+      "files": {
+        "results/bandit.json": "f346ce6de102e5438da27ab3539f4a6c1e26b54db25c3199bbb9bea23bb1c268"
+      },
+      "checked_utc": "2026-12-24T13:17:52.119232+00:00"
+    },
+    {
+      "step": "validation",
+      "command": [
+        "scripts/test_evidence.py"
+      ],
+      "source": "11603b74399d19de6d792105b4585e86698434261bb3df0abfa71f3d1c3b36e6",
+      "files": {
+        "results/checker_validation.csv": "304639a6cbe28330d257ef9b543f2789ea5be56084dceebb1bea426b00a8d3a2"
+      },
+      "checked_utc": "2026-12-24T13:18:55.190766+00:00"
+    },
+    {
+      "step": "speed",
+      "command": [
+        "scripts/measure_speed.py",
+        "lepd"
+      ],
+      "source": "11603b74399d19de6d792105b4585e86698434261bb3df0abfa71f3d1c3b36e6",
+      "files": {
+        "results/lepd_speed.csv": "f07237f4b76cc577cb70155ccfc0477407da5e60b7ea0700801285eb7c3da485"
+      },
+      "checked_utc": "2026-12-24T13:18:06.002165+00:00"
+    },
+    {
+      "step": "audit",
+      "command": [
+        "experiments/phishnet_ar/scripts/01_fair_testing.py"
+      ],
+      "source": "11603b74399d19de6d792105b4585e86698434261bb3df0abfa71f3d1c3b36e6",
+      "files": {
+        "experiments/phishnet_ar/results/fair_testing.csv": "11751f14820401787a16e4015c598453b3bf141538ba62b255b78c54e4de2b1f",
+        "experiments/phishnet_ar/results/feature_schema.csv": "623c72c67d28e95491984fe5ec700021f6c453183375e350579305e7e6b8d167"
+      },
+      "checked_utc": "2026-12-24T13:18:36.534781+00:00"
+    },
+    {
+      "step": "export_data",
+      "command": [
+        "scripts/export_clean.py"
+      ],
+      "source": "11603b74399d19de6d792105b4585e86698434261bb3df0abfa71f3d1c3b36e6",
+      "files": {
+        "clean_data/uci_dedup.csv.gz": "2b2c1d6154e2e0615432d1663f1567f4814518db01ce4342cdff13b474ceb9f8",
+        "clean_data/uci_clean.csv.gz": "255e81b77414493ebe8c70669761065ffb774cc1aec240080c0a2f715afd7f4c",
+        "clean_data/phi_features.csv.gz": "3c4046033781e6e1860a6ba4f735927c803021473ea71be55fe617c436f51e4a"
+      },
+      "checked_utc": "2026-12-24T13:18:41.457022+00:00"
+    },
+    {
+      "step": "eval5",
+      "command": [
+        "scripts/evaluate.py",
+        "week5"
+      ],
+      "source": "11603b74399d19de6d792105b4585e86698434261bb3df0abfa71f3d1c3b36e6",
+      "files": {
+        "results/week5_guard_10splits.csv": "9954e91d6a60e059ed615d5c6eddd400786b8d6c0f5bb584433f9b6d6c7b8fee",
+        "results/week5_guard_summary.csv": "d5cf851fbc1f91926cea37eaa49d2fe4f0f135732c08e5971b6a126ca22769e0"
+      },
+      "checked_utc": "2026-12-24T13:18:33.353256+00:00"
+    },
+    {
+      "step": "paper",
+      "command": [
+        "scripts/base_paper_comparison.py"
+      ],
+      "source": "11603b74399d19de6d792105b4585e86698434261bb3df0abfa71f3d1c3b36e6",
+      "files": {
+        "results/week5_base_paper_summary.csv": "e9e269376c93bb478885e04ae0c2fe4d33326c9f4b7860d8f7b30fa3f5137848",
+        "results/week5_base_paper_cv_summary.csv": "5931083c67b83869dc83616d5c6028227f77b2f92e8facd5d91422aa16042d90",
+        "results/week5_base_paper_runs.csv": "6131bca96c6ff4fae0de1150ff0b7339ac191e2d45c1442d957a4ddbfc9bd7c2",
+        "results/week5_base_paper_cv_folds.csv": "6717a927613691aa28e930846c12935cfe2080c8fa8045788000f3528eb48cb5",
+        "results/week5_base_paper_index_check.csv": "73d64715d8504139b110f870fb2f8931037db3a62bbb118aa501eb6c0fe3be6e",
+        "results/week5_base_paper_label_check.csv": "db45fae4f052fbd45ff6058f2ebd060824d0b0764472a243d6d7d1312ce21fb9",
+        "results/week5_base_paper_to_guard.csv": "3a0762675e4aa7bc0b073b2fbe0e5c54e34e930fa70f2a11277165a2846b8961"
+      },
+      "checked_utc": "2026-12-24T13:18:33.356305+00:00"
+    },
+    {
+      "step": "lepdguard",
+      "command": [
+        "scripts/lepd_guard_eval.py"
+      ],
+      "source": "11603b74399d19de6d792105b4585e86698434261bb3df0abfa71f3d1c3b36e6",
+      "files": {
+        "results/week6_lepd_guard_5splits.csv": "0a2d56a5546cdd997335b3dc7d7174a49e835e0af7d472b8a82e758e814122bc",
+        "results/week6_lepd_guard_summary.csv": "747d69b3a79c17519364fbd118fa745a80c87f073e23efcb12061dc54d3de944"
+      },
+      "checked_utc": "2026-12-24T13:18:33.357103+00:00"
+    },
+    {
+      "step": "checkfirst",
+      "command": [
+        "scripts/check_first_workload.py"
+      ],
+      "source": "11603b74399d19de6d792105b4585e86698434261bb3df0abfa71f3d1c3b36e6",
+      "files": {
+        "results/week7_check_first_workload_5splits.csv": "6c7c9fa3f3ee22e92758183e970de20cfba6450c4a1a0764a2049446a7371bb7",
+        "results/week7_check_first_workload_summary.csv": "2afcc1a64ae794762a82e95f88981e47e105a4a016d1c934ba350f7234fe2605"
+      },
+      "checked_utc": "2026-12-24T13:18:33.358887+00:00"
+    },
+    {
+      "step": "extended",
+      "command": [
+        "experiments/phishnet_ar/scripts/06_extended_eval.py",
+        "10",
+        "5",
+        "10000",
+        "4"
+      ],
+      "source": "11603b74399d19de6d792105b4585e86698434261bb3df0abfa71f3d1c3b36e6",
+      "files": {
+        "experiments/phishnet_ar/results/extended_splits.csv": "a3e5c22f36f10ddb63cdd480b00d7880f5b585e0c52674f60ca1fad54bd029a7",
+        "experiments/phishnet_ar/results/extended_summary.csv": "ab5d92a7d0c680eba318f26de9950d3f430368f6449fdd530c6b4b1e31dae830",
+        "experiments/phishnet_ar/results/extended_roc_seed0.csv": "f0e22a7d0b654223c572957ab96ace557f8f0081193df13a437460e55b468870",
+        "experiments/phishnet_ar/results/extended_strength_splits.csv": "4619dff853466e1a3e91fae5f85a5159f57e6486a99688815a753a8f929fe4e4",
+        "experiments/phishnet_ar/results/extended_strength_summary.csv": "5d2870a458a11fe5644c84168844cbaee484b80c62e49347677d71d1de8bfd25",
+        "experiments/phishnet_ar/results/extended_greedy_splits.csv": "8aba76966736471676bf7acb5c021784adc0176d9547f360282848a50cf6e60e",
+        "experiments/phishnet_ar/results/extended_greedy_summary.csv": "9f407f0977069e4af835d91daa30fad44bcdf5911eb0f1207fc579cefa5daa64",
+        "experiments/phishnet_ar/results/extended_confusion_splits.csv": "cc71443e32bf40c63c349cda107fcd4e734f345af29c594953552287f568c8cd",
+        "experiments/phishnet_ar/results/extended_confusion_total.csv": "cc86e57202283708b99666ed668c46bc5ed64b0d5174ec58ea4e4677eef46dd9",
+        "experiments/phishnet_ar/results/extended_confusion_disguised_splits.csv": "78ac48971cb20d7aaa546a636b27dcaf073bae0cb7e8b9a2655afc808c5501ec",
+        "experiments/phishnet_ar/results/extended_confusion_disguised_total.csv": "71aeccc8fce418a403e5803d6840f74d2ef8660c99201ad41e63465e10d89eba"
+      },
+      "checked_utc": "2026-12-24T13:18:33.363942+00:00"
+    },
+    {
+      "step": "grouped",
+      "command": [
+        "experiments/phishnet_ar/scripts/07_grouped_cv.py"
+      ],
+      "source": "11603b74399d19de6d792105b4585e86698434261bb3df0abfa71f3d1c3b36e6",
+      "files": {
+        "experiments/phishnet_ar/results/grouped_cv_folds.csv": "cc80eed9c7d1394328628581306511fe2cb10828e01f1263c5bebff4a8e5e511",
+        "experiments/phishnet_ar/results/grouped_cv_summary.csv": "9ad4d85d31a4d4a49b1addc4a37edd812ac6247980d5038695276fa563231050"
+      },
+      "checked_utc": "2026-12-24T13:18:33.365691+00:00"
+    },
+    {
+      "step": "selector",
+      "command": [
+        "experiments/phishnet_ar/scripts/11_select.py"
+      ],
+      "source": "11603b74399d19de6d792105b4585e86698434261bb3df0abfa71f3d1c3b36e6",
+      "files": {
+        "experiments/phishnet_ar/results/boruta_features.csv": "6a6205658dbd40d283bd428c12058b33de6e7f1b85cd94fac1f935d3f51a87a9"
+      },
+      "checked_utc": "2026-12-24T13:18:49.491548+00:00"
+    },
+    {
+      "step": "tuning",
+      "command": [
+        "experiments/phishnet_ar/scripts/03_tuning.py",
+        "4"
+      ],
+      "source": "11603b74399d19de6d792105b4585e86698434261bb3df0abfa71f3d1c3b36e6",
+      "files": {
+        "experiments/phishnet_ar/results/tuning_trials.csv": "7ac62c1bbde8fa72beffb7cf2c28d1d35f2b92078205f7a642d129340f60dd8b",
+        "experiments/phishnet_ar/results/tuning_pareto.csv": "482e73f22b1a0e735a4e19693906a4a55fcf2afc8d63299300fa6cb7bea6da80",
+        "experiments/phishnet_ar/results/tuned_params.json": "1ce5de742d6c7fcc51cdb280956394d8f9e43ffe3961c895b79ee8c7549cea30",
+        "experiments/phishnet_ar/results/strict_partitions.csv": "7070c91abc9be7d7cd00499e48de1c6a5436066deab5e5e20ffe888373014ec9"
+      },
+      "checked_utc": "2026-12-24T13:18:49.493661+00:00"
+    },
+    {
+      "step": "holdout",
+      "command": [
+        "experiments/phishnet_ar/scripts/15_holdout.py"
+      ],
+      "source": "11603b74399d19de6d792105b4585e86698434261bb3df0abfa71f3d1c3b36e6",
+      "files": {
+        "experiments/phishnet_ar/results/tuning_summary.csv": "ec09c8186b6e71712c829236c63e58a57822fca8625b88075fd7d05d2ab05fc3",
+        "experiments/phishnet_ar/results/holdout_tests.csv": "f0048db03a18842111badec4040aea13bd2efcc331a4fe36f345cff465a13985",
+        "experiments/phishnet_ar/results/holdout_predictions.csv": "031855252ea06e60b5237ab2e312c3610f89a3b4413b079637fb321bcdc15cf9"
+      },
+      "checked_utc": "2026-12-24T13:18:49.495061+00:00"
+    },
+    {
+      "step": "transfer",
+      "command": [
+        "experiments/phishnet_ar/scripts/14_transfer.py"
+      ],
+      "source": "11603b74399d19de6d792105b4585e86698434261bb3df0abfa71f3d1c3b36e6",
+      "files": {
+        "experiments/phishnet_ar/results/transfer_feature_means.csv": "0e3d0ba8b3008ba4edab62d4c1576644a8ed4aee81864978d59d7d9ebe1aee6d",
+        "experiments/phishnet_ar/results/transfer_metrics.csv": "81582c13c1fc82c1bb577f467b3ae7716822161f4ce9ae5bf29d48216f572d4e"
+      },
+      "checked_utc": "2026-12-24T13:18:49.495830+00:00"
+    },
+    {
+      "step": "scale",
+      "command": [
+        "experiments/phishnet_ar/scripts/12_scale.py"
+      ],
+      "source": "11603b74399d19de6d792105b4585e86698434261bb3df0abfa71f3d1c3b36e6",
+      "files": {
+        "experiments/phishnet_ar/results/phi_full_audit.json": "a2aaa4a9d79bc3b72b16d4652235a69eeb9c612b9475139a7b57f0b8699daef6",
+        "experiments/phishnet_ar/results/phi_full_models.csv": "f6e90486e711f13a54cb7253888d115b16a7f82d83bc1324fd43cbffa4af597a",
+        "experiments/phishnet_ar/results/phi_partitions.csv.gz": "2eec5ab8604feb10e3eeb7f61c1ee11998f03b8f036a99608a5db060830102b5"
+      },
+      "checked_utc": "2026-12-24T13:18:49.500574+00:00"
+    },
+    {
+      "step": "bulk",
+      "command": [
+        "experiments/phishnet_ar/scripts/13_bulk.py",
+        "2"
+      ],
+      "source": "11603b74399d19de6d792105b4585e86698434261bb3df0abfa71f3d1c3b36e6",
+      "files": {
+        "experiments/phishnet_ar/results/phi_bulk_models.csv": "c96ec980a7f67035d5ed7ec979b9f1621a46f3fb93e733a6746e3760e4684f5c",
+        "experiments/phishnet_ar/results/phi_bulk_partitions.csv.gz": "0895cd7c88c477702e00a01358bd5ee97a6ac96db1f6160aeffdddb7e8e8e00f"
+      },
+      "checked_utc": "2026-12-24T13:18:49.508992+00:00"
+    },
+    {
+      "step": "explain",
+      "command": [
+        "experiments/phishnet_ar/scripts/08_split_sensitivity_shap.py"
+      ],
+      "source": "11603b74399d19de6d792105b4585e86698434261bb3df0abfa71f3d1c3b36e6",
+      "files": {
+        "experiments/phishnet_ar/results/split_sensitivity_splits.csv": "1429365cd17fbf6128d0da1151f398f254aa6e2dca24f753725f8987e888d6a8",
+        "experiments/phishnet_ar/results/split_sensitivity_summary.csv": "de04149fb6ecf1274a65110dbb0e1200556fb23ee83d1691702e43b352c40e85",
+        "experiments/phishnet_ar/results/shap_easy_view.csv": "4979a4e30eeda1cf28bc83e92465bd2b161fcc6eb5cc3d8c8129d94355267f2f",
+        "experiments/phishnet_ar/results/shap_hard_view.csv": "d7f9d3c5cef5823913a991c31fb9c5c270a72c0c0242362e257dee7417468557",
+        "experiments/phishnet_ar/results/meta_coefficients.csv": "6c456a52539cbf9f2c42e9e23c6a0225c84ea4a2ad152ebc8d5bc59c5288dd1d",
+        "experiments/phishnet_ar/results/worked_cases.csv": "744ce37a661a4cf4fe4e203f312aae99dcd3a33b65fa6a0b72cc37545bfb46b3"
+      },
+      "checked_utc": "2026-12-24T13:18:33.368844+00:00"
+    },
+    {
+      "step": "meta",
+      "command": [
+        "experiments/phishnet_ar/scripts/meta_shap.py"
+      ],
+      "source": "11603b74399d19de6d792105b4585e86698434261bb3df0abfa71f3d1c3b36e6",
+      "files": {
+        "experiments/phishnet_ar/results/shap_meta.csv": "b9740ec19036f67650e826461b775a41c14fe0caddacf6b03368c1a4f9d2939f"
+      },
+      "checked_utc": "2026-12-24T13:18:33.369617+00:00"
+    },
+    {
+      "step": "tables",
+      "command": [
+        "experiments/phishnet_ar/scripts/10_report_tables.py"
+      ],
+      "source": "11603b74399d19de6d792105b4585e86698434261bb3df0abfa71f3d1c3b36e6",
+      "files": {
+        "experiments/phishnet_ar/results/report_tables/table04_protocols.csv": "598280112e2dd063e2379272ad0b4852b0dc932a7c8e46d9f4d333bc55566928",
+        "experiments/phishnet_ar/results/report_tables/table07_paper.csv": "169fea0dd456c396546414998df56102bc87476873f0408ad6d0b55ea58d4630",
+        "experiments/phishnet_ar/results/report_tables/table08_grouped.csv": "9ad4d85d31a4d4a49b1addc4a37edd812ac6247980d5038695276fa563231050",
+        "experiments/phishnet_ar/results/report_tables/table09_B1_metrics.csv": "e6c5ff54b0fb19800500c8c120ef128586822381d1cc2dda863499bee211dd7c",
+        "experiments/phishnet_ar/results/report_tables/table10_matched.csv": "8a12aebdc12c1c62a7ff46bed8633c732d48fea4aeff0e37bb1a636096638a41",
+        "experiments/phishnet_ar/results/report_tables/table11_ablation.csv": "1d9864277699e1bcc1427fbfa48004d05e4c81d97eaa31679d06aba07dd3cd0d",
+        "experiments/phishnet_ar/results/report_tables/table12_sensitivity.csv": "395f73b36cb036cdf89eca53a391654b4d92958c92c361ed74205833aada5807",
+        "experiments/phishnet_ar/results/report_tables/table13_unseen.csv": "fbe08788119419699256e1ade84ab886d913beeafc4650bd086a483f9c3444b9",
+        "experiments/phishnet_ar/results/report_tables/table14_guards.csv": "941c45a8a89e2cc642e7f2b1ed89870282ef38e7374347a23d6feaedeab7f818",
+        "experiments/phishnet_ar/results/report_tables/table15_cost.csv": "eb17aa00c46b58b48ab0cf1d6685ee0011494fa87f4271c5f65083df42fdee7b",
+        "experiments/phishnet_ar/results/report_tables/table15_tuning.csv": "da09c33b3b75e1f0e9f1659c2a5fd7b19aa2a52c8895f5c30ff03b77fc6485bc",
+        "experiments/phishnet_ar/results/report_tables/tableB1_disguised.csv": "51ee6a2b402d9a0561f0944a5a32b63e677609e46cf2406519b2b27b466aa3fe",
+        "experiments/phishnet_ar/results/report_tables/tableB2_corrected_tests.csv": "7a98b3a425328164fb040c201417b1d91162a5653cc995c73cf33135f804b06d",
+        "experiments/phishnet_ar/results/report_tables/figureB1_counts_clean.csv": "76de04d590bcecf03e976fb06219487de24f0c16c2378753bd2c79ee7eea2bcb",
+        "experiments/phishnet_ar/results/report_tables/figureB1_counts_disguised.csv": "00015e00f39cdc8df10945f941cbb8733df511ab77499a8fa1efdac60dbef882",
+        "experiments/phishnet_ar/results/report_tables/compare_table10.csv": "b4a3f7c02b71be3f2c1529c494d33a26a3d9fe394f082d3c8aeb5d2b1ac1acf7",
+        "experiments/phishnet_ar/results/report_tables/compare_table14.csv": "de3c6bf05fe1d0682ba4823d9e7dbcab4b021778ad76b1849a232718dace32c5",
+        "experiments/phishnet_ar/results/report_tables/section3_audit.csv": "e6972c5e670a3bb4cca84f3ccbf66b6ec73c57758d7ba452da82640e5681200d",
+        "experiments/phishnet_ar/results/report_tables/verification.txt": "4f1f5d57d5992d6950f94c7d537560bcdc78ece9f0fad717867708b13956d010"
+      },
+      "checked_utc": "2026-12-24T13:18:59.292318+00:00"
+    },
+    {
+      "step": "figures",
+      "command": [
+        "experiments/phishnet_ar/scripts/09_report_figures.py"
+      ],
+      "source": "11603b74399d19de6d792105b4585e86698434261bb3df0abfa71f3d1c3b36e6",
+      "files": {
+        "experiments/phishnet_ar/results/figures/fig_roc.png": "3b8f188fa7779f6f10dc327b9df1cc6803d18a99a4a8a6e07b3fc16f15e31336",
+        "experiments/phishnet_ar/results/figures/fig_strength.png": "617ca598610f6ceef87cf4ddcb1168a63dc54f2307598e7aca0f89547b133435",
+        "experiments/phishnet_ar/results/figures/fig_confusion.png": "6c97e03090d8db6b0c12b61634ed39b4f99b90ef58182e44140350257721bbcd",
+        "experiments/phishnet_ar/results/figures/fig_confusion_disguised.png": "3bc559136621c9279816686314b3c8dd29bdbdb90cd10fd4f042a65003e42027",
+        "experiments/phishnet_ar/results/figures/fig_matched.png": "d6994c6a4398c9ca9a3acfb003bbfe6e25be319afa39d4e68205dea6dcc793bb",
+        "experiments/phishnet_ar/results/figures/fig_box.png": "d20a18c921934a0f327d0883b4e1b28078892bc71be6c5f9ac97886ccb3160f3",
+        "experiments/phishnet_ar/results/figures/fig_pareto.png": "fa23a611f1fd014d4bdefe142905ee7c9424a34768db8115393779950ec0d81e",
+        "experiments/phishnet_ar/results/figures/fig_shap.png": "5ff9cc7caa8d821cbfaad5d972beadd1e5dd9402009141e09002e6d7f92d9010",
+        "experiments/phishnet_ar/results/figures/fig_guard.png": "e897452a280f701e2d6fc55ff18ebd18813672b909defd9335c6d4499f5ac491"
+      },
+      "checked_utc": "2026-12-24T13:19:06.889227+00:00"
+    }
+  ],
+  "outputs": {
+    "clean_data/phi_features.csv.gz": "3c4046033781e6e1860a6ba4f735927c803021473ea71be55fe617c436f51e4a",
+    "clean_data/uci_clean.csv.gz": "255e81b77414493ebe8c70669761065ffb774cc1aec240080c0a2f715afd7f4c",
+    "clean_data/uci_dedup.csv.gz": "2b2c1d6154e2e0615432d1663f1567f4814518db01ce4342cdff13b474ceb9f8",
+    "experiments/phishnet_ar/results/boruta_features.csv": "6a6205658dbd40d283bd428c12058b33de6e7f1b85cd94fac1f935d3f51a87a9",
+    "experiments/phishnet_ar/results/extended_confusion_disguised_splits.csv": "78ac48971cb20d7aaa546a636b27dcaf073bae0cb7e8b9a2655afc808c5501ec",
+    "experiments/phishnet_ar/results/extended_confusion_disguised_total.csv": "71aeccc8fce418a403e5803d6840f74d2ef8660c99201ad41e63465e10d89eba",
+    "experiments/phishnet_ar/results/extended_confusion_splits.csv": "cc71443e32bf40c63c349cda107fcd4e734f345af29c594953552287f568c8cd",
+    "experiments/phishnet_ar/results/extended_confusion_total.csv": "cc86e57202283708b99666ed668c46bc5ed64b0d5174ec58ea4e4677eef46dd9",
+    "experiments/phishnet_ar/results/extended_greedy_splits.csv": "8aba76966736471676bf7acb5c021784adc0176d9547f360282848a50cf6e60e",
+    "experiments/phishnet_ar/results/extended_greedy_summary.csv": "9f407f0977069e4af835d91daa30fad44bcdf5911eb0f1207fc579cefa5daa64",
+    "experiments/phishnet_ar/results/extended_roc_seed0.csv": "f0e22a7d0b654223c572957ab96ace557f8f0081193df13a437460e55b468870",
+    "experiments/phishnet_ar/results/extended_splits.csv": "a3e5c22f36f10ddb63cdd480b00d7880f5b585e0c52674f60ca1fad54bd029a7",
+    "experiments/phishnet_ar/results/extended_strength_splits.csv": "4619dff853466e1a3e91fae5f85a5159f57e6486a99688815a753a8f929fe4e4",
+    "experiments/phishnet_ar/results/extended_strength_summary.csv": "5d2870a458a11fe5644c84168844cbaee484b80c62e49347677d71d1de8bfd25",
+    "experiments/phishnet_ar/results/extended_summary.csv": "ab5d92a7d0c680eba318f26de9950d3f430368f6449fdd530c6b4b1e31dae830",
+    "experiments/phishnet_ar/results/fair_testing.csv": "11751f14820401787a16e4015c598453b3bf141538ba62b255b78c54e4de2b1f",
+    "experiments/phishnet_ar/results/feature_schema.csv": "623c72c67d28e95491984fe5ec700021f6c453183375e350579305e7e6b8d167",
+    "experiments/phishnet_ar/results/figures/fig_box.png": "d20a18c921934a0f327d0883b4e1b28078892bc71be6c5f9ac97886ccb3160f3",
+    "experiments/phishnet_ar/results/figures/fig_confusion.png": "6c97e03090d8db6b0c12b61634ed39b4f99b90ef58182e44140350257721bbcd",
+    "experiments/phishnet_ar/results/figures/fig_confusion_disguised.png": "3bc559136621c9279816686314b3c8dd29bdbdb90cd10fd4f042a65003e42027",
+    "experiments/phishnet_ar/results/figures/fig_guard.png": "e897452a280f701e2d6fc55ff18ebd18813672b909defd9335c6d4499f5ac491",
+    "experiments/phishnet_ar/results/figures/fig_matched.png": "d6994c6a4398c9ca9a3acfb003bbfe6e25be319afa39d4e68205dea6dcc793bb",
+    "experiments/phishnet_ar/results/figures/fig_pareto.png": "fa23a611f1fd014d4bdefe142905ee7c9424a34768db8115393779950ec0d81e",
+    "experiments/phishnet_ar/results/figures/fig_roc.png": "3b8f188fa7779f6f10dc327b9df1cc6803d18a99a4a8a6e07b3fc16f15e31336",
+    "experiments/phishnet_ar/results/figures/fig_shap.png": "5ff9cc7caa8d821cbfaad5d972beadd1e5dd9402009141e09002e6d7f92d9010",
+    "experiments/phishnet_ar/results/figures/fig_strength.png": "617ca598610f6ceef87cf4ddcb1168a63dc54f2307598e7aca0f89547b133435",
+    "experiments/phishnet_ar/results/grouped_cv_folds.csv": "cc80eed9c7d1394328628581306511fe2cb10828e01f1263c5bebff4a8e5e511",
+    "experiments/phishnet_ar/results/grouped_cv_summary.csv": "9ad4d85d31a4d4a49b1addc4a37edd812ac6247980d5038695276fa563231050",
+    "experiments/phishnet_ar/results/holdout_predictions.csv": "031855252ea06e60b5237ab2e312c3610f89a3b4413b079637fb321bcdc15cf9",
+    "experiments/phishnet_ar/results/holdout_tests.csv": "f0048db03a18842111badec4040aea13bd2efcc331a4fe36f345cff465a13985",
+    "experiments/phishnet_ar/results/meta_coefficients.csv": "6c456a52539cbf9f2c42e9e23c6a0225c84ea4a2ad152ebc8d5bc59c5288dd1d",
+    "experiments/phishnet_ar/results/phi_bulk_models.csv": "c96ec980a7f67035d5ed7ec979b9f1621a46f3fb93e733a6746e3760e4684f5c",
+    "experiments/phishnet_ar/results/phi_bulk_partitions.csv.gz": "0895cd7c88c477702e00a01358bd5ee97a6ac96db1f6160aeffdddb7e8e8e00f",
+    "experiments/phishnet_ar/results/phi_full_audit.json": "a2aaa4a9d79bc3b72b16d4652235a69eeb9c612b9475139a7b57f0b8699daef6",
+    "experiments/phishnet_ar/results/phi_full_models.csv": "f6e90486e711f13a54cb7253888d115b16a7f82d83bc1324fd43cbffa4af597a",
+    "experiments/phishnet_ar/results/phi_partitions.csv.gz": "2eec5ab8604feb10e3eeb7f61c1ee11998f03b8f036a99608a5db060830102b5",
+    "experiments/phishnet_ar/results/report_tables/compare_table10.csv": "b4a3f7c02b71be3f2c1529c494d33a26a3d9fe394f082d3c8aeb5d2b1ac1acf7",
+    "experiments/phishnet_ar/results/report_tables/compare_table14.csv": "de3c6bf05fe1d0682ba4823d9e7dbcab4b021778ad76b1849a232718dace32c5",
+    "experiments/phishnet_ar/results/report_tables/figureB1_counts_clean.csv": "76de04d590bcecf03e976fb06219487de24f0c16c2378753bd2c79ee7eea2bcb",
+    "experiments/phishnet_ar/results/report_tables/figureB1_counts_disguised.csv": "00015e00f39cdc8df10945f941cbb8733df511ab77499a8fa1efdac60dbef882",
+    "experiments/phishnet_ar/results/report_tables/section3_audit.csv": "e6972c5e670a3bb4cca84f3ccbf66b6ec73c57758d7ba452da82640e5681200d",
+    "experiments/phishnet_ar/results/report_tables/table04_protocols.csv": "598280112e2dd063e2379272ad0b4852b0dc932a7c8e46d9f4d333bc55566928",
+    "experiments/phishnet_ar/results/report_tables/table07_paper.csv": "169fea0dd456c396546414998df56102bc87476873f0408ad6d0b55ea58d4630",
+    "experiments/phishnet_ar/results/report_tables/table08_grouped.csv": "9ad4d85d31a4d4a49b1addc4a37edd812ac6247980d5038695276fa563231050",
+    "experiments/phishnet_ar/results/report_tables/table09_B1_metrics.csv": "e6c5ff54b0fb19800500c8c120ef128586822381d1cc2dda863499bee211dd7c",
+    "experiments/phishnet_ar/results/report_tables/table10_matched.csv": "8a12aebdc12c1c62a7ff46bed8633c732d48fea4aeff0e37bb1a636096638a41",
+    "experiments/phishnet_ar/results/report_tables/table11_ablation.csv": "1d9864277699e1bcc1427fbfa48004d05e4c81d97eaa31679d06aba07dd3cd0d",
+    "experiments/phishnet_ar/results/report_tables/table12_sensitivity.csv": "395f73b36cb036cdf89eca53a391654b4d92958c92c361ed74205833aada5807",
+    "experiments/phishnet_ar/results/report_tables/table13_unseen.csv": "fbe08788119419699256e1ade84ab886d913beeafc4650bd086a483f9c3444b9",
+    "experiments/phishnet_ar/results/report_tables/table14_guards.csv": "941c45a8a89e2cc642e7f2b1ed89870282ef38e7374347a23d6feaedeab7f818",
+    "experiments/phishnet_ar/results/report_tables/table15_cost.csv": "eb17aa00c46b58b48ab0cf1d6685ee0011494fa87f4271c5f65083df42fdee7b",
+    "experiments/phishnet_ar/results/report_tables/table15_tuning.csv": "da09c33b3b75e1f0e9f1659c2a5fd7b19aa2a52c8895f5c30ff03b77fc6485bc",
+    "experiments/phishnet_ar/results/report_tables/tableB1_disguised.csv": "51ee6a2b402d9a0561f0944a5a32b63e677609e46cf2406519b2b27b466aa3fe",
+    "experiments/phishnet_ar/results/report_tables/tableB2_corrected_tests.csv": "7a98b3a425328164fb040c201417b1d91162a5653cc995c73cf33135f804b06d",
+    "experiments/phishnet_ar/results/report_tables/verification.txt": "4f1f5d57d5992d6950f94c7d537560bcdc78ece9f0fad717867708b13956d010",
+    "experiments/phishnet_ar/results/shap_easy_view.csv": "4979a4e30eeda1cf28bc83e92465bd2b161fcc6eb5cc3d8c8129d94355267f2f",
+    "experiments/phishnet_ar/results/shap_hard_view.csv": "d7f9d3c5cef5823913a991c31fb9c5c270a72c0c0242362e257dee7417468557",
+    "experiments/phishnet_ar/results/shap_meta.csv": "b9740ec19036f67650e826461b775a41c14fe0caddacf6b03368c1a4f9d2939f",
+    "experiments/phishnet_ar/results/split_sensitivity_splits.csv": "1429365cd17fbf6128d0da1151f398f254aa6e2dca24f753725f8987e888d6a8",
+    "experiments/phishnet_ar/results/split_sensitivity_summary.csv": "de04149fb6ecf1274a65110dbb0e1200556fb23ee83d1691702e43b352c40e85",
+    "experiments/phishnet_ar/results/strict_partitions.csv": "7070c91abc9be7d7cd00499e48de1c6a5436066deab5e5e20ffe888373014ec9",
+    "experiments/phishnet_ar/results/transfer_feature_means.csv": "0e3d0ba8b3008ba4edab62d4c1576644a8ed4aee81864978d59d7d9ebe1aee6d",
+    "experiments/phishnet_ar/results/transfer_metrics.csv": "81582c13c1fc82c1bb577f467b3ae7716822161f4ce9ae5bf29d48216f572d4e",
+    "experiments/phishnet_ar/results/tuned_params.json": "1ce5de742d6c7fcc51cdb280956394d8f9e43ffe3961c895b79ee8c7549cea30",
+    "experiments/phishnet_ar/results/tuning_pareto.csv": "482e73f22b1a0e735a4e19693906a4a55fcf2afc8d63299300fa6cb7bea6da80",
+    "experiments/phishnet_ar/results/tuning_summary.csv": "ec09c8186b6e71712c829236c63e58a57822fca8625b88075fd7d05d2ab05fc3",
+    "experiments/phishnet_ar/results/tuning_trials.csv": "7ac62c1bbde8fa72beffb7cf2c28d1d35f2b92078205f7a642d129340f60dd8b",
+    "experiments/phishnet_ar/results/worked_cases.csv": "744ce37a661a4cf4fe4e203f312aae99dcd3a33b65fa6a0b72cc37545bfb46b3",
+    "logs/audit.log": "481b1a65ec6d9c18a3bd81194223d318f1c37e95444a81ada9d98d36e502de36",
+    "logs/bulk.log": "3b30b9889bb1f0100219a737ef60226dbab61ab1426354d23636b50ff8387021",
+    "logs/case.log": "b0d143251f5b36b482dba635eb089b28df595eb6025fcc11c328cddf47852161",
+    "logs/case_disguised.log": "f703dde1184958798cfde6fd3605e8c724f4129125a52005ada2d4b9f0f04c1d",
+    "logs/checkfirst.log": "e25667a9d9c61babb0bea05e001618d57d8c62b524f045089c1708fff325b182",
+    "logs/datasets.log": "3c7a97b5bc70a7a918fdee5a26edf8bd3a80605040b26dae4e5af1ce1635983f",
+    "logs/eval5.log": "b76a2962944fd91ee188a794aaaa5892dce0236e5b113a9fc40513b1ff8ba88a",
+    "logs/explain.log": "152bdac89ce085aa70a0c8218aba3aa0136c23025e0e5617f1009a82bd0eb504",
+    "logs/export_data.log": "1e40e071c14c9df68723766679b946c8de6c79f589327ad7602312dfc84a52fd",
+    "logs/extended.log": "d71019429d40f395d4431bd84025080356c2e1d4ad537462d3e1fa2621602939",
+    "logs/figures.log": "97bdb2b39648838bdbb8a9cf3dfb895ccc4d0113b6422d188782e1663218ea3b",
+    "logs/grouped.log": "2e00648343c60f086900edcf9e20e408f4eddb15f09cd0bc460f7d6b78cb5975",
+    "logs/holdout.log": "8dde0beeaead0b46ab00677dec5bcdbea1de25f643e55408841450ef6f0d9d45",
+    "logs/lepdguard.log": "4505eefdebdd6cd58857210107762856cc5602cea171dd62c4d9061a47bc777b",
+    "logs/link_validation.log": "665643f6a57b5c7af0a109a57ae60e5279ad428803ce0eab10fc2132be8e759f",
+    "logs/meta.log": "c273ceb052cf19a0860af0e09e05df3692e8e4fd0e943bc1fe2095fa11fb8c10",
+    "logs/paper.log": "dd58a643069d72717bde3c150f55b5ad13f97d07d5e575dd001392a80ecdef06",
+    "logs/profile.log": "323530c0fc2307e593dd81f09ec3514f0e7b0a7cc9af5edf53b3d7ecf2f53723",
+    "logs/scale.log": "e14c85e4e34444c9e614d53462143b2c11dcb2b9c2d7b1f94b6c0292848b1133",
+    "logs/scan.log": "506a1518b44fbc91dd4894f8998fd1f1e5657c765f3425c2bfe443152a83a827",
+    "logs/scenarios.log": "b794170ac3afb93e04737d6f7e6ee61dba22531684196f20aee97c7961f85bc1",
+    "logs/selector.log": "9c778cef1e21b41263c6400e4cbbf496b02a11d220fefd9a191e239ed5a8973f",
+    "logs/speed.log": "10a754915a27f1f67b3507753b395e54de917b36c366c20682085da19f15f2c0",
+    "logs/tables.log": "7159228d48f6238a2ea78feb5c4a1d71bf3dff9edbf15594ae4a536100d4f688",
+    "logs/tests.log": "922fc1d660d522dc024e354b7df086121f83d01a583c9df3f0ad33091b9a8b8b",
+    "logs/train_lepd.log": "a161cde882901c0928d0be1c15e116e1b0564f54601ce0c2dc4269933241294d",
+    "logs/transfer.log": "e7a8aea8e83895966eec32262462762581cd4998999c17df7da686fb4af880ef",
+    "logs/tuning.log": "ca269aee25c0f9a73a0901d5dd01e52eef07e74146358defe51e866715be5dde",
+    "logs/validation.log": "deaf936ae280073210902470b86bde0154e7655f6b950bda3c4a8733c53419b0",
+    "results/bandit.json": "f346ce6de102e5438da27ab3539f4a6c1e26b54db25c3199bbb9bea23bb1c268",
+    "results/checker_validation.csv": "304639a6cbe28330d257ef9b543f2789ea5be56084dceebb1bea426b00a8d3a2",
+    "results/data_checksum.txt": "8f2ece8d2ea02d653bfd4212e03ea6f1b2141d9ae66cdd55361c72ff0543c2da",
+    "results/lepd_speed.csv": "f07237f4b76cc577cb70155ccfc0477407da5e60b7ea0700801285eb7c3da485",
+    "results/lepd_test_records.csv": "2b1456ea2bb49c047e18c53c7aa89f527493215ef2fc2ce39d55c15acf0c32e6",
+    "results/lepd_test_records_disguised.csv": "02c04d7f1b4eac632f8179c12b65474296ff68302f2558d88bff29e90e889b72",
+    "results/link_validation.csv": "71271b055bfcdfc49b48aca4dff350fdc99f4135ea14ef795a84f4c8725439cb",
+    "results/tests.xml": "9e58bc93745e93cd3ee4ee22b3ec4b1bf5c4bc201729c77323448a2ebad7652e",
+    "results/week1_data_profile.csv": "02808256803a62d557b0ae4ac4721de479eec360af30ea2f3d25e5eb67f6aded",
+    "results/week1_duplicate_leakage.csv": "8a57eb491857c93afcf8ad42f3ab6f24a9e171c03bdcff93542e91942839f51a",
+    "results/week1_feature_values.csv": "0ba352486746e11a10119f3be7115e90112c5e703aa44587e7ae1da195d8a802",
+    "results/week3_hotel_scenarios.csv": "3de1364b3654923c06dd99f097dc8848ef004367417789cf35ae2bec04f10f67",
+    "results/week5_base_paper_cv_folds.csv": "6717a927613691aa28e930846c12935cfe2080c8fa8045788000f3528eb48cb5",
+    "results/week5_base_paper_cv_summary.csv": "5931083c67b83869dc83616d5c6028227f77b2f92e8facd5d91422aa16042d90",
+    "results/week5_base_paper_index_check.csv": "73d64715d8504139b110f870fb2f8931037db3a62bbb118aa501eb6c0fe3be6e",
+    "results/week5_base_paper_label_check.csv": "db45fae4f052fbd45ff6058f2ebd060824d0b0764472a243d6d7d1312ce21fb9",
+    "results/week5_base_paper_runs.csv": "6131bca96c6ff4fae0de1150ff0b7339ac191e2d45c1442d957a4ddbfc9bd7c2",
+    "results/week5_base_paper_summary.csv": "e9e269376c93bb478885e04ae0c2fe4d33326c9f4b7860d8f7b30fa3f5137848",
+    "results/week5_base_paper_to_guard.csv": "3a0762675e4aa7bc0b073b2fbe0e5c54e34e930fa70f2a11277165a2846b8961",
+    "results/week5_guard_10splits.csv": "9954e91d6a60e059ed615d5c6eddd400786b8d6c0f5bb584433f9b6d6c7b8fee",
+    "results/week5_guard_summary.csv": "d5cf851fbc1f91926cea37eaa49d2fe4f0f135732c08e5971b6a126ca22769e0",
+    "results/week6_lepd_guard_5splits.csv": "0a2d56a5546cdd997335b3dc7d7174a49e835e0af7d472b8a82e758e814122bc",
+    "results/week6_lepd_guard_seed0.csv": "96db518189bf0ecb424fb6a0af9174e1c004d36a1fe0fd0c165194c62f1286f3",
+    "results/week6_lepd_guard_summary.csv": "747d69b3a79c17519364fbd118fa745a80c87f073e23efcb12061dc54d3de944",
+    "results/week7_check_first_workload_5splits.csv": "6c7c9fa3f3ee22e92758183e970de20cfba6450c4a1a0764a2049446a7371bb7",
+    "results/week7_check_first_workload_summary.csv": "2afcc1a64ae794762a82e95f88981e47e105a4a016d1c934ba350f7234fe2605"
+  }
+}

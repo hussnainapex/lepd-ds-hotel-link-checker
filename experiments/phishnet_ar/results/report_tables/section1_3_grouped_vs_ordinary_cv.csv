@@ -1,4 +1,0 @@
-cv,accuracy_% (mean),accuracy_% (std),missed_phishing_% (mean),missed_phishing_% (std)
-ordinary 5-fold (as in the paper),96.66,0.55,4.04,0.99
-grouped 5-fold (no copy of a test row in training),94.72,0.96,5.53,0.97
-paper reported (5-fold CV),96.74,,,

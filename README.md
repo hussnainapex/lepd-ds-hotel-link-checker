@@ -99,26 +99,30 @@ Week 6 results (from the files in `results/` and `experiments/phishnet_ar/result
 | PhiUSIIL, fully disguised phishing caught | 13.98% | 88.27% (p < 0.001) |
 | Disguised phishing shown as SAFE, Guard at alpha 1% (UCI, 5 splits) | 66.26% | 37.36% |
 
-Tests: 81 passed, 94% statement coverage (`results/week6_pytest_report.txt`); bandit: no issues in 1,294 lines
-(`results/week6_bandit.txt`). The main cost is more false alarms on the small UCI dataset and more CHECK FIRST answers.
+Tests (final run): 86 passed, 94% line coverage of `src/lepd` (`results/tests.xml`); bandit: no issues
+(`results/bandit.json`). The main cost is more false alarms on the small UCI dataset and more CHECK FIRST answers.
 
-## Week 7: reproduce the whole final report
+## Final report: reproduce every table and figure
 
-Every table and figure of the final report comes from a script in this repository. To run all of them in order:
+The final report uses one full run of `run_project.py`. It runs every step in order, checks the data
+hashes, reuses a finished step only when its source and outputs still match, and writes
+`results/run_manifest.json` with the settings and file hashes. Use Python 3.12 or 3.13 for the full run.
 
 ```powershell
-python -m pip install -r requirements-full.txt    # exact versions, including optuna, shap and matplotlib
-python scripts/get_data.py                         # downloads UCI, PhiUSIIL and the Kaggle copy, checks each SHA-256
-# then the Week 1-6 commands above, and:
-python scripts/check_first_workload.py             # CHECK FIRST by alpha 5%, 2%, 1% (Table 14)
-cd experiments/phishnet_ar
-python run_all.py                                  # scripts 01 to 10: attack test, tuning, extended evaluation,
-                                                   # grouped CV, split sensitivity and SHAP, report figures and tables
+python -m pip install -r requirements-full.txt    # exact versions, including optuna, boruta, shap and matplotlib
+python run_project.py --mode demo                 # checker, validation tests and input checks only
+python run_project.py --mode full --workers 2     # every experiment (several hours; use --workers 1 on low memory)
+python run_project.py --help                      # list of steps
 ```
 
-`colab/LEPD_Full_Run_Colab.ipynb` does all of this on Google Colab with nothing to upload: it clones this
-repository, downloads the data, runs every script, shows the figures and puts each report table next to the
-results stored here (see `colab/README.md`).
+`colab/LEPD_Validation_v2.ipynb` runs the same pipeline and can run on Google Colab (CPU runtime). The
+outputs of the final run are in `results/` and `experiments/phishnet_ar/results/` (report tables in
+`report_tables/`, figures in `figures/`). The final run adds a reserved UCI test for tuning (P3R: 4,576
+development rows, 1,145 test rows, no shared input vectors), five complete NSGA-II generations, Boruta
+on the development rows only, two full-file PhiUSIIL checks and a test on a second UCI source.
+
+Earlier run (Week 7 draft): `cd experiments/phishnet_ar` then `python run_all.py`, and
+`colab/LEPD_Full_Run_Colab.ipynb` (see `colab/README.md`).
 
 ## Repository layout
 
@@ -126,12 +130,14 @@ results stored here (see `colab/README.md`).
 app/            Streamlit staff screen
 config/         trusted_list.json (edited by the manager), settings.json (risk levels, log path)
 data/           README with the download link; raw data is not committed
-colab/          LEPD_Full_Run_Colab.ipynb: the whole repository run on Google Colab, every report table and figure (Week 7)
+colab/          LEPD_Validation_v2.ipynb (final run) and LEPD_Full_Run_Colab.ipynb (earlier run)
 docs/           requirements and scope, architecture, environment, logging strategy, risk register, data card, base paper comparison, meeting minutes
 results/        CSV evidence produced by the scripts (checksums, profiles, scenario and evaluation results)
 scripts/        profile_data.py, run_scenarios.py, train.py, evaluate.py, base_paper_comparison.py, lookalike_eval.py, robustness_test.py, measure_speed.py,
                 train_lepd.py, lepd_guard_eval.py, check_site.py (Week 6)
-experiments/    phishnet_ar/: two-dataset attack test, whole-model tuning and significance tests (Week 6)
+experiments/    phishnet_ar/: disguise and unseen attacks, tuning, Boruta, reserved test, full PhiUSIIL and cross-source tests
+reference/      the two earlier-run tables used only for comparison
+run_project.py  runs the whole pipeline (final report)
 src/lepd/       the package
 tests/          pytest unit tests
 ```
