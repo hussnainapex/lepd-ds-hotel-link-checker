@@ -2,6 +2,11 @@
 
 Final report run: `LEPD_Validation_v2.ipynb` (86 tests, see the main README). The notes below describe the earlier notebook.
 
+`LEPD_V2_Integrated.ipynb` contains the same V2 run plus three extra model experiments (Step 1 tuning refit, Step 2
+feature weights, Step 3 hybrid with Extra Trees) and an exploratory UCI 327 to UCI 379 comparison with feature alignment.
+These extra results are exploratory and are not used in the final report. Set `MODE = "transfer"` to run only the
+external comparison.
+
 
 `LEPD_Full_Run_Colab.ipynb` runs the complete code of this repository on Google Colab and rebuilds every table
 and figure of the final report. It does not contain its own copy of the code: it clones this repository, so the

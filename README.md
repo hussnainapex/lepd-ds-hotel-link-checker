@@ -130,7 +130,7 @@ Earlier run (Week 7 draft): `cd experiments/phishnet_ar` then `python run_all.py
 app/            Streamlit staff screen
 config/         trusted_list.json (edited by the manager), settings.json (risk levels, log path)
 data/           README with the download link; raw data is not committed
-colab/          LEPD_Validation_v2.ipynb (final run) and LEPD_Full_Run_Colab.ipynb (earlier run)
+colab/          LEPD_Validation_v2.ipynb (final run), LEPD_V2_Integrated.ipynb (final run plus exploratory experiments) and LEPD_Full_Run_Colab.ipynb (earlier run)
 docs/           requirements and scope, architecture, environment, logging strategy, risk register, data card, base paper comparison, meeting minutes
 results/        CSV evidence produced by the scripts (checksums, profiles, scenario and evaluation results)
 scripts/        profile_data.py, run_scenarios.py, train.py, evaluate.py, base_paper_comparison.py, lookalike_eval.py, robustness_test.py, measure_speed.py,
